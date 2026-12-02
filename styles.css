@@ -716,7 +716,12 @@ body {
 
 @media (max-width: 560px) {
   .filter-primary-row {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .f-search,
+  .filter-primary-row > .f-item:nth-child(2) {
+    grid-column: 1 / -1;
   }
 }
 
@@ -736,12 +741,22 @@ body {
 .f-item select {
   width: 100%;
   padding: 7px 10px;
-  background: var(--bg);
+  background-color: var(--bg);
   color: var(--ink);
   border: 1px solid var(--line);
+  border-radius: 2px;
   font-family: "Noto Sans SC", sans-serif;
   font-size: 13.5px;
   outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.f-item select {
+  padding-right: 28px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%235d5246' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 9px center;
 }
 
 .f-item input:focus,
@@ -749,8 +764,9 @@ body {
   border-color: var(--shu);
 }
 
-.f-actions {
-  display: flex;
+.f-item.f-actions {
+  flex-direction: row;
+  justify-content: flex-end;
   gap: 8px;
   align-items: center;
 }
@@ -804,7 +820,7 @@ body {
   color: var(--ink-muted);
   font-family: "Noto Sans SC", sans-serif;
   font-size: 13px;
-  padding: 5px 14px;
+  padding: 5px 13px;
   cursor: pointer;
 }
 
@@ -843,7 +859,7 @@ body {
 /* Two-Column Master-Detail Compass Spread */
 .compass-spread {
   display: grid;
-  grid-template-columns: 47% 53%;
+  grid-template-columns: 46% 54%;
   gap: 24px;
   align-items: stretch;
 }
@@ -875,10 +891,10 @@ body {
   appearance: none;
   background: var(--honshi);
   border: 1px solid var(--line);
-  padding: 12px 16px;
+  padding: 9px 12px;
   cursor: pointer;
   display: grid;
-  grid-template-columns: 58px minmax(0, 1fr) auto;
+  grid-template-columns: 74px minmax(0, 1fr) auto;
   align-items: center;
   gap: 12px;
   color: var(--ink);
@@ -895,16 +911,18 @@ body {
   box-shadow: inset 3px 0 0 var(--shu);
 }
 
-.strip-alt {
-  font-family: "Noto Sans SC", sans-serif;
-  font-size: 12px;
-  color: var(--ink-muted);
-  line-height: 1.35;
+.strip-thumb {
+  width: 74px;
+  height: 50px;
+  object-fit: cover;
+  display: block;
+  border: 1px solid var(--line);
+  background: var(--bg-tint);
 }
 
 .strip-name {
   font-family: "Shippori Mincho", "Noto Serif SC", serif;
-  font-size: 15.5px;
+  font-size: 15px;
   font-weight: 600;
   color: var(--ink);
   white-space: nowrap;
@@ -914,7 +932,7 @@ body {
 
 .strip-sub {
   font-family: "Noto Sans SC", sans-serif;
-  font-size: 12.5px;
+  font-size: 12px;
   color: var(--ink-muted);
   white-space: nowrap;
   overflow: hidden;
@@ -962,11 +980,11 @@ body {
   gap: 10px;
 }
 
-/* Right Resident Shoin Dossier Card */
+/* Right Resident Shoin Dossier Card & Dedicated Photography Frame */
 .compass-detail-page {
   background: var(--honshi);
   border: 1px solid var(--line);
-  padding: 28px 32px;
+  padding: 24px 28px;
 }
 
 .dossier-header-row {
@@ -974,15 +992,51 @@ body {
   justify-content: space-between;
   align-items: flex-start;
   gap: 16px;
-  padding-bottom: 14px;
+  padding-bottom: 12px;
   border-bottom: 1px solid var(--line);
+}
+
+.dossier-photo-wrap {
+  margin-top: 14px;
+}
+
+.dossier-photo-frame {
+  position: relative;
+  width: 100%;
+  height: 225px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #14100d;
+}
+
+@media (max-width: 600px) {
+  .dossier-photo-frame {
+    height: 195px;
+  }
+}
+
+.dossier-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.dossier-photo-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 5px;
+  font-family: "Noto Sans SC", sans-serif;
+  font-size: 12px;
+  color: var(--ink-soft);
 }
 
 .dossier-lead {
   font-size: 14.5px;
-  line-height: 1.85;
+  line-height: 1.82;
   color: var(--ink);
-  margin: 14px 0 16px;
+  margin: 12px 0 14px;
 }
 
 .dossier-grid {
@@ -995,11 +1049,11 @@ body {
   display: grid;
   grid-template-columns: 120px minmax(0, 1fr);
   gap: 12px;
-  padding: 9px 0;
+  padding: 8px 0;
   border-bottom: 1px solid var(--line);
   font-family: "Noto Sans SC", sans-serif;
   font-size: 13.5px;
-  line-height: 1.6;
+  line-height: 1.58;
 }
 
 @media (max-width: 560px) {
@@ -1050,7 +1104,7 @@ body {
 .pairs-album-grid {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 14px;
 }
 
 .pair-washi-row {
@@ -1067,9 +1121,30 @@ body {
 }
 
 .pair-half {
-  padding: 18px 22px;
+  padding: 16px 20px;
   cursor: pointer;
+  display: grid;
+  grid-template-columns: 136px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
   transition: background-color 150ms ease;
+}
+
+@media (max-width: 520px) {
+  .pair-half {
+    grid-template-columns: 104px minmax(0, 1fr);
+    gap: 12px;
+    padding: 14px;
+  }
+}
+
+.pair-photo {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+  border: 1px solid var(--line);
+  background: var(--bg-tint);
 }
 
 .pair-half:first-child {

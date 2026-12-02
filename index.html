@@ -203,9 +203,9 @@
         <!-- Time Mode & Optional 10-Period Slider -->
         <div class="time-mode-strip">
           <div class="seg-group" role="group" aria-label="时间检视模式">
-            <button type="button" data-tmode="all" class="seg-btn active">全季总览</button>
-            <button type="button" data-tmode="live" class="seg-btn">今日巡检活跃</button>
+            <button type="button" data-tmode="live" class="seg-btn active">今日巡检活跃</button>
             <button type="button" data-tmode="slider" class="seg-btn">10旬时间轴推演</button>
+            <button type="button" data-tmode="all" class="seg-btn">全季总览</button>
           </div>
           <div id="timelineInline" class="timeline-inline hidden">
             <input id="periodSlider" type="range" min="0" max="9" step="1" value="6" aria-label="选择旬期" />
@@ -239,7 +239,7 @@
       <div class="section-head-strip">
         <div>
           <h2 class="spread-h2">名所 ⇄ 穴場：二十八组同源美学平替帖</h2>
-          <p class="spread-sub">每一处拥挤名刹皆有造园逻辑相通、清幽免挤的私藏穴场。点击任意卡片可查阅完整七维案内。</p>
+          <p class="spread-sub"><strong>名所</strong>为天下闻名的招牌地标（气势宏大但易拥挤）；<strong>穴場</strong>为行家私藏秘境（造园同源、免预约更清幽）。点击任意卡片可查阅完整案内。</p>
         </div>
         <div class="f-item" style="min-width: 210px;">
           <label for="pairRegionSelect">筛选风土板块</label>
@@ -404,6 +404,7 @@
         </div>
         <button id="closeDrawerBtn" type="button" class="util-btn">閉じる ESC</button>
       </div>
+      <div id="dPhotoWrap" class="dossier-photo-wrap"></div>
       <p id="dSummary" class="dossier-lead"></p>
       <div id="dKvList" class="dossier-grid"></div>
       <div id="dPairBox" style="margin-top: 18px;"></div>

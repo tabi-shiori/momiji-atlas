@@ -93,7 +93,7 @@
   let currentView = "plates"; // 'plates' | 'compass' | 'pairs' | 'planb' | 'monograph'
   let plateIdx = 0;
 
-  let timeMode = "all"; // 'all' | 'live' | 'slider'
+  let timeMode = "live"; // 'live' | 'slider' | 'all'
   let sliderPeriod = 6;
   let filteredSpots = [];
   let compassPage = 0;
@@ -101,7 +101,7 @@
   let selectedSpotId = null;
 
   let pairsPage = 0;
-  const PAIRS_PER_PAGE = 4;
+  const PAIRS_PER_PAGE = 3;
 
   let simActiveTab = "peak"; // 'peak' | 'early' | 'carpet'
   let rightToolMode = "light"; // 'light' | 'chart'
@@ -344,6 +344,7 @@
   document.getElementById("plateFilterJumpBtn")?.addEventListener("click", () => {
     playZenChime(880);
     resetCompassFilters(false);
+    setTimeMode("all", false);
     const p = PLATES_DATA[plateIdx];
     if (p.filterType === "aesthetic") {
       document.getElementById("filterAesthetic").value = p.filterVal;
@@ -524,6 +525,11 @@
     applyCompassFilters();
   });
 
+  function getDefaultTimeMode() {
+    const c = LIVE_DATA?.summary_counts || {};
+    return ((c.peak || 0) + (c.early || 0) + (c.carpet || 0)) > 0 ? "live" : "all";
+  }
+
   function resetCompassFilters(shouldRender = true) {
     document.getElementById("searchInput").value = "";
     ["filterRegion", "filterTransit", "filterWalk", "filterTier", "filterAesthetic", "filterExp"].forEach(id => {
@@ -533,7 +539,7 @@
     document.getElementById("sortSelect").value = "time_asc";
     document.getElementById("checkNoRes").checked = false;
     document.getElementById("checkNight").checked = false;
-    setTimeMode("all", false);
+    setTimeMode(getDefaultTimeMode(), false);
     if (shouldRender) applyCompassFilters();
   }
 
@@ -549,6 +555,13 @@
       el.addEventListener("change", applyCompassFilters);
     }
   });
+
+  function liveStagePrio(code) {
+    if (code === "peak") return 1;
+    if (code === "early") return 2;
+    if (code === "carpet") return 3;
+    return 9;
+  }
 
   function applyCompassFilters() {
     if (!SPOTS.length) return;
@@ -588,6 +601,11 @@
     });
 
     filteredSpots.sort((a, b) => {
+      if (timeMode === "live") {
+        const la = liveStagePrio(getLiveInfo(a.id)?.code);
+        const lb = liveStagePrio(getLiveInfo(b.id)?.code);
+        if (la !== lb) return la - lb;
+      }
       if (timeMode === "slider") {
         const pa = getSliderStage(a, sliderPeriod)?.prio || 9;
         const pb = getSliderStage(b, sliderPeriod)?.prio || 9;
@@ -610,6 +628,22 @@
     renderCompassPage();
   }
 
+  function spotImgUrl(s) {
+    return s.image || `./assets/spots/${s.id}.jpg`;
+  }
+
+  function renderDossierPhotoHtml(s) {
+    return `
+      <div class="dossier-photo-frame">
+        <img src="${spotImgUrl(s)}" alt="${escapeHtml(s.name_zh)}" loading="lazy" />
+      </div>
+      <div class="dossier-photo-caption">
+        <span>${escapeHtml(s.prefecture)} · 平年见顷：${escapeHtml(s.peak_label)}</span>
+        <span>${escapeHtml(s.image_credit || "MOMIJI狩 風土画帖")}</span>
+      </div>
+    `;
+  }
+
   function renderCompassPage() {
     const listBox = document.getElementById("compassListBox");
     const pageInfo = document.getElementById("compassPageInfo");
@@ -617,7 +651,13 @@
     const nextBtn = document.getElementById("compassNextBtn");
 
     if (!filteredSpots.length) {
-      listBox.innerHTML = `<div class="honshi-card" style="padding:28px;"><p style="margin:0; color:var(--ink-muted);">当前筛选条件下暂无匹配点位，请点击右上角「重置」放宽筛选条件。</p></div>`;
+      listBox.innerHTML = `
+        <div class="honshi-card" style="padding:26px; gap:12px;">
+          <p style="margin:0; color:var(--ink-muted);">当前筛选条件下暂无活跃点位（如部分高海拔/北方名所当季已落叶）。</p>
+          ${timeMode !== "all" ? `<div><button type="button" id="switchAllSeasonBtn" class="shu-link-btn" style="font-size:13px;">切换至「全季总览」查看全部点位 →</button></div>` : ""}
+        </div>
+      `;
+      document.getElementById("switchAllSeasonBtn")?.addEventListener("click", () => setTimeMode("all", true));
       if (pageInfo) pageInfo.textContent = "第 0 / 0 頁";
       if (prevBtn) prevBtn.disabled = true;
       if (nextBtn) nextBtn.disabled = true;
@@ -641,13 +681,10 @@
 
       return `
         <button type="button" class="spot-strip ${s.id === selectedSpotId ? "selected" : ""}" data-select-spot="${s.id}">
-          <div class="strip-alt">
-            <div>${s.tier}</div>
-            <div>${s.elevation_m}m</div>
-          </div>
+          <img src="${spotImgUrl(s)}" alt="${escapeHtml(s.name_zh)}" class="strip-thumb" loading="lazy" />
           <div>
             <div class="strip-name">${s.name_zh}</div>
-            <div class="strip-sub">${s.prefecture} · ${s.transit_friendly} · ${s.walkability.split("（")[0]}</div>
+            <div class="strip-sub">${s.tier} · ${s.prefecture} · ${s.transit_friendly} · ${s.walkability.split("（")[0]}</div>
           </div>
           <span class="seal-tag ${badgeCls}">${badgeTxt}</span>
         </button>
@@ -723,6 +760,8 @@
         <span class="seal-tag ${s.tier === "穴场" ? "seal-carpet" : "seal-peak"}">${s.tier} · 拥挤度 ${s.crowd_level}/5</span>
       </div>
 
+      <div class="dossier-photo-wrap">${renderDossierPhotoHtml(s)}</div>
+
       <p class="dossier-lead">${s.summary}</p>
 
       <div class="dossier-grid">
@@ -786,25 +825,31 @@
       return `
         <div class="pair-washi-row">
           <div class="pair-half" data-open-spot="${m.id}">
-            <div class="pair-meta-line">
-              <span class="seal-tag seal-peak">顶流名所</span>
-              <span>拥挤度 ${m.crowd_level}/5 · ${m.reservation}</span>
-            </div>
-            <div class="pair-spot-title">${m.name_zh}</div>
-            <div class="pair-meta-line" style="margin-top:4px;">
-              ${m.prefecture} · ${m.peak_label} · ${m.transit_friendly} · ${m.walkability.split("（")[0]}
+            <img src="${spotImgUrl(m)}" alt="${escapeHtml(m.name_zh)}" class="pair-photo" loading="lazy" />
+            <div>
+              <div class="pair-meta-line">
+                <span class="seal-tag seal-peak">顶流名所</span>
+                <span>拥挤度 ${m.crowd_level}/5 · ${m.reservation}</span>
+              </div>
+              <div class="pair-spot-title">${m.name_zh}</div>
+              <div class="pair-meta-line" style="margin-top:4px;">
+                ${m.prefecture} · ${m.peak_label} · ${m.transit_friendly} · ${m.walkability.split("（")[0]}
+              </div>
             </div>
           </div>
           <div class="pair-half" data-open-spot="${g.id}">
-            <div class="pair-meta-line">
-              <span class="seal-tag seal-carpet">私藏穴場</span>
-              <span>拥挤度 ${g.crowd_level}/5 · ${g.reservation}</span>
+            <img src="${spotImgUrl(g)}" alt="${escapeHtml(g.name_zh)}" class="pair-photo" loading="lazy" />
+            <div>
+              <div class="pair-meta-line">
+                <span class="seal-tag seal-carpet">私藏穴場</span>
+                <span>拥挤度 ${g.crowd_level}/5 · ${g.reservation}</span>
+              </div>
+              <div class="pair-spot-title">${g.name_zh}</div>
+              <div class="pair-meta-line" style="margin-top:4px;">
+                ${g.prefecture} · ${g.peak_label} · ${g.transit_friendly} · ${g.walkability.split("（")[0]}
+              </div>
+              <div class="pair-reason-note"><strong style="color:var(--ink);">平替逻辑：</strong>${m.pair_reason}</div>
             </div>
-            <div class="pair-spot-title">${g.name_zh}</div>
-            <div class="pair-meta-line" style="margin-top:4px;">
-              ${g.prefecture} · ${g.peak_label} · ${g.transit_friendly} · ${g.walkability.split("（")[0]}
-            </div>
-            <div class="pair-reason-note"><strong style="color:var(--ink);">平替逻辑：</strong>${m.pair_reason}</div>
           </div>
         </div>
       `;
@@ -1165,6 +1210,8 @@
 
     document.getElementById("dJa").textContent = `${s.name_ja} · ${s.prefecture} · 海拔 ${s.elevation_m}m`;
     document.getElementById("dTitle").textContent = s.name_zh;
+    const dPhotoWrap = document.getElementById("dPhotoWrap");
+    if (dPhotoWrap) dPhotoWrap.innerHTML = renderDossierPhotoHtml(s);
     document.getElementById("dSummary").textContent = s.summary;
     document.getElementById("dKvList").innerHTML = kvs.map(([k, v]) => `
       <div class="d-row">
@@ -1246,6 +1293,7 @@
     }
 
     renderPlatesSpread();
+    setTimeMode(getDefaultTimeMode(), false);
     applyCompassFilters();
     renderPairsSpread();
     renderSimulator();

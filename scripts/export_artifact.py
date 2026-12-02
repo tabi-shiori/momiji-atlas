@@ -24,12 +24,17 @@ def build_standalone(out_path: pathlib.Path) -> None:
     live = json.loads((ROOT / "data" / "live-status.json").read_text(encoding="utf-8"))
     guide = json.loads((ROOT / "data" / "guide-content.json").read_text(encoding="utf-8"))
 
-    # Inline images as data URIs in both HTML and JS
+    # Inline images as data URIs in HTML, JS, and spots JSON
     for img_path in sorted((ROOT / "assets").glob("*.jpg")):
         b64 = base64.b64encode(img_path.read_bytes()).decode("ascii")
         uri = f"data:image/jpeg;base64,{b64}"
         html = html.replace(f"./assets/{img_path.name}", uri)
         js = js.replace(f"./assets/{img_path.name}", uri)
+
+    for s in spots.get("spots", []):
+        sp_img = ROOT / "assets" / "spots" / f"{s['id']}.jpg"
+        if sp_img.exists():
+            s["image"] = "data:image/jpeg;base64," + base64.b64encode(sp_img.read_bytes()).decode("ascii")
 
     # Inline CSS
     html = html.replace('<link rel="stylesheet" href="./styles.css" />', f"<style>\n{css}\n</style>")
