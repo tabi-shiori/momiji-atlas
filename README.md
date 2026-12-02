@@ -4,9 +4,7 @@ Awwwards SOTM 级日本全境 **56 处名所与私藏穴场** 赏枫逻辑图谱
 
 ## 云端部署与数据中枢
 
-- **24/7 云端交互特刊 (GitHub Pages)**：`https://tabi-shiori.github.io/momiji-atlas/`
-- **56 名所与穴场云端管理表 (Google Sheets)**：`https://docs.google.com/spreadsheets/d/1_8wKcO-zy-nSV_czhS9-UIDev8gJeeOOAv_R1pTVNbw/edit`
-- **GitHub Actions 每日 06:30 JST 自动巡检**：[`.github/workflows/momiji-daily-sync.yml`](./.github/workflows/momiji-daily-sync.yml)
+- **每日 `06:30 JST` 自动巡检**：通过 `.github/workflows/momiji-daily-sync.yml` 定时抓取全境 28 道都府县红叶实况并更新 `data/live-status.json`。
 
 ## 核心架构模块
 
