@@ -100,9 +100,6 @@
   const COMPASS_PER_PAGE = 7;
   let selectedSpotId = null;
 
-  let pairsPage = 0;
-  const PAIRS_PER_PAGE = 3;
-
   let simActiveTab = "peak"; // 'peak' | 'early' | 'carpet'
   let rightToolMode = "light"; // 'light' | 'chart'
 
@@ -262,7 +259,8 @@
   // 4. Multi-View Orihon Tab Switching
   // =========================================================================
   function switchView(viewName) {
-    if (!["plates", "compass", "pairs", "planb", "monograph"].includes(viewName)) return;
+    if (viewName === "pairs") viewName = "compass";
+    if (!["plates", "compass", "planb", "monograph"].includes(viewName)) return;
     currentView = viewName;
 
     document.querySelectorAll(".ch-tab").forEach(btn => {
@@ -678,13 +676,15 @@
       const st = timeMode === "slider" ? getSliderStage(s, sliderPeriod) : lv;
       const badgeCls = st ? sealClass(st.code) : "seal-muted";
       const badgeTxt = st ? shortLabel(st.label) : s.peak_label;
+      const pairSpot = spotMap.get(s.hidden_gem_pair_id);
+      const pairHint = (s.tier === "名所" && pairSpot) ? ` · ⇄ 穴場：${pairSpot.name_zh.split("（")[0]}` : "";
 
       return `
         <button type="button" class="spot-strip ${s.id === selectedSpotId ? "selected" : ""}" data-select-spot="${s.id}">
           <img src="${spotImgUrl(s)}" alt="${escapeHtml(s.name_zh)}" class="strip-thumb" loading="lazy" />
           <div>
             <div class="strip-name">${s.name_zh}</div>
-            <div class="strip-sub">${s.tier} · ${s.prefecture} · ${s.transit_friendly} · ${s.walkability.split("（")[0]}</div>
+            <div class="strip-sub">${s.tier} · ${s.prefecture} · ${s.transit_friendly}${pairHint}</div>
           </div>
           <span class="seal-tag ${badgeCls}">${badgeTxt}</span>
         </button>
@@ -741,6 +741,25 @@
     ];
   }
 
+  function renderCounterpartCardHtml(s, pair, btnId) {
+    if (!pair) return "";
+    const roleTag = pair.tier === "穴场" ? "同款避挤穴場" : "同源标杆名所";
+    const tagCls = pair.tier === "穴场" ? "seal-carpet" : "seal-peak";
+    return `
+      <div class="dossier-pair-card">
+        <img src="${spotImgUrl(pair)}" alt="${escapeHtml(pair.name_zh)}" class="dossier-pair-thumb" loading="lazy" />
+        <div>
+          <div class="dossier-pair-head">
+            <span class="seal-tag ${tagCls}">${roleTag} · 拥挤度 ${pair.crowd_level}/5 · ${pair.reservation}</span>
+            <button type="button" id="${btnId}" class="shu-link-btn" style="font-size:12.5px; padding:4px 11px;">切换查看 →</button>
+          </div>
+          <div class="dossier-pair-title">${pair.name_zh}</div>
+          <div class="dossier-pair-reason">${s.pair_reason}</div>
+        </div>
+      </div>
+    `;
+  }
+
   function renderResidentDossier(s) {
     const pane = document.getElementById("compassDetailPane");
     if (!pane) return;
@@ -773,16 +792,7 @@
         `).join("")}
       </div>
 
-      ${pair ? `
-        <div style="margin-top:16px; padding-top:14px; border-top:1px dashed var(--line); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
-          <div style="font-family:'Noto Sans SC',sans-serif; font-size:13px; color:var(--ink-muted); max-width:65%;">
-            <strong style="color:var(--ink);">同源对偶${pair.tier}：</strong>${s.pair_reason}
-          </div>
-          <button type="button" id="residentSwapPairBtn" class="shu-link-btn" style="font-size:13px; padding:7px 14px;">
-            切换至：${pair.name_zh} →
-          </button>
-        </div>
-      ` : ""}
+      ${renderCounterpartCardHtml(s, pair, "residentSwapPairBtn")}
     `;
 
     document.getElementById("residentSwapPairBtn")?.addEventListener("click", () => {
@@ -797,88 +807,6 @@
       }
     });
   }
-
-  // =========================================================================
-  // 8. View 3: 28 Counterpart Pairs Paginated Album (名所と穴場)
-  // =========================================================================
-  document.getElementById("pairRegionSelect")?.addEventListener("change", () => {
-    pairsPage = 0;
-    renderPairsSpread();
-  });
-
-  function renderPairsSpread() {
-    const reg = document.getElementById("pairRegionSelect")?.value || "all";
-    const meishos = SPOTS.filter(s => s.tier === "名所" && (reg === "all" || s.region === reg));
-    const box = document.getElementById("pairsSpreadBox");
-    const infoEl = document.getElementById("pairsPageInfo");
-    const prevBtn = document.getElementById("pairsPrevBtn");
-    const nextBtn = document.getElementById("pairsNextBtn");
-    if (!box) return;
-
-    const totalPages = Math.max(1, Math.ceil(meishos.length / PAIRS_PER_PAGE));
-    pairsPage = Math.max(0, Math.min(totalPages - 1, pairsPage));
-    const slice = meishos.slice(pairsPage * PAIRS_PER_PAGE, (pairsPage + 1) * PAIRS_PER_PAGE);
-
-    box.innerHTML = slice.map(m => {
-      const g = spotMap.get(m.hidden_gem_pair_id);
-      if (!g) return "";
-      return `
-        <div class="pair-washi-row">
-          <div class="pair-half" data-open-spot="${m.id}">
-            <img src="${spotImgUrl(m)}" alt="${escapeHtml(m.name_zh)}" class="pair-photo" loading="lazy" />
-            <div>
-              <div class="pair-meta-line">
-                <span class="seal-tag seal-peak">顶流名所</span>
-                <span>拥挤度 ${m.crowd_level}/5 · ${m.reservation}</span>
-              </div>
-              <div class="pair-spot-title">${m.name_zh}</div>
-              <div class="pair-meta-line" style="margin-top:4px;">
-                ${m.prefecture} · ${m.peak_label} · ${m.transit_friendly} · ${m.walkability.split("（")[0]}
-              </div>
-            </div>
-          </div>
-          <div class="pair-half" data-open-spot="${g.id}">
-            <img src="${spotImgUrl(g)}" alt="${escapeHtml(g.name_zh)}" class="pair-photo" loading="lazy" />
-            <div>
-              <div class="pair-meta-line">
-                <span class="seal-tag seal-carpet">私藏穴場</span>
-                <span>拥挤度 ${g.crowd_level}/5 · ${g.reservation}</span>
-              </div>
-              <div class="pair-spot-title">${g.name_zh}</div>
-              <div class="pair-meta-line" style="margin-top:4px;">
-                ${g.prefecture} · ${g.peak_label} · ${g.transit_friendly} · ${g.walkability.split("（")[0]}
-              </div>
-              <div class="pair-reason-note"><strong style="color:var(--ink);">平替逻辑：</strong>${m.pair_reason}</div>
-            </div>
-          </div>
-        </div>
-      `;
-    }).join("");
-
-    if (infoEl) infoEl.textContent = `名所 ⇄ 穴場 · 第 ${pairsPage + 1} / ${totalPages} 頁（共 ${meishos.length} 组）`;
-    if (prevBtn) prevBtn.disabled = pairsPage === 0;
-    if (nextBtn) nextBtn.disabled = pairsPage >= totalPages - 1;
-
-    bindModalTriggers(box);
-  }
-
-  document.getElementById("pairsPrevBtn")?.addEventListener("click", () => {
-    if (pairsPage > 0) {
-      playZenChime(587.33);
-      pairsPage--;
-      renderPairsSpread();
-    }
-  });
-
-  document.getElementById("pairsNextBtn")?.addEventListener("click", () => {
-    const reg = document.getElementById("pairRegionSelect")?.value || "all";
-    const total = Math.ceil(SPOTS.filter(s => s.tier === "名所" && (reg === "all" || s.region === reg)).length / PAIRS_PER_PAGE);
-    if (pairsPage < total - 1) {
-      playZenChime(783.99);
-      pairsPage++;
-      renderPairsSpread();
-    }
-  });
 
   // =========================================================================
   // 9. View 4: Altitude Plan-B Simulator & 24h Light / Constellation (標高・追光)
@@ -1222,14 +1150,7 @@
 
     const pairBox = document.getElementById("dPairBox");
     if (pair) {
-      pairBox.innerHTML = `
-        <div style="font-family:'Noto Sans SC',sans-serif; font-size:13px; color:var(--ink-muted); margin-bottom:10px;">
-          <strong style="color:var(--ink);">同源对偶${pair.tier}：</strong>${s.pair_reason}
-        </div>
-        <button type="button" id="modalSwapPairBtn" class="shu-link-btn" style="font-size:13px;">
-          切换至对偶${pair.tier}：${pair.name_zh} →
-        </button>
-      `;
+      pairBox.innerHTML = renderCounterpartCardHtml(s, pair, "modalSwapPairBtn");
       document.getElementById("modalSwapPairBtn").onclick = () => openDossierModal(pair.id);
     } else {
       pairBox.innerHTML = "";
@@ -1262,12 +1183,10 @@
     if (e.key === "ArrowLeft") {
       if (currentView === "plates") document.getElementById("platePrevBtn")?.click();
       else if (currentView === "compass") document.getElementById("compassPrevBtn")?.click();
-      else if (currentView === "pairs") document.getElementById("pairsPrevBtn")?.click();
       else if (currentView === "monograph") stepBookPrev();
     } else if (e.key === "ArrowRight") {
       if (currentView === "plates") document.getElementById("plateNextBtn")?.click();
       else if (currentView === "compass") document.getElementById("compassNextBtn")?.click();
-      else if (currentView === "pairs") document.getElementById("pairsNextBtn")?.click();
       else if (currentView === "monograph") stepBookNext();
     }
   });
@@ -1295,7 +1214,6 @@
     renderPlatesSpread();
     setTimeMode(getDefaultTimeMode(), false);
     applyCompassFilters();
-    renderPairsSpread();
     renderSimulator();
     renderLightCompass();
     renderConstellation();
