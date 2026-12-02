@@ -253,6 +253,7 @@ def main() -> None:
     payload = {
         "season_year": today.year,
         "updated_date_jst": today.isoformat(),
+        "synced_at_jst": now_jst.strftime("%Y-%m-%d %H:%M JST"),
         "active_period_index": p_idx,
         "summary_counts": summary_counts,
         "portal_matched_count": portal_matched_count,

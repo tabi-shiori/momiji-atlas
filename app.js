@@ -1196,7 +1196,7 @@
   // =========================================================================
   Promise.all([
     fetch("./data/spots.json").then(r => r.json()),
-    fetch("./data/live-status.json").then(r => r.json()).catch(() => null),
+    fetch(`./data/live-status.json?d=${new Date().toISOString().slice(0, 10)}`, { cache: "no-cache" }).then(r => r.json()).catch(() => null),
     fetch("./data/guide-content.json").then(r => r.json()).catch(() => ({ chapters: [] }))
   ]).then(([spotsDb, liveDb, guideDb]) => {
     SPOTS = spotsDb.spots || [];
