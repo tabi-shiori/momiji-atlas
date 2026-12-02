@@ -1,0 +1,296 @@
+{
+  "season_year": 2026,
+  "updated_date_jst": "2026-12-02",
+  "active_period_index": 8,
+  "summary_counts": {
+    "peak": 15,
+    "early": 1,
+    "carpet": 14,
+    "green": 0,
+    "fallen": 26,
+    "off_season": 0
+  },
+  "portal_matched_count": 44,
+  "spots": {
+    "hokkaido-asahidake": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "phenology_model"
+    },
+    "hokkaido-ginsendai": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "hokkaido-jozankei": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "hokkaido-hoheikyo": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "phenology_model"
+    },
+    "aomori-oirase": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "akita-dakigaeri": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "aomori-tsutanuma": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "phenology_model"
+    },
+    "akita-nyuto-onsen": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "phenology_model"
+    },
+    "miyagi-narukokyo": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "iwate-geibikei": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "akita-kakunodate": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "fukushima-tadami": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "tochigi-nikko-chuzenji": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "tochigi-odashirogahara": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "phenology_model"
+    },
+    "yamanashi-kawaguchiko": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "yamanashi-saiko-iyashi": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "phenology_model"
+    },
+    "nagano-kamikochi": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "nagano-hakuba-iwatake": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "gunma-houtokuji": {
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
+      "source": "live_portal"
+    },
+    "aichi-korankei": {
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
+      "source": "live_portal"
+    },
+    "aichi-obara-shikizakura": {
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
+      "source": "live_portal"
+    },
+    "tokyo-rikugien": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "live_portal"
+    },
+    "tokyo-koishikawa": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "live_portal"
+    },
+    "tokyo-ginkgo-todai": {
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
+      "source": "live_portal"
+    },
+    "toyama-tateyama": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "toyama-kurobe-gorge": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "ishikawa-kenrokuen": {
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
+      "source": "live_portal"
+    },
+    "shimane-adachi": {
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
+      "source": "live_portal"
+    },
+    "hiroshima-miyajima": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "okayama-sogenji": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "live_portal"
+    },
+    "kagawa-kankakei": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "live_portal"
+    },
+    "kagawa-ritsurin": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "live_portal"
+    },
+    "kyoto-sanzenin": {
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
+      "source": "live_portal"
+    },
+    "kyoto-hosenin": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "phenology_model"
+    },
+    "kyoto-rurikoin": {
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
+      "source": "phenology_model"
+    },
+    "kyoto-jissoin": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "live_portal"
+    },
+    "kyoto-enkohji": {
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
+      "source": "live_portal"
+    },
+    "kyoto-konpukuji": {
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
+      "source": "phenology_model"
+    },
+    "kyoto-eikando": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "live_portal"
+    },
+    "kyoto-shinnyodo": {
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
+      "source": "phenology_model"
+    },
+    "kyoto-tofukuji": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "live_portal"
+    },
+    "kyoto-komyoji": {
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
+      "source": "live_portal"
+    },
+    "kyoto-arashiyama-tenryuji": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "live_portal"
+    },
+    "kyoto-okusaga-enrian": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "live_portal"
+    },
+    "kyoto-toji-bishamondo": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "live_portal"
+    },
+    "kyoto-shimogamo-gyoen": {
+      "code": "early",
+      "label": "初染 · 锦秋渐变",
+      "source": "live_portal"
+    },
+    "shiga-keisokuji-kyorinbo": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "nara-park-tanzan": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "live_portal"
+    },
+    "wakayama-koyasan": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "osaka-minoo-katsuoji": {
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
+      "source": "live_portal"
+    },
+    "saga-mifuneyama": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "phenology_model"
+    },
+    "saga-kunenan": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "live_portal"
+    },
+    "oita-kinrinko-yufuin": {
+      "code": "fallen",
+      "label": "落叶结束",
+      "source": "phenology_model"
+    },
+    "oita-yabakei": {
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
+      "source": "live_portal"
+    },
+    "miyazaki-takachiho": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "live_portal"
+    },
+    "fukuoka-akizuki-kamado": {
+      "code": "peak",
+      "label": "見頃 · 盛红巅峰",
+      "source": "live_portal"
+    }
+  }
+}

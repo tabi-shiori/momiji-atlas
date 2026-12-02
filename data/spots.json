@@ -1,0 +1,2299 @@
+{
+  "meta": {
+    "title": "日本全境红枫名所与私藏穴场结构化数据库",
+    "version": "2026.12",
+    "spot_count": 56,
+    "ten_day_periods": [
+      "9月中旬",
+      "9月下旬",
+      "10月上旬",
+      "10月中旬",
+      "10月下旬",
+      "11月上旬",
+      "11月中旬",
+      "11月下旬",
+      "12月上旬",
+      "12月中旬"
+    ],
+    "regions": [
+      "北海道与东北",
+      "关东与中部",
+      "北陆与山阴山阳四国",
+      "关西古典核心",
+      "九州秘境"
+    ],
+    "transit_levels": [
+      "地铁/电车直达",
+      "常规巴士直达",
+      "建议包车/自驾"
+    ],
+    "walkability_levels": [
+      "平缓无障碍（长辈/推车极友好）",
+      "微坡少台阶（一般体力轻松）",
+      "多石阶/山路（需登山鞋体力）"
+    ]
+  },
+  "spots": [
+    {
+      "id": "hokkaido-asahidake",
+      "name_zh": "大雪山·旭岳（姿见池）",
+      "name_ja": "大雪山 旭岳（姿見の池）",
+      "region": "北海道与东北",
+      "prefecture": "北海道·上川",
+      "tier": "名所",
+      "elevation_m": 1600,
+      "peak_start": 0,
+      "peak_end": 1,
+      "peak_label": "9月中旬 ~ 9月下旬",
+      "species": [
+        "七度灶",
+        "岳桦",
+        "高山草红叶"
+      ],
+      "color_tone": "三段染奇观",
+      "aesthetics": [
+        "高山三段染",
+        "水镜倒影"
+      ],
+      "experiences": [
+        "高空缆车",
+        "轻徒步栈道",
+        "红叶秘汤"
+      ],
+      "illumination": false,
+      "early_access": "缆车早班06:30/07:00运行",
+      "reservation": "免预约",
+      "crowd_level": 3,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "旭川站/旭川机场乘巴士「いで湯号」直达旭岳缆车站（约100分钟）",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "缆车10分钟直达1600m，姿见池环线1.7km为火山碎石缓坡步道，建议穿防滑运动鞋",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "上午顺光拍姿见池倒映旭岳火山喷气白烟与七度灶深红，午后山顶极易起雾封顶",
+      "hidden_gem_pair_id": "hokkaido-ginsendai",
+      "pair_reason": "同属大雪山系最早高山红叶，银泉台赤岳山坡色带更密集且无旅游团",
+      "plan_b_warmer": "乘缆车登顶后往裾合平方向延伸，海拔更高处七度灶率先转红",
+      "plan_b_cooler": "下撤至海拔600m的层云峡温泉街红叶谷或定山溪温泉",
+      "summary": "全日本每年最早染红的「红叶前线起点」。火山地热白烟、湛蓝高山池水与贴地燃烧的七度灶红果交织，9月底常遇初雪上演三段染。"
+    },
+    {
+      "id": "hokkaido-ginsendai",
+      "name_zh": "大雪山·银泉台 & 高原温泉沼",
+      "name_ja": "大雪山 銀泉台・高原温泉",
+      "region": "北海道与东北",
+      "prefecture": "北海道·上川",
+      "tier": "穴场",
+      "elevation_m": 1500,
+      "peak_start": 0,
+      "peak_end": 1,
+      "peak_label": "9月中旬 ~ 9月下旬",
+      "species": [
+        "七度灶",
+        "岳桦",
+        "偃松"
+      ],
+      "color_tone": "三段染奇观",
+      "aesthetics": [
+        "高山三段染",
+        "水镜倒影"
+      ],
+      "experiences": [
+        "轻徒步栈道",
+        "红叶秘汤"
+      ],
+      "illumination": false,
+      "early_access": "红叶季早06:00起环保接驳巴士运行",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "层云峡换乘秋季限定接驳巴士至银泉台（私家车红叶期交通管制禁入）",
+      "walkability": "多石阶/山路（需登山鞋体力）",
+      "walkability_note": "银泉台至第一花园约40分钟山坡土路；高原温泉巡沼需参加棕熊安全说明会",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "长焦70-200mm压缩赤岳斜坡上红、黄、绿针阔混交的波浪纹理",
+      "hidden_gem_pair_id": "hokkaido-asahidake",
+      "pair_reason": "避开旭岳缆车排队人潮，独享北海道山岳摄影师公认最壮丽的斜坡锦秋色带",
+      "plan_b_warmer": "重点拍摄银泉台第二花园以上高海拔岳桦黄叶带",
+      "plan_b_cooler": "转往层云峡「流星·银河瀑布」及大函峡谷（晚约10-14天）",
+      "summary": "山腹斜坡如打翻调色盘般铺满七度灶与常绿偃松，被誉为「神之庭园」门户，管制私家车后保持了极纯粹的高山静谧。"
+    },
+    {
+      "id": "hokkaido-jozankei",
+      "name_zh": "定山溪温泉（二见吊桥 & 国际缆车）",
+      "name_ja": "定山渓温泉（二見吊橋）",
+      "region": "北海道与东北",
+      "prefecture": "北海道·札幌",
+      "tier": "名所",
+      "elevation_m": 320,
+      "peak_start": 3,
+      "peak_end": 4,
+      "peak_label": "10月中旬 ~ 10月下旬",
+      "species": [
+        "山枫",
+        "板屋枫",
+        "七度灶"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "舞台峡谷俯瞰",
+        "水镜倒影"
+      ],
+      "experiences": [
+        "红叶秘汤",
+        "高空缆车",
+        "溪谷游船"
+      ],
+      "illumination": true,
+      "early_access": "二见公园全天开放",
+      "reservation": "建议抢早朝/船票",
+      "crowd_level": 4,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "札幌站/薄野乘「河童Liner号」预约制直达巴士55分钟（红叶季另开五大红叶接驳线）",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "温泉街至二见吊桥木栈道平缓，亦可乘红叶贡多拉缆车零体力登顶看漫山金黄",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "住一晚温泉旅馆，清晨7点独享朱红二见吊桥与丰平川碧水峡谷晨雾",
+      "hidden_gem_pair_id": "hokkaido-hoheikyo",
+      "pair_reason": "距定山溪仅15分钟接驳车程的丰平峡水库，峡谷尺度更震撼且禁止私家车驶入",
+      "plan_b_warmer": "乘接驳车直上札幌国际滑雪场「红叶贡多拉缆车」山顶（海拔1100m）",
+      "plan_b_cooler": "退回札幌市区北海道大学银杏大道（10月底–11月初黄金巅峰）与中岛公园",
+      "summary": "札幌后花园的峡谷红叶温泉乡。白日俯瞰朱红吊桥横跨金红山谷，夜晚漫步二见定山之道光影森林并泡溪畔露天汤。"
+    },
+    {
+      "id": "hokkaido-hoheikyo",
+      "name_zh": "丰平峡水库（环保电车峡谷）",
+      "name_ja": "豊平峡ダム",
+      "region": "北海道与东北",
+      "prefecture": "北海道·札幌",
+      "tier": "穴场",
+      "elevation_m": 530,
+      "peak_start": 3,
+      "peak_end": 4,
+      "peak_label": "10月中旬 ~ 10月下旬",
+      "species": [
+        "板屋枫",
+        "山枫",
+        "岳桦"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "舞台峡谷俯瞰",
+        "水镜倒影"
+      ],
+      "experiences": [
+        "铁道小火车",
+        "轻徒步栈道"
+      ],
+      "illumination": false,
+      "early_access": "电动巴士08:45首班发车",
+      "reservation": "免预约",
+      "crowd_level": 3,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "定山溪温泉街乘「丰平峡Liner」接驳巴士换乘水库纯电动观光车",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "电动巴士直抵坝顶，坝顶步道全平且设免费登山斜行缆车直上展望台",
+      "best_hour": "正午满光反射 (10:30-14:00)",
+      "light_tip": "正午前后水库观光放水极易激起巨大彩虹横跨红叶绝壁，广角镜头必拍",
+      "hidden_gem_pair_id": "hokkaido-jozankei",
+      "pair_reason": "比定山溪中心街更壮阔的百米拱坝深谷红叶，且全无障碍设施极度完善",
+      "plan_b_warmer": "改往海拔更高的中山峠展望台远眺羊蹄山初雪与黄叶",
+      "plan_b_cooler": "下撤至札幌市区圆山公园与北海道神宫",
+      "summary": "林野厅选定「水源之森百选」。巨型拱坝泄洪腾起水雾彩虹，背后是原生板屋枫与山枫染就的垂直峭壁。"
+    },
+    {
+      "id": "aomori-oirase",
+      "name_zh": "奥入濑溪流 & 十和田湖",
+      "name_ja": "奥入瀬渓流・十和田湖",
+      "region": "北海道与东北",
+      "prefecture": "青森·十和田",
+      "tier": "名所",
+      "elevation_m": 400,
+      "peak_start": 4,
+      "peak_end": 5,
+      "peak_label": "10月下旬 ~ 11月上旬",
+      "species": [
+        "山毛榉",
+        "山枫",
+        "板屋枫"
+      ],
+      "color_tone": "帝王金黄",
+      "aesthetics": [
+        "水镜倒影",
+        "苔庭敷红叶"
+      ],
+      "experiences": [
+        "轻徒步栈道",
+        "溪谷游船",
+        "红叶秘汤"
+      ],
+      "illumination": false,
+      "early_access": "全天开放（推荐07:00晨光入谷）",
+      "reservation": "免预约",
+      "crowd_level": 4,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "新青森站/八户站乘JR巴士「みずうみ号」直达石户站（JR全国Pass可用）",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "石户至子之口精华段约9km落差极小，泥土与木栈道平缓，累了可随时在路边巴士站上车",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "必带CPL偏振镜与ND减光镜！消除水面反光并慢门拉丝「阿修罗之流」与青苔落叶",
+      "hidden_gem_pair_id": "akita-dakigaeri",
+      "pair_reason": "同样是东北顶级溪流红叶，秋田抱返溪谷拥有更梦幻的宝石蓝水色且游客少七成",
+      "plan_b_warmer": "沿巴士线往北爬升至海拔900m的八甲田缆车、城仓大桥或酸汤温泉",
+      "plan_b_cooler": "下撤至海拔极低的弘前城公园（11月上旬樱花红叶与枫叶双盛）或盛冈城迹公园",
+      "summary": "日本溪流赏枫无可争议的最高峰。14公里无落差林间水路，百年山毛榉撑起琥珀金天幕，急流绕过绿苔巨石与垂枝山枫。"
+    },
+    {
+      "id": "akita-dakigaeri",
+      "name_zh": "抱返溪谷（神之岩桥）",
+      "name_ja": "抱返り渓谷",
+      "region": "北海道与东北",
+      "prefecture": "秋田·仙北",
+      "tier": "穴场",
+      "elevation_m": 250,
+      "peak_start": 4,
+      "peak_end": 5,
+      "peak_label": "10月下旬 ~ 11月上旬",
+      "species": [
+        "山枫",
+        "山毛榉",
+        "大枫"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "舞台峡谷俯瞰",
+        "水镜倒影"
+      ],
+      "experiences": [
+        "轻徒步栈道",
+        "红叶秘汤"
+      ],
+      "illumination": false,
+      "early_access": "全天开放",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "秋田新干线「角馆站」红叶祭期间运行免费/低价周游接驳巴士15分钟即达",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "入口经神之岩桥至回顾之瀑单程约1.5km全平坦崖壁步道，长辈散步极轻松",
+      "best_hour": "正午满光反射 (10:30-14:00)",
+      "light_tip": "正午阳光射入深谷，玉川含矿物质的溪水呈现牛奶孔雀蓝色，与朱红神之岩桥撞色绝美",
+      "hidden_gem_pair_id": "aomori-oirase",
+      "pair_reason": "无需长途跋涉即可从角馆新干线站闪现抵达，独享「孔雀蓝溪水+朱红吊桥+漫山锦秋」",
+      "plan_b_warmer": "转乘巴士上行至海拔750m的乳头温泉乡或田泽湖高原",
+      "plan_b_cooler": "返回角馆武家屋敷通，平地黑板墙垂枝枫比溪谷晚约5天",
+      "summary": "因古时山道狭窄路人擦肩需互相拥抱礼让而得名。如今步道平坦宽敞，矿物质溪水泛着奇异的蓝宝石光泽，映衬两岸原生红叶林。"
+    },
+    {
+      "id": "aomori-tsutanuma",
+      "name_zh": "茑沼（破晓朝烧水镜）",
+      "name_ja": "蔦沼（朝焼け）",
+      "region": "北海道与东北",
+      "prefecture": "青森·十和田",
+      "tier": "名所",
+      "elevation_m": 460,
+      "peak_start": 4,
+      "peak_end": 4,
+      "peak_label": "10月下旬",
+      "species": [
+        "山毛榉",
+        "大枫",
+        "羽团扇枫"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "水镜倒影"
+      ],
+      "experiences": [
+        "轻徒步栈道",
+        "红叶秘汤"
+      ],
+      "illumination": false,
+      "early_access": "05:00-07:30早朝严控预约入场",
+      "reservation": "强制提前预约",
+      "crowd_level": 4,
+      "transit_friendly": "建议包车/自驾",
+      "transit_note": "早朝时段无公共巴士（首班JR巴士约08:30后抵茑温泉），看朝烧需入住百年秘汤「茑温泉旅馆」或预约自驾位",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "茑温泉旅馆后门步行至茑沼观景木甲板仅10分钟平坦林道",
+      "best_hour": "破晓朝雾 (06:00-07:30)",
+      "light_tip": "唯有晴朗无风日出后15分钟内呈现火焰赤红；若没抢到早朝票，08:30后免预约走「沼巡小路」看金黄倒影同样清幽",
+      "hidden_gem_pair_id": "akita-nyuto-onsen",
+      "pair_reason": "若抢不到茑沼预约或想避开摄影脚架阵，入住乳头温泉乡同样拥有秘境山林水影与顶级泉质",
+      "plan_b_warmer": "上行15分钟车程至睡莲沼与八甲田山顶缆车",
+      "plan_b_cooler": "下行进入奥入濑溪流下游烧山至石户段",
+      "summary": "八甲田山麓七座火山湖之首。日出斜光点燃漫山山毛榉，死寂黑水将其1:1镜像为燃烧的赤红世界，是日本风光摄影终极图腾之一。"
+    },
+    {
+      "id": "akita-nyuto-onsen",
+      "name_zh": "乳头温泉乡（鹤之汤·妙乃汤）",
+      "name_ja": "乳頭温泉郷",
+      "region": "北海道与东北",
+      "prefecture": "秋田·仙北",
+      "tier": "穴场",
+      "elevation_m": 750,
+      "peak_start": 3,
+      "peak_end": 4,
+      "peak_label": "10月中旬 ~ 10月下旬",
+      "species": [
+        "山毛榉",
+        "山枫",
+        "羽团扇枫"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "水镜倒影",
+        "苔庭敷红叶"
+      ],
+      "experiences": [
+        "红叶秘汤",
+        "轻徒步栈道"
+      ],
+      "illumination": true,
+      "early_access": "住客清晨独享露天汤",
+      "reservation": "建议抢早朝/船票",
+      "crowd_level": 2,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "秋田新干线「田泽湖站」乘羽后交通巴士50分钟直达各秘汤门口",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "各旅馆间有「汤巡号」小巴串联，院内平坦，泡在热汤里抬头即是红叶与溪瀑",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "鹤之汤茅草长屋阵屋前可自由拍摄红叶与乳白汤烟（注意进入浴池区严禁任何拍摄！）",
+      "hidden_gem_pair_id": "aomori-tsutanuma",
+      "pair_reason": "将匆忙赶路的打卡转化为沉浸式秘汤过夜体验，山毛榉金黄森林环抱七座独立古泉",
+      "plan_b_warmer": "上探八幡平山顶或玉川温泉地热谷",
+      "plan_b_cooler": "下撤至田泽湖畔金色辰子像与角馆武家屋敷（晚7-10天）",
+      "summary": "江户藩主疗养至今的日本秘汤圣地。乳白色硫磺泉蒸腾起袅袅白烟，与茅草黑木古建、飘落汤面的红枫构成超越时代的东洋幻境。"
+    },
+    {
+      "id": "miyagi-narukokyo",
+      "name_zh": "鸣子峡（大深泽桥火车穿谷）",
+      "name_ja": "鳴子峡",
+      "region": "北海道与东北",
+      "prefecture": "宫城·大崎",
+      "tier": "名所",
+      "elevation_m": 280,
+      "peak_start": 4,
+      "peak_end": 5,
+      "peak_label": "10月下旬 ~ 11月上旬",
+      "species": [
+        "山枫",
+        "大枫",
+        "山毛榉"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "铁道小火车",
+        "红叶秘汤"
+      ],
+      "illumination": false,
+      "early_access": "鸣子峡休息所08:30开门，大深泽桥全天可站立拍摄",
+      "reservation": "免预约",
+      "crowd_level": 4,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "东北新干线古川站换乘陆羽东线至「鸣子温泉站」，转红叶号巴士10分钟或打车即达",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "展望台至大深泽桥全程柏油人行道无台阶，长辈无需下谷底即可看最震撼全景",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "提前查好JR陆羽东线鸣子温泉 - 中山平区间时刻表（约每小时1班），上午09:00-11:30峡谷顺光无阴影",
+      "hidden_gem_pair_id": "iwate-geibikei",
+      "pair_reason": "同处东北新干线古川 - 一关走廊，猊鼻溪改俯瞰为乘木船仰视百米峭壁，清幽惬意",
+      "plan_b_warmer": "转往山形/宫城交界的藏王连峰（藏王缆车或御釜山腰）",
+      "plan_b_cooler": "转往平泉世界遗产中尊寺（金色堂参道红叶11月上旬至中旬正盛）或松岛圆通院夜枫",
+      "summary": "深达百米的奇岩绝壁被五彩阔叶林与苍松密布，当红白相间的单节柴油列车从绝壁黑洞探头鸣笛时，全场快门声此起彼伏。"
+    },
+    {
+      "id": "iwate-geibikei",
+      "name_zh": "猊鼻溪（民谣扁舟红叶绝壁）",
+      "name_ja": "猊鼻渓（舟下り）",
+      "region": "北海道与东北",
+      "prefecture": "岩手·一关",
+      "tier": "穴场",
+      "elevation_m": 120,
+      "peak_start": 4,
+      "peak_end": 5,
+      "peak_label": "10月下旬 ~ 11月上旬",
+      "species": [
+        "山枫",
+        "伊吕波枫",
+        "悬崖灌木"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "水镜倒影",
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "溪谷游船"
+      ],
+      "illumination": false,
+      "early_access": "首班游船08:30开航",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "东北新干线一关站换乘JR大船渡线30分钟至「猊鼻溪站」，步行5分钟即达码头",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "90分钟往返全程安坐船舱（深秋11月起升级为带暖桌的「こたつ舟」），零体力消耗",
+      "best_hour": "正午满光反射 (10:30-14:00)",
+      "light_tip": "峡谷幽深，选择10:00或11:00班次阳光方可照入百米石灰岩壁底部与翡翠水面",
+      "hidden_gem_pair_id": "miyagi-narukokyo",
+      "pair_reason": "无须挤在桥边等火车，钻进暖桌木船听船夫清唱百年追分民谣，长辈与孩童幸福感拉满",
+      "plan_b_warmer": "前往一关市西侧海拔更高的栗驹山（号称「神之绒毯」）或严美溪上游",
+      "plan_b_cooler": "搭配平泉毛越寺净土庭园水镜与中尊寺夜枫（晚约4-7天）",
+      "summary": "砂铁川侵蚀出的2公里秘境峡谷。无引擎马达喧嚣，唯有竹篙击水声、船歌回响与绝壁间探出的簇簇丹枫。"
+    },
+    {
+      "id": "akita-kakunodate",
+      "name_zh": "角馆·武家屋敷通",
+      "name_ja": "角館 武家屋敷通り",
+      "region": "北海道与东北",
+      "prefecture": "秋田·仙北",
+      "tier": "名所",
+      "elevation_m": 70,
+      "peak_start": 5,
+      "peak_end": 6,
+      "peak_label": "11月上旬 ~ 11月中旬",
+      "species": [
+        "伊吕波枫",
+        "大枫",
+        "银杏"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "额缘框景",
+        "银杏金毯"
+      ],
+      "experiences": [
+        "古刹茶席",
+        "铁道小火车"
+      ],
+      "illumination": true,
+      "early_access": "历史街道24小时开放（宅邸09:00开门）",
+      "reservation": "免预约",
+      "crowd_level": 3,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "秋田新干线小町号直达「角馆站」，步行15分钟或乘人力车即入古街",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "全长800米宽阔平坦大道无任何坡梯，推婴儿车与轮椅极为顺畅",
+      "best_hour": "蓝调夜枫 (16:30-19:30)",
+      "light_tip": "以漆黑威严的武士黑板塀（黑木围墙）为纯黑背景，逆光或夜灯下拍摄探出墙头的深红与明黄",
+      "hidden_gem_pair_id": "fukushima-tadami",
+      "pair_reason": "若已完成角馆人文街景，可搭配秋田内陆纵贯线或只见线体验荒野铁道秋色",
+      "plan_b_warmer": "从角馆直接搭乘「秋田内陆纵贯线」观光小火车北上阿仁合溪谷（海拔更高）",
+      "plan_b_cooler": "南下宫城松岛圆通院或东京近郊",
+      "summary": "保存了300年前江户藩政格局的「陆奥小京都」。深沉的黑木围墙将探出院落的火红槭叶与金黄银杏衬托得如琳派金屏风般华贵。"
+    },
+    {
+      "id": "fukushima-tadami",
+      "name_zh": "只见线（第一只见川铁桥晨雾）",
+      "name_ja": "只見線 第一只見川橋梁",
+      "region": "北海道与东北",
+      "prefecture": "福岛·三岛町",
+      "tier": "穴场",
+      "elevation_m": 260,
+      "peak_start": 4,
+      "peak_end": 5,
+      "peak_label": "10月下旬 ~ 11月上旬",
+      "species": [
+        "山枫",
+        "山毛榉",
+        "水楢"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "水镜倒影",
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "铁道小火车"
+      ],
+      "illumination": false,
+      "early_access": "道の駅尾濑街道三岛宿展望台全天开放（头班车约06:00过桥）",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "会津若松站乘只见线至「会津宫下站」，转早班町营预约巴士或步行25分钟至休息站",
+      "walkability": "多石阶/山路（需登山鞋体力）",
+      "walkability_note": "展望台分B、C、D三层阶梯（约10-15分钟爬升），最底层B点仅3分钟台阶亦很出片",
+      "best_hour": "破晓朝雾 (06:00-07:30)",
+      "light_tip": "瞄准06:00左右与09:05左右双向列车交汇班次，川雾缭绕淡紫铁桥倒映锦秋峡谷",
+      "hidden_gem_pair_id": "akita-kakunodate",
+      "pair_reason": "日本最浪漫的秘境铁道秋景，全线贯通后可乘车横穿奥会津红叶峡谷直通新潟小出",
+      "plan_b_warmer": "转往海拔800m的磐梯山五色沼与磐梯吾妻Skyline",
+      "plan_b_cooler": "返回会津若松鹤城公园与御药园夜枫（11月上旬–中旬）",
+      "summary": "被日媒评为「秋季最美铁道风景第一名」。淡紫色拱桥横跨碧绿只见川，晨雾散开时漫山黄红倒映如水墨仙境。"
+    },
+    {
+      "id": "tochigi-nikko-chuzenji",
+      "name_zh": "奥日光·中禅寺湖 & 华严瀑布",
+      "name_ja": "奥日光 中禅寺湖・華厳ノ滝",
+      "region": "关东与中部",
+      "prefecture": "栃木·日光",
+      "tier": "名所",
+      "elevation_m": 1269,
+      "peak_start": 3,
+      "peak_end": 4,
+      "peak_label": "10月中旬 ~ 10月下旬",
+      "species": [
+        "伊吕波枫",
+        "水楢",
+        "岳桦",
+        "落叶松"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "舞台峡谷俯瞰",
+        "水镜倒影"
+      ],
+      "experiences": [
+        "溪谷游船",
+        "高空缆车",
+        "红叶秘汤"
+      ],
+      "illumination": false,
+      "early_access": "建议07:00前乘头班巴士避开伊吕波坂大堵车",
+      "reservation": "免预约",
+      "crowd_level": 4,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "浅草乘东武特急SPACIA X至东武日光站（约110分钟），换乘汤元温泉行巴士（周游券全包）",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "华严瀑布有直达百米谷底的电梯；中禅寺湖可乘观光游船，意大利/英国大使馆别墅公园全平地",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "先搭明智平首班缆车俯拍「华严瀑布+中禅寺湖+男体山」同框，午后去英国大使馆别墅二楼框景品红茶",
+      "hidden_gem_pair_id": "tochigi-odashirogahara",
+      "pair_reason": "避开华严瀑布旅游大巴群，再往上乘20分钟环保巴士即可进入静谧无垠的小田代原湿原",
+      "plan_b_warmer": "继续上行至海拔1478m的奥日光汤元温泉与汤湖（早约5-7天）",
+      "plan_b_cooler": "下撤至海拔600m的日光二社一寺（轮王寺逍遥园夜枫、神桥，11月上旬–中旬正红）",
+      "summary": "东京近郊最壮阔的千米海拔秋色走廊。乘船游弋在火山湖心仰望男体山五彩山体，再看百米飞瀑劈开金红岩壁。"
+    },
+    {
+      "id": "tochigi-odashirogahara",
+      "name_zh": "奥日光·小田代原（贵妇人白桦草红叶）",
+      "name_ja": "奥日光 小田代ヶ原（草紅葉）",
+      "region": "关东与中部",
+      "prefecture": "栃木·日光",
+      "tier": "穴场",
+      "elevation_m": 1400,
+      "peak_start": 2,
+      "peak_end": 3,
+      "peak_label": "10月上旬 ~ 10月中旬",
+      "species": [
+        "湿原草红叶",
+        "白桦",
+        "落叶松"
+      ],
+      "color_tone": "帝王金黄",
+      "aesthetics": [
+        "高山三段染"
+      ],
+      "experiences": [
+        "轻徒步栈道"
+      ],
+      "illumination": false,
+      "early_access": "赤沼车库低公害混合动力巴士早班进入",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "东武巴士至「赤沼」站换乘低公害环保巴士12分钟直达小田代原展望台（禁私家车）",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "赤沼至战场原、小田代原全线铺设宽阔平坦的防滑木栈道，轮椅亦可通行部分核心段",
+      "best_hour": "破晓朝雾 (06:00-07:30)",
+      "light_tip": "一株孤高白桦（「小田代原贵妇人」）伫立在锈红草红叶与金色唐松屏风前，长焦构图极简高级",
+      "hidden_gem_pair_id": "tochigi-nikko-chuzenji",
+      "pair_reason": "禁绝私家车喧嚣，展现日本罕见的「大地草红叶 + 金色唐松林 + 白桦」北欧油画质感",
+      "plan_b_warmer": "转往金精峠或白根山缆车",
+      "plan_b_cooler": "下撤至龙头瀑布茶屋与中禅寺湖畔",
+      "summary": "不靠一株红枫，却凭漫无边际的琥珀色湿原草甸与背景层叠的金色落叶松林，成为风光摄影师心中的圣殿。"
+    },
+    {
+      "id": "yamanashi-kawaguchiko",
+      "name_zh": "富士山·河口湖红叶回廊",
+      "name_ja": "河口湖 もみじ回廊",
+      "region": "关东与中部",
+      "prefecture": "山梨·富士五湖",
+      "tier": "名所",
+      "elevation_m": 830,
+      "peak_start": 5,
+      "peak_end": 6,
+      "peak_label": "11月上旬 ~ 11月中旬",
+      "species": [
+        "伊吕波枫",
+        "大枫",
+        "银杏"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "水镜倒影",
+        "苔庭敷红叶"
+      ],
+      "experiences": [
+        "轻徒步栈道",
+        "高空缆车",
+        "红叶秘汤"
+      ],
+      "illumination": true,
+      "early_access": "全天开放（06:30-08:00拍富士山无云率最高）",
+      "reservation": "建议抢早朝/船票",
+      "crowd_level": 5,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "新宿乘JR特急「富士回游号」（必提前1个月抢指定席！）直达河口湖站，转红线巴士至久保田一竹美术馆",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "红叶回廊与湖畔长崎公园全程纯平路，紧邻的「久保田一竹美术馆」庭园亦极为雅致",
+      "best_hour": "破晓朝雾 (06:00-07:30)",
+      "light_tip": "清晨先去北岸「长崎公园/产屋崎」拍无风逆富士+垂枝红枫前景，傍晚16:30再回红叶回廊拍蓝调点灯",
+      "hidden_gem_pair_id": "yamanashi-saiko-iyashi",
+      "pair_reason": "避开河口湖站前排队大军，20分钟车程外的西湖根场拥有合掌茅屋+红叶+正对富士山的绝美田园构图",
+      "plan_b_warmer": "转往海拔980m的山中湖「夕烧之渚」红叶祭（比河口湖早约7-10天！）或富士山五合目附近",
+      "plan_b_cooler": "转往高尾山山麓或东京市区名园（晚7-14天）",
+      "summary": "「冠雪富士山 × 深红古枫」的日本国家名片级同框。60株参天巨枫夹岸形成火焰回廊，深秋落叶铺满干涸梨川渠底更添凄美。"
+    },
+    {
+      "id": "yamanashi-saiko-iyashi",
+      "name_zh": "西湖·疗愈之里根场 & 红叶台",
+      "name_ja": "西湖 いやしの里根場",
+      "region": "关东与中部",
+      "prefecture": "山梨·富士五湖",
+      "tier": "穴场",
+      "elevation_m": 900,
+      "peak_start": 5,
+      "peak_end": 6,
+      "peak_label": "11月上旬 ~ 11月中旬",
+      "species": [
+        "伊吕波枫",
+        "山枫",
+        "芒草"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "额缘框景"
+      ],
+      "experiences": [
+        "古刹茶席",
+        "轻徒步栈道"
+      ],
+      "illumination": false,
+      "early_access": "09:00开门",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "河口湖站乘绿线周游巴士（Saiko Line）约40分钟直达；3人同行直接打车20分钟极划算",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "村落依缓坡而建，碎石坡道宽敞平缓，设无障碍参观动线与多处茶屋歇脚",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "上午至正午富士山处于顺光侧，站在村落高处水车旁可将茅葺屋顶、柿子树、红枫与雪顶富士尽收一框",
+      "hidden_gem_pair_id": "yamanashi-kawaguchiko",
+      "pair_reason": "完美复刻白川乡式的合掌茅草聚落，却多了一座毫无遮挡的巨型富士山作背景，清静出片",
+      "plan_b_warmer": "顺游海拔略高的精进湖「抱子富士」或山中湖旭日丘",
+      "plan_b_cooler": "回河口湖久保田一竹美术馆庭园（院内微气候常晚3-5天）",
+      "summary": "曾被泥石流掩埋后原貌重建的20栋兜造茅草古民家。秋日火红槭树掩映手工艺工房，正前方白雪皑皑的富士山巍然耸立。"
+    },
+    {
+      "id": "nagano-kamikochi",
+      "name_zh": "上高地（梓川冰蓝与唐松金雨）",
+      "name_ja": "上高地（カラマツ黄葉）",
+      "region": "关东与中部",
+      "prefecture": "长野·松本",
+      "tier": "名所",
+      "elevation_m": 1500,
+      "peak_start": 4,
+      "peak_end": 5,
+      "peak_label": "10月下旬 ~ 11月上旬",
+      "species": [
+        "落叶松",
+        "岳桦",
+        "柳树"
+      ],
+      "color_tone": "帝王金黄",
+      "aesthetics": [
+        "高山三段染",
+        "水镜倒影"
+      ],
+      "experiences": [
+        "轻徒步栈道",
+        "红叶秘汤"
+      ],
+      "illumination": false,
+      "early_access": "大正池06:30晨雾绝景（11月15日冬季封山）",
+      "reservation": "建议抢早朝/船票",
+      "crowd_level": 3,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "松本电铁新岛岛站或高山浓飞巴士经平汤温泉换乘环保巴士直达大正池（新宿亦有直达夜巴/早巴）",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "大正池 - 田代池 - 河童桥3.5km为世界级零爬升河谷平路木栈道，长辈慢走1.5小时极度享受",
+      "best_hour": "破晓朝雾 (06:00-07:30)",
+      "light_tip": "在大正池下车（勿直接坐到终点河童桥！），拍晨雾枯木倒影后一路顺光走向穗高连峰",
+      "hidden_gem_pair_id": "nagano-hakuba-iwatake",
+      "pair_reason": "若偏爱零徒步高空俯瞰雪山三段红叶，白马岩岳乘缆车直达云端露台，与上高地河谷仰视形成绝配",
+      "plan_b_warmer": "转乘新穗高双层缆车直上海拔2156m西穗高口展望台",
+      "plan_b_cooler": "下撤至海拔600m的松本城红叶与长野松川溪谷温泉（11月上旬正盛）",
+      "summary": "区别于传统红枫的「金色阿尔卑斯神域」。冰川融水汇成的梓川清澈呈蒂芙尼蓝，两岸成千上万株日本落叶松在雪峰下燃烧成耀眼金铜色。"
+    },
+    {
+      "id": "nagano-hakuba-iwatake",
+      "name_zh": "白马岩岳（北阿尔卑斯三段红叶露台）",
+      "name_ja": "白馬岩岳マウンテンハーバー",
+      "region": "关东与中部",
+      "prefecture": "长野·白马",
+      "tier": "穴场",
+      "elevation_m": 1289,
+      "peak_start": 3,
+      "peak_end": 4,
+      "peak_label": "10月中旬 ~ 10月下旬",
+      "species": [
+        "山毛榉",
+        "七度灶",
+        "落叶松"
+      ],
+      "color_tone": "三段染奇观",
+      "aesthetics": [
+        "高山三段染",
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "高空缆车",
+        "古刹茶席"
+      ],
+      "illumination": false,
+      "early_access": "诺亚贡多拉缆车08:30运行",
+      "reservation": "免预约",
+      "crowd_level": 3,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "北陆新干线长野站乘ALPICO特急巴士约75分钟直达「白马岩岳山麓站」",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "全景缆车8分钟直达山顶木露台，纯平无障碍甲板，不走一步山路即可平视3000米雪山群",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "一定要赶08:30首班缆车！上午北阿尔卑斯东坡受光正亮，午后逆光且山顶极易起云遮雪峰",
+      "hidden_gem_pair_id": "nagano-kamikochi",
+      "pair_reason": "日本最容易抵达的「三段红叶（山顶白雪+山腰红叶+山麓绿林）」标准教科书机位，极其省力",
+      "plan_b_warmer": "改乘白马八方尾根缆车上行至海拔1830m八方池",
+      "plan_b_cooler": "下山游览大出公园吊桥或长野户隐神社镜池（10月下旬–11月初）",
+      "summary": "悬挑于崖边的现代景观木露台正对海拔2900米的白马三山。10月寒潮初雪过后，雪白峰顶、绯红山腹与苍翠山麓同框震撼人心。"
+    },
+    {
+      "id": "gunma-houtokuji",
+      "name_zh": "桐生·宝德寺（28叠本堂床红叶）",
+      "name_ja": "桐生 宝徳寺（床もみじ）",
+      "region": "关东与中部",
+      "prefecture": "群马·桐生",
+      "tier": "穴场",
+      "elevation_m": 180,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "大枫"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "床红叶倒影",
+        "枯山水与额缘",
+        "额缘框景"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "09:00开门（床红叶10:00后光线最佳）",
+      "reservation": "免预约",
+      "crowd_level": 3,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "东京乘特急两毛号至桐生站，转织姬巴士「名久木行」约25分钟（或打车15分钟）",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "禅院全平地枯山水与风车参道，脱鞋步入本堂榻榻米与木地板极其舒适（记得穿厚袜）",
+      "best_hour": "正午满光反射 (10:30-14:00)",
+      "light_tip": "清晨逆光地板暗淡！务必10:00-14:30到访，镜头直接贴在本堂地板上拍1:1完美上下反转对称世界",
+      "hidden_gem_pair_id": "kyoto-rurikoin",
+      "pair_reason": "关东版的「超级琉璃光院」：地板反射面积大出数倍、无需抢预约票、门票更亲民且允许从容低机位拍摄",
+      "plan_b_warmer": "顺搭渡良濑溪谷铁道开放式小火车上行至足尾山间（海拔更高，早7-10天）",
+      "plan_b_cooler": "退回东京六义园与小石川后乐园（晚5-10天）",
+      "summary": "室町时代创建的临济宗古刹。秋季特别公开期间，光洁无瑕的28叠本堂地板将庭前百余株烈焰红枫与白砂枯山水完整反转成镜中之境。"
+    },
+    {
+      "id": "aichi-korankei",
+      "name_zh": "香岚溪（巴川待月桥4000株枫海）",
+      "name_ja": "香嵐渓（待月橋）",
+      "region": "关东与中部",
+      "prefecture": "爱知·丰田",
+      "tier": "名所",
+      "elevation_m": 254,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "大枫",
+        "山枫"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "水镜倒影",
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "轻徒步栈道",
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "溪谷全天开放（07:30前抵达零堵车）",
+      "reservation": "免预约",
+      "crowd_level": 5,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "名古屋地铁鹤舞线直通名铁至「净水站」或名铁「东冈崎站」换乘巴士约50-60分钟",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "巴川沿岸红叶隧道、待月桥与足助屋敷民俗村全程平坦步道（无需登顶饭盛山也很完整）",
+      "best_hour": "蓝调夜枫 (16:30-19:30)",
+      "light_tip": "日落17:00点灯亮起瞬间，站巴川桥回望朱红待月桥与身后整座金色发光的饭盛山倒映河面",
+      "hidden_gem_pair_id": "aichi-obara-shikizakura",
+      "pair_reason": "同在爱知县丰田市内（车程35分钟），小原四季樱能看到全世界罕见的「1万株粉白秋樱 × 烈火红枫」同框",
+      "plan_b_warmer": "转往岐阜惠那峡或长野阿智村昼神温泉",
+      "plan_b_cooler": "转往名古屋市区德川园、白鸟庭园夜枫（11月下旬–12月初）或静冈热海梅园",
+      "summary": "1634年香积寺参荣禅师诵经植枫发源的东海第一红叶名所。11种共4000株槭树把整座饭盛山与巴川染成金红海洋。"
+    },
+    {
+      "id": "aichi-obara-shikizakura",
+      "name_zh": "丰田·小原四季樱（春樱秋枫奇迹同框）",
+      "name_ja": "小原の四季桜（川見四季桜の里）",
+      "region": "关东与中部",
+      "prefecture": "爱知·丰田",
+      "tier": "穴场",
+      "elevation_m": 300,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "山枫",
+        "四季樱"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "轻徒步栈道"
+      ],
+      "illumination": false,
+      "early_access": "全天开放",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "名铁丰田市站乘とよたおいでん巴士小原·丰田线至「上仁木」站（红叶季有香岚溪联动路线或包车串联）",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "川见四季樱之里河岸平地即可仰拍满山粉红交织，无需爬陡坡",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "川见药师寺山坡1200株粉白四季樱与深红槭树1:1混植，用中长焦填满画面极具超现实童话感",
+      "hidden_gem_pair_id": "aichi-korankei",
+      "pair_reason": "上午看小原粉樱配红枫奇观，傍晚去香岚溪看4000株夜枫点灯，一日集齐日本秋季最奢侈双景",
+      "plan_b_warmer": "前往海拔更高的茶臼山高原",
+      "plan_b_cooler": "回名古屋城与白鸟庭园水镜夜枫",
+      "summary": "一年两度开花的珍稀「四季樱」在11月中下旬迎来比春季更盛大的满开，漫山粉白花云与火红伊吕波枫同框竞艳。"
+    },
+    {
+      "id": "tokyo-rikugien",
+      "name_zh": "东京·六义园（江户大名水镜庭园）",
+      "name_ja": "六義園",
+      "region": "关东与中部",
+      "prefecture": "东京·文京区",
+      "tier": "名所",
+      "elevation_m": 25,
+      "peak_start": 7,
+      "peak_end": 8,
+      "peak_label": "11月下旬 ~ 12月上旬",
+      "species": [
+        "伊吕波枫",
+        "银杏",
+        "榉树"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "水镜倒影",
+        "额缘框景"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "09:00开园（夜间特别公开需提前购预约票）",
+      "reservation": "建议抢早朝/船票",
+      "crowd_level": 4,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "JR山手线/东京Metro南北线「驹込站」步行仅2分钟即达染井门",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "典型回游式筑山泉水庭园，除藤代峠小土丘外环湖主路100%平坦宽敞，适合全家漫步",
+      "best_hour": "蓝调夜枫 (16:30-19:30)",
+      "light_tip": "日间去西北角深处的「山阴桥（つつじ茶屋）」茅草亭拍溪涧红枫；夜场重点拍渡月桥与中之岛水镜",
+      "hidden_gem_pair_id": "tokyo-koishikawa",
+      "pair_reason": "同为文京区江户初期大名庭园，3站地铁外的「小石川后乐园」红枫密度更高且无夜场抢票焦虑",
+      "plan_b_warmer": "改往西郊JR直达的高尾山缆车（海拔599m，早约10-14天）或国营昭和纪念公园",
+      "plan_b_cooler": "转往热海梅园（日本最晚红叶，持续至12月中旬）或清澄庭园",
+      "summary": "五代将军德川纲吉侧用人柳泽吉保耗时七年营造的和歌名园。都心高楼退隐于林线之外，吹上茶屋临水品抹茶尽显江户风雅。"
+    },
+    {
+      "id": "tokyo-koishikawa",
+      "name_zh": "东京·小石川后乐园（都心通天桥秘境）",
+      "name_ja": "小石川後楽園",
+      "region": "关东与中部",
+      "prefecture": "东京·文京区",
+      "tier": "穴场",
+      "elevation_m": 15,
+      "peak_start": 7,
+      "peak_end": 8,
+      "peak_label": "11月下旬 ~ 12月上旬",
+      "species": [
+        "伊吕波枫",
+        "大枫",
+        "银杏"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "水镜倒影",
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": false,
+      "early_access": "09:00开园",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "都营大江户线/JR/Metro「饭田桥站」步行3分钟即达",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "环绕大泉水的步道平坦幽深，仅通天桥小溪段有数级矮石阶，设有无障碍绕行道",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "09:00第一波入园直奔朱漆「通天桥」与「圆月桥」，明水户德川家在此微缩了京都岚山大堰川与东福寺精髓",
+      "hidden_gem_pair_id": "tokyo-rikugien",
+      "pair_reason": "虽紧邻东京巨蛋却奇异地隔绝尘嚣，数百株伊吕波枫围绕大泉水与朱桥，游客密度远低于新宿御苑",
+      "plan_b_warmer": "转往昭和纪念公园银杏并木或奥多摩御岳溪谷",
+      "plan_b_cooler": "步行/乘车10分钟搭配东京大学本乡校区百年大银杏落叶金毯（常持续至12月10日）",
+      "summary": "取范仲淹「先天下之忧而忧，后天下之乐而乐」命名的江户最古老大名庭园。微缩京都岚山与东福寺意境，12月初深红达到极致。"
+    },
+    {
+      "id": "tokyo-ginkgo-todai",
+      "name_zh": "明治神宫外苑 & 东大本乡银杏并木",
+      "name_ja": "明治神宮外苑・東京大学本郷銀杏並木",
+      "region": "关东与中部",
+      "prefecture": "东京·港区/文京区",
+      "tier": "名所",
+      "elevation_m": 30,
+      "peak_start": 7,
+      "peak_end": 8,
+      "peak_label": "11月下旬 ~ 12月上旬",
+      "species": [
+        "银杏"
+      ],
+      "color_tone": "帝王金黄",
+      "aesthetics": [
+        "银杏金毯",
+        "额缘框景"
+      ],
+      "experiences": [
+        "轻徒步栈道"
+      ],
+      "illumination": true,
+      "early_access": "全天开放（07:30清晨散步最佳）",
+      "reservation": "免预约",
+      "crowd_level": 4,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "Metro银座线「外苑前站」或「青山一丁目站」步行3分钟；东大乘南北线「东大前站」即达",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "100%平坦城市人行大道与大学林荫道，无任何台阶障碍",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "外苑拍圣德纪念绘画馆中轴线四列修剪成尖塔形的146株银杏；若嫌人多，去东大赤门至安田讲堂拍哥特拱廊框住的参天金毯！",
+      "hidden_gem_pair_id": "tokyo-koishikawa",
+      "pair_reason": "东大本乡校区步行至小石川后乐园仅15分钟，可实现「顶级帝王黄银杏 + 顶级深绯大名枫园」半日无缝双拼",
+      "plan_b_warmer": "转往立川市「国营昭和纪念公园」运河银杏大道（早约10天，11月中旬已全黄）",
+      "plan_b_cooler": "去皇居东御苑与日比谷公园收尾",
+      "summary": "东京现代都市秋色的黄金勋章。从青山通笔直延伸的尖顶银杏走廊，与东大百年哥特红砖拱门下的厚重金叶地毯，定义了东京的初冬浪漫。"
+    },
+    {
+      "id": "toyama-tateyama",
+      "name_zh": "立山黑部阿尔卑斯路线（大观峰三段染）",
+      "name_ja": "立山黒部アルペンルート（室堂・タンボ平）",
+      "region": "北陆与山阴山阳四国",
+      "prefecture": "富山·立山",
+      "tier": "名所",
+      "elevation_m": 2316,
+      "peak_start": 1,
+      "peak_end": 3,
+      "peak_label": "9月下旬 ~ 10月中旬",
+      "species": [
+        "七度灶",
+        "岳桦",
+        "山枫"
+      ],
+      "color_tone": "三段染奇观",
+      "aesthetics": [
+        "高山三段染",
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "高空缆车",
+        "铁道小火车"
+      ],
+      "illumination": false,
+      "early_access": "扇泽/立山站官网预约首班07:30电车",
+      "reservation": "建议抢早朝/船票",
+      "crowd_level": 4,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "北陆新干线富山站转富山地方铁道至立山站，或长野站乘特急巴士至扇泽站，6种交通工具横穿全线",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "核心交通站之间有缆车与隧道电车无缝衔接（仅换乘大厅有常规楼梯），不徒步也能看尽大观峰与黑部水库",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "10月上旬站在大观峰乘无支柱立山空中缆车俯拍脚下「タンボ平（田圃平）」，白雪峰顶+红黄谷底同框封神",
+      "hidden_gem_pair_id": "toyama-kurobe-gorge",
+      "pair_reason": "10月中下旬高海拔室堂落叶后，红叶带刚好下移至山脚宇奈月的黑部峡谷小火车，形成完美海拔接力",
+      "plan_b_warmer": "重点停留海拔2450m的室堂平御厨池（9月下旬即红）",
+      "plan_b_cooler": "下移至海拔1455m的黑部水库与海拔977m的弥陀原、称名瀑布（10月下旬–11月初）",
+      "summary": "一条横跨2000米垂直高差的「移动红叶博物馆」。无论9月底至11月初哪一天进入，总有一段海拔正处于巅峰见顷。"
+    },
+    {
+      "id": "toyama-kurobe-gorge",
+      "name_zh": "黑部峡谷铁道（宇奈月トロッコ小火车）",
+      "name_ja": "黒部峡谷鉄道 トロッコ電車",
+      "region": "北陆与山阴山阳四国",
+      "prefecture": "富山·黑部",
+      "tier": "穴场",
+      "elevation_m": 450,
+      "peak_start": 5,
+      "peak_end": 6,
+      "peak_label": "11月上旬 ~ 11月中旬",
+      "species": [
+        "山枫",
+        "山毛榉",
+        "日本杉"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "铁道小火车",
+        "红叶秘汤"
+      ],
+      "illumination": false,
+      "early_access": "宇奈月站早08:00起密集发车",
+      "reservation": "建议抢早朝/船票",
+      "crowd_level": 3,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "北陆新干线「黑部宇奈月温泉站」换乘富山地方铁道25分钟直达宇奈月温泉站",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "全程乘窄轨观光小火车穿行41条隧道与21座桥梁（11月寒风凉，带长辈建议选有窗的リラックス客车厢！）",
+      "best_hour": "正午满光反射 (10:30-14:00)",
+      "light_tip": "出发前先走宇奈月站旁步行5分钟的「山彦展望台」，俯拍橘色小火车驶过鲜红「新山彦铁桥」的标志性大片",
+      "hidden_gem_pair_id": "toyama-tateyama",
+      "pair_reason": "免去高原换乘奔波，坐着复古小火车深入日本最深V字峡谷并入住美肌泉宇奈月温泉",
+      "plan_b_warmer": "转往新潟清津峡溪谷隧道或苗场龙之缆车（Dragondola，海拔更高早10天）",
+      "plan_b_cooler": "乘北陆新干线35分钟去金泽兼六园看「雪吊×红枫」（11月中下旬正盛）",
+      "summary": "原本为水力发电修建的秘境工程窄轨铁道。翡翠色黑部川在百米脚下咆哮，两岸峭壁层林尽染，偶有野生日本猕猴跃过铁桥。"
+    },
+    {
+      "id": "ishikawa-kenrokuen",
+      "name_zh": "金泽·兼六园（徽轸灯笼与雪吊夜枫）",
+      "name_ja": "金沢 兼六園",
+      "region": "北陆与山阴山阳四国",
+      "prefecture": "石川·金泽",
+      "tier": "名所",
+      "elevation_m": 50,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "山樱红叶",
+        "黑松"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "水镜倒影",
+        "额缘框景"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "清晨免费早朝开园（约05:00/06:00–07:45，本地人晨练秘诀！）",
+      "reservation": "免预约",
+      "crowd_level": 4,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "JR金泽站乘城下町金泽周游巴士15分钟即达桂坂口",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "园内设完善的无障碍缓坡路线，推轮椅与婴儿车可畅游霞池、瓢池与时雨亭茶室",
+      "best_hour": "破晓朝雾 (06:00-07:30)",
+      "light_tip": "利用金泽独有的「早朝免费入园制」早上06:30进去，独享空无一人的徽轸灯笼水镜与唐崎松几何雪吊绳索！",
+      "hidden_gem_pair_id": "shimane-adachi",
+      "pair_reason": "同为日本造园最高殿堂，兼六园展露加贺百万石回游大气，足立美术馆则将现代建筑框景借景推至巅峰",
+      "plan_b_warmer": "乘巴士50分钟前往白山白川乡白色公路或那谷寺奇岩红叶（早7-10天）",
+      "plan_b_cooler": "转往金泽市区长町武家屋敷土墙与加贺山中温泉鹤仙溪",
+      "summary": "日本三大名园之首。每年11月1日起工匠为古松架起放射状金色「雪吊」防雪绳，形成全世界唯有金泽可见的「雪吊几何线 × 霞池丹枫」绝景。"
+    },
+    {
+      "id": "shimane-adachi",
+      "name_zh": "足立美术馆（活体挂轴借景庭园）",
+      "name_ja": "足立美術館",
+      "region": "北陆与山阴山阳四国",
+      "prefecture": "岛根·安来",
+      "tier": "穴场",
+      "elevation_m": 40,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "赤松",
+        "杜鹃"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "额缘框景",
+        "水镜倒影"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": false,
+      "early_access": "09:00开馆（坐首班免费接驳车先冲枯山水大庭）",
+      "reservation": "免预约",
+      "crowd_level": 3,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "JR山阴本线「安来站」出站即乘美术馆免费接驳巴士20分钟直达正门",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "100%室内空调恒温玻璃长廊与无障碍电梯观景，风吹不着雨淋不到，带高龄长辈舒适度全日本第一",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "站在「生之额缘」与「生之挂轴」墙洞前，看白砂、赤松与背后借景的秋色群山化作横山大观真迹般的立体日本画",
+      "hidden_gem_pair_id": "ishikawa-kenrokuen",
+      "pair_reason": "连续20余年获美国《日本庭园专门志》评为日本第一，无论晴雨皆完美呈现零落叶杂质的极致人工美学",
+      "plan_b_warmer": "转往鸟取大山（伯耆富士）键挂峠山毛榉红叶（10月下旬–11月初）",
+      "plan_b_cooler": "顺游松江城堀川游船与由志园夜间水中红叶点灯（持续至11月底）",
+      "summary": "「庭园本身亦是一幅日本画」。创始者足立全康买下远方借景山林以确保四季色调纯粹，透过美术馆墙窗框出惊心动魄的秋山枯山水。"
+    },
+    {
+      "id": "hiroshima-miyajima",
+      "name_zh": "宫岛·红叶谷公园 & 大圣院",
+      "name_ja": "宮島 もみじ谷公園・大聖院",
+      "region": "北陆与山阴山阳四国",
+      "prefecture": "广岛·廿日市",
+      "tier": "名所",
+      "elevation_m": 30,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "大枫"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "水镜倒影",
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "高空缆车",
+        "溪谷游船",
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "JR宫岛渡轮清晨06:25起航（住岛上一晚独享清晨空岛！）",
+      "reservation": "免预约",
+      "crowd_level": 4,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "广岛站乘JR山阳本线28分钟至宫岛口，换乘JR渡轮10分钟登岛（JR西日本Pass全包）",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "严岛神社至红叶谷公园入口及红叶桥段平坦好走（大圣院与弥山缆车站略有台阶，有免费接驳小巴上缆车站）",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "08:30一日游大军上岛前先拍红叶谷「红叶桥」朱栏与野生小鹿同框，午后避人群钻进真言宗古刹「大圣院」看五百罗汉戴毛线帽配红枫",
+      "hidden_gem_pair_id": "okayama-sogenji",
+      "pair_reason": "同处山阳新干线1小时圈，冈山曹源寺是欧美禅修僧侣守护的真正清寂红叶禅林",
+      "plan_b_warmer": "转往广岛县北部三段峡（乘渡船穿黑渊峡谷，早约10-14天）或帝释峡",
+      "plan_b_cooler": "转往广岛市区缩景园夜枫或山口岩国锦带桥红叶谷公园",
+      "summary": "「日本三景」安艺宫岛的秋日高光。海上朱漆大鸟居后方，弥山原始林脚下700株伊吕波枫燃遍山谷，现烤红叶馒头香气弥漫参道。"
+    },
+    {
+      "id": "okayama-sogenji",
+      "name_zh": "冈山·曹源寺 & 后乐园",
+      "name_ja": "岡山 曹源寺・岡山後楽園",
+      "region": "北陆与山阴山阳四国",
+      "prefecture": "冈山·冈山市",
+      "tier": "穴场",
+      "elevation_m": 35,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "黑松",
+        "银杏"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "水镜倒影",
+        "额缘框景"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "曹源寺08:00开山；后乐园夜间「幻想庭园」点灯极美",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "JR冈山站乘两备巴士约20分钟至「曹源寺」站下车步行5分钟",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "曹源寺笔直百米松林参道与本堂池泉庭园均平坦开阔；后乐园更是全日本最平坦草坪名园",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "白日去曹源寺静看池泉倒映三重塔与丹枫（注意云水僧修行道场保持轻声），傍晚回后乐园看乌城与千入之林夜枫",
+      "hidden_gem_pair_id": "hiroshima-miyajima",
+      "pair_reason": "晴天之国冈山降雨极少，曹源寺几乎零旅游团，可静坐廊下独享备前藩池田家菩提寺的深秋",
+      "plan_b_warmer": "北上冈山县高梁市「吹屋故乡馆」赤铜石州瓦古街或蒜山高原",
+      "plan_b_cooler": "转往仓敷美观地区白壁柳岸红叶或高松栗林公园",
+      "summary": "冈山藩主池田纲政创建的临济宗大寺。多国云水僧在此清修打扫，一尘不染的沙砾参道与后山池泉红叶透出凛冽纯净的禅风。"
+    },
+    {
+      "id": "kagawa-kankakei",
+      "name_zh": "小豆岛·寒霞溪（山海奇岩云端缆车）",
+      "name_ja": "小豆島 寒霞渓ロープウェイ",
+      "region": "北陆与山阴山阳四国",
+      "prefecture": "香川·小豆岛",
+      "tier": "名所",
+      "elevation_m": 612,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "山枫",
+        "伊吕波枫",
+        "常绿栎"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "高空缆车",
+        "溪谷游船"
+      ],
+      "illumination": false,
+      "early_access": "缆车08:30首班运行",
+      "reservation": "免预约",
+      "crowd_level": 3,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "高松港/姬路港/冈山新冈山港乘渡轮登小豆岛，草壁港/池田港乘橄榄巴士至红云亭缆车站",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "5分钟缆车飞越深谷直达山顶鹰取展望台，山顶全平路无障碍，吃一串橄榄牛可乐饼俯瞰濑户内海",
+      "best_hour": "正午满光反射 (10:30-14:00)",
+      "light_tip": "乘缆车下山时抢占车头靠海玻璃位！前景是火山侵蚀奇岩与火红枫谷，远景是蔚蓝濑户内海星罗棋布的岛屿",
+      "hidden_gem_pair_id": "kagawa-ritsurin",
+      "pair_reason": "高松港一船之隔：上午小豆岛高空看山海红叶奇观，傍晚回高松栗林公园乘和船看百年偃月桥夜枫",
+      "plan_b_warmer": "转往德岛县祖谷溪（小便小僧断崖与奥祖谷二重藤桥，海拔高早10天）",
+      "plan_b_cooler": "留在高松栗林公园（平地晚5-8天，常红至12月初）",
+      "summary": "1300万年前火山活动雕琢出的奇岩大峡谷，全日本唯一集齐「蓝天、碧海、奇峰、红叶、索道」五重视觉奇观的海岛红叶圣地。"
+    },
+    {
+      "id": "kagawa-ritsurin",
+      "name_zh": "高松·栗林公园（南湖和船与夜枫水镜）",
+      "name_ja": "高松 栗林公園",
+      "region": "北陆与山阴山阳四国",
+      "prefecture": "香川·高松",
+      "tier": "穴场",
+      "elevation_m": 15,
+      "peak_start": 7,
+      "peak_end": 8,
+      "peak_label": "11月下旬 ~ 12月上旬",
+      "species": [
+        "伊吕波枫",
+        "黑松"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "水镜倒影",
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "溪谷游船",
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "深秋清晨06:30即开园！（全国最早开园的大名庭园）",
+      "reservation": "建议抢早朝/船票",
+      "crowd_level": 2,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "JR栗林公园北口站步行3分钟，或琴电栗林公园站步行10分钟",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "75公顷平坦大庭园（仅飞来峰小坡有几级缓阶），掬月亭品茶与乘南湖和船极度优雅省力",
+      "best_hour": "蓝调夜枫 (16:30-19:30)",
+      "light_tip": "提前在官网预约「南湖周游和船」（含夜间点灯特别船班！），登上飞来峰俯拍偃月桥、和船与「枫岸」烈焰倒影",
+      "hidden_gem_pair_id": "kagawa-kankakei",
+      "pair_reason": "《米其林绿色指南》三星最高评价（专程前往亦值得），面积比后乐园与兼六园更大，游客却清静从容得多",
+      "plan_b_warmer": "乘琴电去金刀比罗宫表参道或大洼寺（四国遍路结愿寺大银杏与红枫，早10天）",
+      "plan_b_cooler": "12月上旬正是栗林公园「枫岸」最后高潮，无需切换",
+      "summary": "一步一景、借景紫云山的四百年松平藩大名庭园。千株匠心修剪的古黑松苍翠欲滴，将南湖「枫岸」一侧连绵的伊吕波枫衬得如火龙卧波。"
+    },
+    {
+      "id": "kyoto-sanzenin",
+      "name_zh": "京都大原·三千院（杉林绿苔与童地藏）",
+      "name_ja": "京都 大原 三千院",
+      "region": "关西古典核心",
+      "prefecture": "京都·洛北",
+      "tier": "名所",
+      "elevation_m": 260,
+      "peak_start": 5,
+      "peak_end": 6,
+      "peak_label": "11月上旬 ~ 11月中旬",
+      "species": [
+        "伊吕波枫",
+        "北山杉"
+      ],
+      "color_tone": "红绿苔毯",
+      "aesthetics": [
+        "苔庭敷红叶",
+        "额缘框景"
+      ],
+      "experiences": [
+        "古刹茶席",
+        "轻徒步栈道"
+      ],
+      "illumination": false,
+      "early_access": "11月提早至08:30开门（08:15抵门口拍空境）",
+      "reservation": "免预约",
+      "crowd_level": 4,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "地铁乌丸线坐到终点「国际会馆站」，换乘京都巴士19路23分钟直达大原（比从京都站坐17路快且不堵！）",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "巴士站至山门约10分钟溪畔缓上坡参道，院内有清园苔地步道平缓舒适",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "清晨斜光穿过高耸北山杉林洒在往生极乐院前的天鹅绒绿苔与散落红枫上，蹲下平视拍微笑小地藏",
+      "hidden_gem_pair_id": "kyoto-hosenin",
+      "pair_reason": "90%游客逛完三千院便原路折返，殊不知再往参道深处多走3分钟就是京都额缘庭园巅峰「宝泉院」",
+      "plan_b_warmer": "转乘比叡山巴士上行至海拔700m的延历寺横川中堂（京都最早红叶，10月下旬–11月初）",
+      "plan_b_cooler": "回京都市区东山或洛中平地寺院（晚7-12天）",
+      "summary": "大原山村云雾滋养出的天台宗门迹寺院。聚碧园与有清园厚实如毯的碧绿杉苔承接飘零丹枫，红绿互补色纯净得洗净尘心。"
+    },
+    {
+      "id": "kyoto-hosenin",
+      "name_zh": "京都大原·宝泉院（盘桓园额缘画框）",
+      "name_ja": "京都 大原 宝泉院（額縁庭園）",
+      "region": "关西古典核心",
+      "prefecture": "京都·洛北",
+      "tier": "穴场",
+      "elevation_m": 270,
+      "peak_start": 5,
+      "peak_end": 6,
+      "peak_label": "11月上旬 ~ 11月中旬",
+      "species": [
+        "伊吕波枫",
+        "五叶松",
+        "孟宗竹"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "额缘框景",
+        "苔庭敷红叶"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "09:00开门（秋季有少量静谧夜间点灯日）",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "同三千院路线，从三千院御殿门继续往胜林院深处步行3分钟即达",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "入室即坐榻榻米（提供矮凳关照膝盖不便长辈！），门票自带现点宇治抹茶与肉桂和果子",
+      "best_hour": "正午满光反射 (10:30-14:00)",
+      "light_tip": "退到客殿最深处用广角端（24mm）把两侧黑木柱、上方血天井横梁与下方榻榻米完整纳入框景",
+      "hidden_gem_pair_id": "kyoto-sanzenin",
+      "pair_reason": "京都「额缘庭园」一词的鼻祖。边品茶边把竹耳朵贴近廊下竹筒倾听地下双水琴窟叮咚清音，五感俱足",
+      "plan_b_warmer": "顺访大原西侧山麓的寂光院",
+      "plan_b_cooler": "乘巴士南下八濑或一乘寺圆光寺、诗仙堂",
+      "summary": "「盘桓」意为流连忘返不忍离去。以客殿柱梁为天然画框，框住树龄700年的近江富士五叶松、翠竹与深秋火红槭影。"
+    },
+    {
+      "id": "kyoto-rurikoin",
+      "name_zh": "京都八濑·琉璃光院（黑漆书院倒影）",
+      "name_ja": "京都 八瀬 瑠璃光院",
+      "region": "关西古典核心",
+      "prefecture": "京都·洛北",
+      "tier": "名所",
+      "elevation_m": 160,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "山枫"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "床红叶倒影",
+        "苔庭敷红叶",
+        "额缘框景"
+      ],
+      "experiences": [
+        "铁道小火车",
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "旺季11月实行官网分时段预约（夜间包场限JR东海/旅行社）",
+      "reservation": "强制提前预约",
+      "crowd_level": 5,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "出町柳站乘叡山电铁本线14分钟至终点「八濑比叡山口站」，沿高野川步行5分钟即达",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "山门及书院上二楼有木楼梯与石阶，不适合轮椅，一般长辈慢行无碍",
+      "best_hour": "正午满光反射 (10:30-14:00)",
+      "light_tip": "选11月中旬「绿黄橙红四色混交期」比全红期倒影更立体！手机/相机镜头紧贴写经桌边缘俯角10度即可拍出无路人对称倒影",
+      "hidden_gem_pair_id": "kyoto-jissoin",
+      "pair_reason": "若没抢到琉璃光院预约或嫌¥2000门票人多，乘叡电另一分支去岩仓实相院或去京都御苑闲院宫邸迹均可看绝美床红叶",
+      "plan_b_warmer": "从八濑站直接乘比叡山登山缆车+索道上延历寺（高差500米，早10天）",
+      "plan_b_cooler": "坐叡电回出町柳逛下鸭神社糺之森（京都最晚红叶，12月上旬正红）",
+      "summary": "大正至昭和初年京都名匠中村外二与佐野藤右卫门联手改建的数寄屋山庄。书院二楼黑漆长案将窗外比叡山麓的斑斓秋光幻化为琉璃净土。"
+    },
+    {
+      "id": "kyoto-jissoin",
+      "name_zh": "京都岩仓·实相院门迹 & 莲华寺",
+      "name_ja": "京都 岩倉 実相院門跡・蓮華寺",
+      "region": "关西古典核心",
+      "prefecture": "京都·洛北",
+      "tier": "穴场",
+      "elevation_m": 130,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "床红叶倒影",
+        "额缘框景",
+        "水镜倒影"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": false,
+      "early_access": "09:00开门",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "地铁国际会馆站乘京都巴士24路10分钟至「岩仓实相院」终站；回程顺停上高野「莲华寺」",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "皇族门迹书院开阔平坦，比叡山借景枯山水与池泉双庭皆可坐观",
+      "best_hour": "正午满光反射 (10:30-14:00)",
+      "light_tip": "实相院「泷之间」正统床红叶为保护文物室内禁拍（庭园可拍）；想亲手拍额缘水镜，回程停靠5分钟车程外的「莲华寺」书院可自由静拍！",
+      "hidden_gem_pair_id": "kyoto-rurikoin",
+      "pair_reason": "日本「床もみじ」注册商标的正宗发源地！因泷之间禁手机喧哗，保住了琉璃光院早已失去的皇室门迹肃穆气场",
+      "plan_b_warmer": "北上鞍马寺缆车或贵船神社灯笼石阶",
+      "plan_b_cooler": "南下京都御苑「闲院宫邸迹收纳展示馆」（免费且允许拍摄地板床红叶，11月底–12月初见顷！）",
+      "summary": "旧皇族出家担任住持的门迹寺院。漆黑古木地板历经数百年擦拭，无需任何现代清漆，仅凭岁月包浆便将庭院烈火般的槭树悄然映入暗室。"
+    },
+    {
+      "id": "kyoto-enkohji",
+      "name_zh": "京都一乘寺·圆光寺（十牛之庭早朝敷红叶）",
+      "name_ja": "京都 一乗寺 圓光寺",
+      "region": "关西古典核心",
+      "prefecture": "京都·洛北",
+      "tier": "名所",
+      "elevation_m": 120,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "孟宗竹"
+      ],
+      "color_tone": "红绿苔毯",
+      "aesthetics": [
+        "额缘框景",
+        "苔庭敷红叶"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": false,
+      "early_access": "官网开放07:30/08:00「早朝特别拜观」限额70-100人！",
+      "reservation": "强制提前预约",
+      "crowd_level": 3,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "叡山电铁「一乘寺站」步行13分钟（沿途可吃一乘寺拉面激战区名店或逛惠文社书店）",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "奔龙庭枯山水、十牛之庭书院与水琴窟平缓，仅后山德川家康东照宫墓所有石阶展望台（可俯瞰京都市景）",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "一定要抢07:30/08:00早朝场！第一缕晨光斜穿竹林照亮绿苔上的红叶绒毯，蹲拍水琴窟手水钵上精心摆放的两片红枫与小石像",
+      "hidden_gem_pair_id": "kyoto-konpukuji",
+      "pair_reason": "同在一乘寺山麓步行6分钟可达的诗仙堂与金福寺无需预约，芭蕉庵草堂与红叶白砂同样清雅绝伦",
+      "plan_b_warmer": "乘叡电继续北上贵船口看「红叶隧道」与贵船神社",
+      "plan_b_cooler": "11月底至12月初圆光寺枝头虽疏，但正是十牛之庭「敷红叶」红地毯最厚实的巅峰期！",
+      "summary": "德川家康于1601年创办的京都学校旧址。从书院樟木柱间望出去，苍苔、卧牛奇石、燃烧红枫与深处翠竹层层递进，预约分流后体验极佳。"
+    },
+    {
+      "id": "kyoto-konpukuji",
+      "name_zh": "京都一乘寺·诗仙堂 & 金福寺",
+      "name_ja": "京都 一乗寺 詩仙堂・金福寺",
+      "region": "关西古典核心",
+      "prefecture": "京都·洛北",
+      "tier": "穴场",
+      "elevation_m": 115,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "吊钟花",
+        "皋月杜鹃"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "额缘框景",
+        "苔庭敷红叶"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": false,
+      "early_access": "09:00开门",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "叡山电铁「一乘寺站」步行12-15分钟，与圆光寺相距仅400米",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "文人隐居山庄尺度精巧，坐榻榻米听「添水（鹿威し）」竹筒清脆敲石声",
+      "best_hour": "正午满光反射 (10:30-14:00)",
+      "light_tip": "诗仙堂修剪成浑圆球状的杜鹃灌木丛承托上方火红槭树；金福寺从枯山水白砂仰望山坡上松尾芭蕉曾旅居的茅草庵与漫山枫海",
+      "hidden_gem_pair_id": "kyoto-enkohji",
+      "pair_reason": "未预约到圆光寺时的零落差神仙替代，充满江户汉诗人与俳句大师松尾芭蕉、与谢芜村的隐逸山居气息",
+      "plan_b_warmer": "转往修学院离宫（提前官网预约）或曼殊院门迹",
+      "plan_b_cooler": "南下哲学之道起点的法然院茅草山门与真如堂",
+      "summary": "石川丈山隐居30年的凹凸窠山庄与芭蕉结庵旧地。没有宏大殿宇的威压，唯有白砂波纹、浑圆绿篱、竹筒惊鹿声与静静燃烧的山麓秋枫。"
+    },
+    {
+      "id": "kyoto-eikando",
+      "name_zh": "京都东山·永观堂（禅林寺3000株岩垣红叶）",
+      "name_ja": "京都 永観堂（禅林寺）",
+      "region": "关西古典核心",
+      "prefecture": "京都·东山",
+      "tier": "名所",
+      "elevation_m": 85,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "吊钟花",
+        "银杏"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "水镜倒影",
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "JR东海EX提供「早朝贷切特别拜观」；夜场17:30开门（17:00提前排队抢蓝调时刻！）",
+      "reservation": "建议抢早朝/船票",
+      "crowd_level": 5,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "地铁东西线「蹴上站」步行13分钟（强烈推荐坐地铁而非挤京都市巴士5路！）",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "池泉庭园与放生池主线全平地（诸堂回廊卧龙廊与多宝塔有陡阶，夜场多宝塔不开放，平地核心区推车长辈极友好）",
+      "best_hour": "蓝调夜枫 (16:30-19:30)",
+      "light_tip": "夜场第一波入园直冲放生池东岸，拍石拱「极乐桥」、水中锦鲤与山上多宝塔同时映入黑镜池面的传世构图",
+      "hidden_gem_pair_id": "kyoto-shinnyodo",
+      "pair_reason": "日间永观堂门票¥1000且人山人海；从永观堂往北爬坡步行12分钟即达「真如堂」，境内三重塔枫海完全免费且本地人居多",
+      "plan_b_warmer": "往北步行至南禅寺最深处的奥院溪谷或搭车去洛北大原",
+      "plan_b_cooler": "步行8分钟去南禅寺天授庵或金戒光明寺（围墙高大背风，落叶晚3-5天）",
+      "summary": "自古在《古今和歌集》中便被冠以「红叶的永观堂」美誉。3000株古枫环抱放生池与曲折回廊，夜间暖光投射下如极乐净土降临人间。"
+    },
+    {
+      "id": "kyoto-shinnyodo",
+      "name_zh": "京都东山·真如堂（真正极乐寺三重塔） & 金戒光明寺",
+      "name_ja": "京都 真如堂（真正極楽寺）・金戒光明寺",
+      "region": "关西古典核心",
+      "prefecture": "京都·东山",
+      "tier": "穴场",
+      "elevation_m": 95,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "银杏"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "苔庭敷红叶",
+        "额缘框景"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "境内参道清晨06:00全免费开放！（夜间仅限预约制贷切特别拜观，无散客喧嚣！）",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "地铁蹴上站经南禅寺、永观堂步行20分钟，或乘市巴士至「真如堂前」步行6分钟",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "从东参道进入本堂与三重塔广场完全平坦宽阔（正门赤门有石阶可绕开），带长辈散步满分",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "清晨07:00无任何门票与游客，拍本堂背面低垂红枫与高耸三重塔同框；见顷尾声三重塔下石板路更是绝美敷红叶机位",
+      "hidden_gem_pair_id": "kyoto-eikando",
+      "pair_reason": "京都本地老爷爷老奶奶最爱的私房赏枫地，不收境内门票却坐拥东山最具古典比例的「三重塔×深绯参道」",
+      "plan_b_warmer": "往北步行10分钟看哲学之道旁的「法然院」茅草门与安乐寺吊钟花",
+      "plan_b_cooler": "真如堂本堂后侧背阴处红枫是京都著名晚熟株，常红至12月5日前后！",
+      "summary": "远离旅游大巴停靠点的神仙净土。赤门参道、庄严本堂与三层木塔被数百株浓密伊吕波枫层层包裹，隔壁金戒光明寺「紫云之庭」同样惊艳。"
+    },
+    {
+      "id": "kyoto-tofukuji",
+      "name_zh": "京都东山·东福寺（通天桥洗玉涧枫海）",
+      "name_ja": "京都 東福寺（通天橋）",
+      "region": "关西古典核心",
+      "prefecture": "京都·东山南部",
+      "tier": "名所",
+      "elevation_m": 50,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "通天红叶（三叶枫）"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "舞台峡谷俯瞰",
+        "额缘框景"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "常规11月提早至08:30开门；强烈推荐提前抢JR东海/旅行社「07:30早朝贷切」或「夜间限额贷切」！",
+      "reservation": "建议抢早朝/船票",
+      "crowd_level": 5,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "京都站乘JR奈良线仅1站（2分钟！）或京阪电车至「东福寺站」，步行10分钟经卧云桥即达",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "卧云桥、本坊八相之庭与通天桥廊道平坦，唯下到洗玉涧谷底溪边有坡道台阶",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "注意旺季峰值卧云桥与通天桥桥面中央有时设防拥堵禁拍规定！抢早朝包场不仅人少，而且完全允许在通天桥凸出观景台从容构图",
+      "hidden_gem_pair_id": "kyoto-komyoji",
+      "pair_reason": "若畏惧东福寺几万人排队的恐怖密度，乘JR往南15分钟去长冈京光明寺或步行12分钟去皇室菩提寺「泉涌寺」瞬间清净",
+      "plan_b_warmer": "东福寺境内塔头「天得院」与「芬陀院（雪舟寺）」早红株先变色，或转往伏见稻荷后山",
+      "plan_b_cooler": "重点观赏重森三玲设计的「本坊庭园（八相之庭）」青苔方格棋盘与落叶枯山水，四季皆神作",
+      "summary": "京都红叶体量之王。2000株包含宋代传入珍稀三叶枫（金橙色）与伊吕波枫填满洗玉涧溪谷，站在卧云桥与通天桥互望如立于燃烧红云之上。"
+    },
+    {
+      "id": "kyoto-komyoji",
+      "name_zh": "长冈京·总本山光明寺（百米红叶参道绒毯）",
+      "name_ja": "長岡京 光明寺（もみじ参道）",
+      "region": "关西古典核心",
+      "prefecture": "京都·乙训长冈京",
+      "tier": "穴场",
+      "elevation_m": 90,
+      "peak_start": 7,
+      "peak_end": 8,
+      "peak_label": "11月下旬 ~ 12月上旬",
+      "species": [
+        "伊吕波枫"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "苔庭敷红叶",
+        "额缘框景"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": false,
+      "early_access": "09:00开门（08:30排头位拍百米无人参道神图！）",
+      "reservation": "免预约",
+      "crowd_level": 3,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "京都站乘JR东海道线11分钟至「长冈京站」或阪急「长冈天神站」，转阪急巴士20分钟直达「旭が丘ホーム前」",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "上山表参道为宽阔微缓石阶「女人坂」，回程所经的压轴精华「红叶参道」则是完全平坦宽阔的砂砾大道！",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "进总门后别在表参道磨蹭，第一时间快速绕去出口侧的「药医门·红叶参道」，趁第一波大部队走完御影堂前拍下空无一人的红叶拱廊！",
+      "hidden_gem_pair_id": "kyoto-tofukuji",
+      "pair_reason": "索尼与JR东海经典电视广告取景地。拥有全关西最宽阔壮美的200米竹篱红叶隧道，11月底落叶期更是殿堂级敷红叶地毯",
+      "plan_b_warmer": "同在西山山系、打车15分钟可达的「善峯寺」（海拔350m，早约7-10天，可俯瞰整座京都盆地）",
+      "plan_b_cooler": "光明寺本身就是关西著名的晚枫名刹，12月第一周正是参道落红地毯巅峰",
+      "summary": "法然上人最初开演净土宗之地。两侧低矮竹垣夹道的药医门参道上，数百株古枫枝干在头顶合拢成血色苍穹，风起时漫天红雨。"
+    },
+    {
+      "id": "kyoto-arashiyama-tenryuji",
+      "name_zh": "京都岚山·天龙寺 & 宝严院 & 嵯峨野小火车",
+      "name_ja": "嵐山 天龍寺・宝厳院・嵯峨野トロッコ列車",
+      "region": "关西古典核心",
+      "prefecture": "京都·洛西",
+      "tier": "名所",
+      "elevation_m": 60,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "山枫",
+        "山樱红叶"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "水镜倒影",
+        "苔庭敷红叶"
+      ],
+      "experiences": [
+        "铁道小火车",
+        "溪谷游船",
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "天龙寺红叶季庭园早07:30提前开园！渡月桥06:30晨光空无一人",
+      "reservation": "建议抢早朝/船票",
+      "crowd_level": 5,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "JR嵯峨野线「嵯峨岚山站」/ 岚电「岚山站」/ 阪急「岚山站」三线直达",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "渡月桥河岸、天龙寺曹源池与隔壁「宝严院狮子吼之庭」全部平坦好走（小火车与保津川游船更是坐享全程）",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "07:00先拍大堰川渡月桥晨光，07:30第一波进天龙寺拍曹源池借景岚山倒影，从北门直穿竹林；晚上回宝严院看岚山唯一顶级夜枫！",
+      "hidden_gem_pair_id": "kyoto-okusaga-enrian",
+      "pair_reason": "避开岚山主街竹林的人山人海，往北深入奥嵯峨20分钟步程，厌离庵与祇王寺安静得能听见落叶擦过竹叶声",
+      "plan_b_warmer": "从岚山打车或乘巴士25分钟直奔海拔更高的「高雄神护寺·西明寺」（比岚山早7-10天！）",
+      "plan_b_cooler": "转往洛中东寺或京都御苑晚枫",
+      "summary": "平安贵族舟游千年的王朝风雅地。梦窗疏石作庭的曹源池将整座五彩斑斓的岚山与龟山借入水中，乘复古小火车穿保津峡更似画中行。"
+    },
+    {
+      "id": "kyoto-okusaga-enrian",
+      "name_zh": "京都奥嵯峨·厌离庵 & 祇王寺 & 爱宕念佛寺",
+      "name_ja": "奥嵯峨 厭離庵・祇王寺・愛宕念仏寺",
+      "region": "关西古典核心",
+      "prefecture": "京都·洛西",
+      "tier": "穴场",
+      "elevation_m": 110,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "杉苔"
+      ],
+      "color_tone": "红绿苔毯",
+      "aesthetics": [
+        "苔庭敷红叶",
+        "额缘框景"
+      ],
+      "experiences": [
+        "轻徒步栈道"
+      ],
+      "illumination": false,
+      "early_access": "爱宕念佛寺08:00开门；厌离庵仅每年11月1日–12月初秋季限定公开（09:00开门）！",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "建议从JR嵯峨岚山站直接打车10分钟到最高处的「爱宕念佛寺」（约¥1300），然后全程轻松下坡步行经鸟居本茅草街至祇王寺、厌离庵！",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "采用「打车到顶、顺坡往下逛」战术可省去80%爬坡体力，仅庵院入口有少量矮石阶",
+      "best_hour": "正午满光反射 (10:30-14:00)",
+      "light_tip": "厌离庵与祇王寺被高大竹林四面合围，上午10点后阳光射入小院，血红落叶铺满绿苔与时雨亭书院缘侧，微距与中焦必拍",
+      "hidden_gem_pair_id": "kyoto-arashiyama-tenryuji",
+      "pair_reason": "藤原定家编撰《小仓百人一首》的隐居草庵，全年仅在红叶季开门一个月，浓缩了京都最凄艳的血红苔庭美学",
+      "plan_b_warmer": "在鸟居本继续顺山路或巴士前往高雄三尾（神护寺/高山寺）",
+      "plan_b_cooler": "11月底至12月3日正是厌离庵与祇王寺满地落红铺满青苔的巅峰时刻",
+      "summary": "《平家物语》悲恋白拍子祇王削发隐居之所与藤原定家山庄。庭院极小却红得惊心动魄，落叶将青苔、茅屋与竹篱染成一首凝固的和歌。"
+    },
+    {
+      "id": "kyoto-toji-bishamondo",
+      "name_zh": "京都洛中·东寺（五重塔水镜） & 山科·毘沙门堂",
+      "name_ja": "東寺（教王護国寺）・山科 毘沙門堂",
+      "region": "关西古典核心",
+      "prefecture": "京都·洛中/山科",
+      "tier": "名所",
+      "elevation_m": 30,
+      "peak_start": 7,
+      "peak_end": 8,
+      "peak_label": "11月下旬 ~ 12月上旬",
+      "species": [
+        "伊吕波枫",
+        "山枫"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "水镜倒影",
+        "苔庭敷红叶"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "毘沙门堂勅使门参道清晨06:30免费拍无人敷红叶；东寺夜枫18:00开场（JR东海有先行入场票）",
+      "reservation": "免预约",
+      "crowd_level": 4,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "东寺距京都站步行仅15分钟（或近铁1站）；毘沙门堂从京都站乘JR仅1站（5分钟）至「山科站」步行18分钟或打车5分钟",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "东寺100%纯平地无台阶，轮椅推车畅通无阻；毘沙门堂若打车直达本堂侧坡道亦可免爬石阶",
+      "best_hour": "蓝调夜枫 (16:30-19:30)",
+      "light_tip": "清晨06:45去山科毘沙门堂拍勅使门宽阔石阶红叶地毯，傍晚17:45回东寺排头位拍55米日本最高木造五重塔与红叶水镜",
+      "hidden_gem_pair_id": "kyoto-shimogamo-gyoen",
+      "pair_reason": "同属11月底至12月上旬的京都压轴晚枫，京都御苑与下鸭神社完全免费、空间辽阔且零排队",
+      "plan_b_warmer": "从山科站乘东西线地铁2站去醍醐寺弁天堂（池泉朱桥水镜早约5天）",
+      "plan_b_cooler": "接续下鸭神社糺之森（可撑到12月10–14日）与西本愿寺大银杏",
+      "summary": "一早一晚镇守京都交通咽喉的两大压轴绝景：清晨在山科看晨露打湿千级落红台阶，入夜在洛中看平安京唯一遗留的五重古塔倒映绯红池水。"
+    },
+    {
+      "id": "kyoto-shimogamo-gyoen",
+      "name_zh": "京都洛中·下鸭神社糺之森 & 京都御苑（闲院宫邸床红叶）",
+      "name_ja": "下鴨神社 糺の森・京都御苑（閑院宮邸跡）",
+      "region": "关西古典核心",
+      "prefecture": "京都·洛中",
+      "tier": "穴场",
+      "elevation_m": 45,
+      "peak_start": 8,
+      "peak_end": 9,
+      "peak_label": "12月上旬 ~ 12月中旬",
+      "species": [
+        "伊吕波枫",
+        "榉树",
+        "银杏"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "床红叶倒影",
+        "银杏金毯",
+        "水镜倒影"
+      ],
+      "experiences": [
+        "轻徒步栈道",
+        "古刹茶席"
+      ],
+      "illumination": false,
+      "early_access": "糺之森与御苑公园清晨06:30全天免费开放（闲院宫邸09:00免费开馆）",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "京阪电车「出町柳站」步行8分钟入糺之森，逛完穿过鸭川跳乌龟石即入地铁「丸太町站/今出川站」旁的京都御苑",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "全程100%皇家林苑与原生森林平坦砂石路，长辈与孩童推车散步、喝申饼红豆汤零负担",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "12月上旬全京都名刹皆已枯枝时，糺之森瀬见小川的红叶才迎来金橙深红盛放！别忘了去御苑西南角免费的「闲院宫邸迹」拍地板倒影！",
+      "hidden_gem_pair_id": "kyoto-toji-bishamondo",
+      "pair_reason": "拯救12月迟到旅人的「京都最后一片红叶」，完全免费、无围墙束缚，尽显千年古都日常呼吸感",
+      "plan_b_warmer": "11月下旬到访时，重点看京都御苑内的巨型银杏黄叶毯与凝华洞红枫（比糺之森早10天）",
+      "plan_b_cooler": "即使12月中旬树梢渐疏，瀬见小川清流中漂满红黄落叶（「流红叶」）依然美不胜收",
+      "summary": "受鸭川与高野川汇流地下水温调节，世界遗产下鸭神社前的原生林「糺之森」每年12月上旬才压轴染红，为古都秋色画下最从容的休止符。"
+    },
+    {
+      "id": "shiga-keisokuji-kyorinbo",
+      "name_zh": "滋贺·鸡足寺（红叶绒毯神话） & 教林坊",
+      "name_ja": "滋賀 鶏足寺（旧飯福寺）・教林坊",
+      "region": "关西古典核心",
+      "prefecture": "滋贺·长滨/近江八幡",
+      "tier": "穴场",
+      "elevation_m": 180,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "山枫",
+        "孟宗竹"
+      ],
+      "color_tone": "红绿苔毯",
+      "aesthetics": [
+        "苔庭敷红叶",
+        "额缘框景"
+      ],
+      "experiences": [
+        "轻徒步栈道"
+      ],
+      "illumination": true,
+      "early_access": "鸡足寺08:30开放；教林坊夜间竹林巨石点灯17:30开启",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "京都站乘JR新快速至长滨「木之本站」（红叶季设循环巴士或打车10分钟至鸡足寺）；回京都途中停「安土站」打车10分钟访教林坊",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "鸡足寺停车场至参道约12分钟田园平缓乡道，核心参道石阶被封护禁止踩踏专供两侧平路拍摄，保护极佳",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "鸡足寺早已废弃无僧常驻，正因无人清扫，200株古枫落叶把整条青苔石阶铺成厚达数厘米的猩红天鹅绒通道！",
+      "hidden_gem_pair_id": "nara-park-tanzan",
+      "pair_reason": "距离京都仅40分钟JR车程，却能逃离90%海外观光客，独享近江古刹苍凉原始的落红美学",
+      "plan_b_warmer": "转往比叡山滋贺侧坂本「日吉大社」红叶桥（3000株枫树）或永源寺",
+      "plan_b_cooler": "转往大津「三井寺（园城寺）」或石山寺晚枫",
+      "summary": "摄影界公认的「全日本敷红叶第一圣地」。没有金碧辉煌的殿堂，唯有苍苔斑驳的矮石垣与漫天铺地的鲜红落叶，诉说着近江千年废寺的物哀。"
+    },
+    {
+      "id": "nara-park-tanzan",
+      "name_zh": "奈良公园（水谷茶屋神鹿） & 谈山神社十三重塔",
+      "name_ja": "奈良公園（浮見堂・水谷茶屋）・談山神社",
+      "region": "关西古典核心",
+      "prefecture": "奈良·奈良市/樱井",
+      "tier": "名所",
+      "elevation_m": 100,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "银杏",
+        "南京栌"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "水镜倒影",
+        "银杏金毯"
+      ],
+      "experiences": [
+        "轻徒步栈道",
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "奈良公园24小时免费开放（07:00晨雾小鹿封神！）",
+      "reservation": "免预约",
+      "crowd_level": 3,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "近铁奈良站步行10分钟入园；谈山神社从近铁樱井站乘巴士25分钟即达",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "奈良公园春日野、大佛池、水谷茶屋与浮见堂全程开阔平地草坪，带幼童喂小鹿与长辈散步满分（谈山神社山寺有台阶）",
+      "best_hour": "破晓朝雾 (06:00-07:30)",
+      "light_tip": "清晨07:00去「东大寺大佛池」拍金色大银杏+红枫+大佛殿屋顶倒影，再去「水谷茶屋」拍茅草屋红枫与林间神鹿",
+      "hidden_gem_pair_id": "shiga-keisokuji-kyorinbo",
+      "pair_reason": "既有奈良公园完全平坦亲子的神鹿晨光，又可南下樱井「关西日光」谈山神社看世界唯一木造十三重塔红叶",
+      "plan_b_warmer": "先去海拔450m的谈山神社与室生寺（比奈良市区早约7-10天！）或正历寺",
+      "plan_b_cooler": "留在奈良公园吉城川沿岸与依水园借景庭园（平地常红至12月初）",
+      "summary": "空间感比京都开阔十倍的古都秋野。百年大银杏洒下满地碎金，温顺小鹿卧在厚厚的黄叶与火红水谷茶屋旁，宛如上古神代绘卷。"
+    },
+    {
+      "id": "wakayama-koyasan",
+      "name_zh": "高野山（坛上伽蓝蛇腹道 & 宿坊晨钟）",
+      "name_ja": "高野山（壇上伽藍 蛇腹路）",
+      "region": "关西古典核心",
+      "prefecture": "和歌山·伊都郡",
+      "tier": "穴场",
+      "elevation_m": 800,
+      "peak_start": 4,
+      "peak_end": 5,
+      "peak_label": "10月下旬 ~ 11月上旬",
+      "species": [
+        "伊吕波枫",
+        "山枫",
+        "银杏",
+        "千年杉"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "苔庭敷红叶",
+        "水镜倒影"
+      ],
+      "experiences": [
+        "高空缆车",
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "住山上宿坊参加06:00早课勤行后，07:00独享晨雾缭绕的蛇腹道红叶隧道",
+      "reservation": "建议抢早朝/船票",
+      "crowd_level": 2,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "大阪难波乘南海电铁特急「高野号」至极乐桥，无缝换乘登山缆车5分钟上山转南海林间巴士（高野山世界遗产券全包）",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "虽处海拔800m山顶，但山上实为平坦开阔的莲花盆地！金刚峰寺、蛇腹道至奥之院参道全部平坦无陡坡",
+      "best_hour": "破晓朝雾 (06:00-07:30)",
+      "light_tip": "10月底至11月初来关西嫌京都还全绿？直接上高野山！清晨拍阳光穿透「蛇腹道」血红枫拱照亮朱红根本大塔",
+      "hidden_gem_pair_id": "osaka-minoo-katsuoji",
+      "pair_reason": "关西最早见顷的世界遗产圣地，比京都大阪平地早整整两周半，且山上50余座宿坊精进料理体验独步日本",
+      "plan_b_warmer": "高野山已是关西最高海拔古刹群，10月中旬起英灵殿与金刚三昧院即率先转红",
+      "plan_b_cooler": "乘南海电铁回大阪顺游箕面大瀑布与胜尾寺（11月中下旬正盛）",
+      "summary": "弘法大师空海开创1200年的天空宗教都市。海拔800米的清冽寒气孕育出关西最浓艳纯粹的深绯色，与千年巨杉、梵音晨雾共鸣。"
+    },
+    {
+      "id": "osaka-minoo-katsuoji",
+      "name_zh": "大阪箕面·胜尾寺（达摩云雾夜枫） & 箕面大瀑布",
+      "name_ja": "勝尾寺・箕面公園（箕面大滝）",
+      "region": "关西古典核心",
+      "prefecture": "大阪·箕面市",
+      "tier": "名所",
+      "elevation_m": 350,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "山枫"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "水镜倒影",
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "轻徒步栈道",
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "箕面泷道全天开放；胜尾寺08:00开门（11月周末有梦幻云雾夜枫特别点灯！）",
+      "reservation": "免预约",
+      "crowd_level": 4,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "大阪地铁御堂筋线北延线直达终点「箕面萱野站」（2024新开通极便利！），转阪急巴士20分钟直达胜尾寺正门！",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "箕面站至箕面大瀑布2.8km为全柏油无障碍缓坡（轮椅可推到瀑布前）；胜尾寺设无障碍迂回坡道可绕开本堂大石阶",
+      "best_hour": "蓝调夜枫 (16:30-19:30)",
+      "light_tip": "下午逛箕面泷道吃现炸「红叶天妇罗」，傍晚去胜尾寺：山门池塘定时喷出人工云海仙雾，成千上万只红色胜运小达摩藏在青苔红叶间极出片",
+      "hidden_gem_pair_id": "wakayama-koyasan",
+      "pair_reason": "距大阪梅田核心商圈仅30多分钟地铁车程，北急延伸线开通后无需自驾也能轻松打卡胜尾寺夜枫",
+      "plan_b_warmer": "转往六甲山高山植物园与有马温泉瑞宝寺公园（海拔高早10天）",
+      "plan_b_cooler": "回大阪市区大阪城公园银杏大道（1km黄金走廊）与大仙公园日本庭园（11月底–12月初）",
+      "summary": "关西最具趣味反差的双重秋景：一边是明治之森国定公园33米飞瀑配百年炸枫叶零食，一边是水雾缭绕、万千红色不倒翁守护的千年胜运古寺。"
+    },
+    {
+      "id": "saga-mifuneyama",
+      "name_zh": "佐贺武雄·御船山乐园（断崖15万坪水镜夜枫）",
+      "name_ja": "武雄 御船山楽園（たまゆらの夕べ）",
+      "region": "九州秘境",
+      "prefecture": "佐贺·武雄温泉",
+      "tier": "名所",
+      "elevation_m": 50,
+      "peak_start": 6,
+      "peak_end": 8,
+      "peak_label": "11月中旬 ~ 12月上旬",
+      "species": [
+        "伊吕波枫",
+        "大枫",
+        "杜鹃红叶"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "水镜倒影",
+        "舞台峡谷俯瞰"
+      ],
+      "experiences": [
+        "红叶秘汤",
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "08:00开园，一张日夜通票可白天+夜晚连刷两场表情变化！",
+      "reservation": "免预约",
+      "crowd_level": 3,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "福冈博多站乘JR特急接力鸥号65分钟至「武雄温泉站」，转JR九州巴士8分钟或打车5分钟即达",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "入口镜池与萩野尾御茶屋核心水镜区平缓，往深处树龄170年大红叶老木略有缓坡台阶",
+      "best_hour": "蓝调夜枫 (16:30-19:30)",
+      "light_tip": "17:15蹲守入口「ひょうたん池（葫芦池）」：暮色蓝天下210米唐船状垂直断崖耸立背景，中景4万坪灯海红枫完整反转于水面！顺逛武雄市图书馆与乐园酒店teamLab大厅",
+      "hidden_gem_pair_id": "saga-kunenan",
+      "pair_reason": "同处佐贺县内JR线沿途，白天抢看每年仅开门9天的明治幻之名庭「九年庵」，傍晚赴武雄看日本最大级夜枫并泡千年美人汤",
+      "plan_b_warmer": "转往云仙仁田峠（九州最早高山红叶，10月下旬–11月初缆车俯瞰有明海）或九重梦大吊桥",
+      "plan_b_cooler": "御船山谷底背风且纬度偏南，深红常稳稳持续至12月5日左右",
+      "summary": "九州赏枫绝对王者。江户后期武雄领主锅岛茂义引入京都狩野派画师审定构图，以劈天巨岩御船山为天然画屏，托起漫山燃烧红云。"
+    },
+    {
+      "id": "saga-kunenan",
+      "name_zh": "佐贺神埼·九年庵（每年仅开9天的明治幻之名庭）",
+      "name_ja": "佐賀 九年庵（秋の一般公開）",
+      "region": "九州秘境",
+      "prefecture": "佐贺·神埼",
+      "tier": "穴场",
+      "elevation_m": 80,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "伊吕波枫",
+        "山枫",
+        "杉苔"
+      ],
+      "color_tone": "红绿苔毯",
+      "aesthetics": [
+        "额缘框景",
+        "苔庭敷红叶"
+      ],
+      "experiences": [
+        "古刹茶席"
+      ],
+      "illumination": false,
+      "early_access": "秋季仅公开9天（通常11月15-23日前后），08:30发放整理券分流入场",
+      "reservation": "建议抢早朝/船票",
+      "crowd_level": 3,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "JR长崎本线「神埼站」（博多出发约45分钟）公开期间设直达仁比山临时巴士（15分钟）",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "沿着数寄屋茅草别邸外围单向步道徐行欣赏室内外框景与隔壁仁比山神社",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "清晨第一批入园光线斜照在40余种绿苔与60余株老枫交织的庭院上，顺访紧邻的仁比山神社与水车小屋完全免费且出片",
+      "hidden_gem_pair_id": "saga-mifuneyama",
+      "pair_reason": "因一年365天里仅秋春短暂开门十余天而充满传奇色彩，净土真宗高僧阿和尚耗时九年筑庭故名九年庵",
+      "plan_b_warmer": "若未赶上九年庵9天公开期，转往福冈「筑前小京都·秋月城迹黑门」或雷山千如寺400年大枫",
+      "plan_b_cooler": "转往太宰府光明禅寺枯山水苔庭或灶门神社夜枫（晚约5-7天）",
+      "summary": "明治实业家伊丹弥太郎耗时九年雕琢的数寄屋山庄。借景筑紫平野与脊振山系，苔绿与枫红在茅草屋檐下织就一幅转瞬即逝的秋日秘画。"
+    },
+    {
+      "id": "oita-kinrinko-yufuin",
+      "name_zh": "由布院·金鳞湖（温泉仙雾朝烧）",
+      "name_ja": "由布院 金鱗湖（朝霧）",
+      "region": "九州秘境",
+      "prefecture": "大分·由布市",
+      "tier": "名所",
+      "elevation_m": 470,
+      "peak_start": 5,
+      "peak_end": 6,
+      "peak_label": "11月上旬 ~ 11月中旬",
+      "species": [
+        "伊吕波枫",
+        "山枫",
+        "银杏"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "水镜倒影"
+      ],
+      "experiences": [
+        "红叶秘汤",
+        "铁道小火车",
+        "轻徒步栈道"
+      ],
+      "illumination": false,
+      "early_access": "24小时免费开放（唯入住由布院旅馆清晨06:30步行抵达方能见仙雾！）",
+      "reservation": "建议抢早朝/船票",
+      "crowd_level": 4,
+      "transit_friendly": "地铁/电车直达",
+      "transit_note": "博多站乘网红观光列车「由布院之森号」（提前1个月抢票！）或高速巴士2小时直达由布院站",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "汤之坪街道至金鳞湖环湖木栈道100%平坦无台阶，边泡私人露天温泉边带父母散步极其惬意",
+      "best_hour": "破晓朝雾 (06:00-07:30)",
+      "light_tip": "金鳞湖底涌出30度温泉水，11月晴朗寒冷清晨（气温<8°C）湖面必腾起厚重乳白水雾！站在天祖神社侧拍水中鸟居、游弋水鸟与雾中发光红枫",
+      "hidden_gem_pair_id": "oita-yabakei",
+      "pair_reason": "上午10点一日游团涌入汤之坪前已拍完金鳞湖仙雾吃完旅馆早餐，随后正好转往大分北部的奇峰耶马溪避开人群",
+      "plan_b_warmer": "乘九州横断巴士前往海拔777m的「九重梦大吊桥」（日本最高步行吊桥俯瞰震动之瀑红叶，早7-10天）",
+      "plan_b_cooler": "转往别府公园/白池地狱或福冈太宰府灶门神社（低海拔晚7-10天）",
+      "summary": "明治儒者毛利空桑见夕阳下湖鱼鳞片闪金而命名的神奇冷热混涌湖。深秋破晓白雾翻涌，岸边朱枫若隐若现如蓬莱仙境。"
+    },
+    {
+      "id": "oita-yabakei",
+      "name_zh": "深耶马溪（一目八景奇峰） & 溪石园",
+      "name_ja": "深耶馬渓（一目八景）・溪石園",
+      "region": "九州秘境",
+      "prefecture": "大分·中津",
+      "tier": "穴场",
+      "elevation_m": 300,
+      "peak_start": 5,
+      "peak_end": 6,
+      "peak_label": "11月上旬 ~ 11月中旬",
+      "species": [
+        "伊吕波枫",
+        "山枫",
+        "银杏"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "舞台峡谷俯瞰",
+        "水镜倒影"
+      ],
+      "experiences": [
+        "轻徒步栈道",
+        "红叶秘汤"
+      ],
+      "illumination": true,
+      "early_access": "全天开放（溪石园夜间点灯至21:00）",
+      "reservation": "免预约",
+      "crowd_level": 2,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "JR日丰本线「中津站」或久大本线「丰后森站」乘大交北部巴士至「深耶马溪」站即达观景台",
+      "walkability": "平缓无障碍（长辈/推车极友好）",
+      "walkability_note": "「一目八景」展望台就在平路温泉街边，零爬坡；不远处的「溪石园」2万平米日本庭园亦全平坦",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "在展望台一处站定即可环视群猿山、夫妇岩、仙人岩等八座火山溶岩尖峰从五彩红叶林中拔地而起，颇具张家界与桂林山水的东洋融合感",
+      "hidden_gem_pair_id": "oita-kinrinko-yufuin",
+      "pair_reason": "与阿苏山、寒霞溪并列「日本新三景」，海外游客极少踏足，搭配百年废线改造的耶马溪单车道骑行体验绝佳",
+      "plan_b_warmer": "上探九重连山长者原湿原与牧之户峠",
+      "plan_b_cooler": "下撤至丰后高田富贵寺大银杏黄金绒毯（11月下旬–12月初）",
+      "summary": "江户文人赖山阳掷笔赞叹「海内第一奇胜」并为其取名耶马溪。奇峭石笋群峰与绚烂山枫层层叠嶂，路边现蒸自然薯荞麦馒头暖胃生津。"
+    },
+    {
+      "id": "miyazaki-takachiho",
+      "name_zh": "高千穗峡（柱状节理划船仰望红叶飞瀑）",
+      "name_ja": "高千穂峡（真名井の滝）",
+      "region": "九州秘境",
+      "prefecture": "宫崎·高千穗",
+      "tier": "名所",
+      "elevation_m": 350,
+      "peak_start": 6,
+      "peak_end": 7,
+      "peak_label": "11月中旬 ~ 11月下旬",
+      "species": [
+        "山枫",
+        "伊吕波枫",
+        "榉树"
+      ],
+      "color_tone": "锦秋渐变",
+      "aesthetics": [
+        "舞台峡谷俯瞰",
+        "水镜倒影"
+      ],
+      "experiences": [
+        "溪谷游船",
+        "轻徒步栈道"
+      ],
+      "illumination": false,
+      "early_access": "游船08:30首班（官网提前2周09:00 JST放票秒抢！）",
+      "reservation": "强制提前预约",
+      "crowd_level": 4,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "福冈博多或熊本站乘高速巴士「ごかせ号/たかちほ号」直达高千穗巴士中心，打车8分钟下峡谷",
+      "walkability": "多石阶/山路（需登山鞋体力）",
+      "walkability_note": "注意第一停车场御盐井下到乘船码头有较陡阶梯；若带不便爬梯长辈，停靠大桥侧或走上层平坦展望台俯看瀑布即可",
+      "best_hour": "正午满光反射 (10:30-14:00)",
+      "light_tip": "高千穗峡深陷百米地缝，太早谷底全黑！预约10:30–13:00船班，正午顶光射入峡谷，真名井瀑布激起水雾彩虹配崖壁红枫绝美",
+      "hidden_gem_pair_id": "fukuoka-akizuki-kamado",
+      "pair_reason": "若不想坐3小时巴士深入南九州山腹，福冈近郊的秋月城迹与灶门神社同样能收获极具神道灵气与古风的九州深红",
+      "plan_b_warmer": "途经阿苏草千里、大观峰或熊本菊池溪谷（光芒四射的清晨森林水雾红叶，早7-10天）",
+      "plan_b_cooler": "南下宫崎日南海岸或鹿儿岛雾岛神宫表参道红叶（晚约5-7天）",
+      "summary": "日本天孙降临神话之地。阿苏火山喷发熔岩柱状节理如刀劈斧削夹峙碧绿五濑川，摇橹穿过17米落差飞瀑水雾，仰望崖顶红枫垂天。"
+    },
+    {
+      "id": "fukuoka-akizuki-kamado",
+      "name_zh": "福冈·秋月城迹「黑门」 & 太宰府·灶门神社",
+      "name_ja": "秋月城跡（黒門）・宝満宮竈門神社",
+      "region": "九州秘境",
+      "prefecture": "福冈·朝仓/太宰府",
+      "tier": "穴场",
+      "elevation_m": 150,
+      "peak_start": 7,
+      "peak_end": 8,
+      "peak_label": "11月下旬 ~ 12月上旬",
+      "species": [
+        "伊吕波枫",
+        "银杏"
+      ],
+      "color_tone": "正绯深红",
+      "aesthetics": [
+        "额缘框景",
+        "苔庭敷红叶"
+      ],
+      "experiences": [
+        "轻徒步栈道",
+        "古刹茶席"
+      ],
+      "illumination": true,
+      "early_access": "秋月黑门全天开放（07:30拍无人黑门框景）；灶门神社夜间点灯至21:00",
+      "reservation": "免预约",
+      "crowd_level": 3,
+      "transit_friendly": "常规巴士直达",
+      "transit_note": "博多乘西铁至太宰府站，转社区巴士「まほろば号」10分钟直达灶门神社；秋月可乘甘木铁道至甘木站转巴士20分钟",
+      "walkability": "微坡少台阶（一般体力轻松）",
+      "walkability_note": "秋月「杉之马场」大道纯平，黑门仅二十余级宽缓石阶；灶门神社有坡道与石阶，山顶由片山正通设计的现代展望舞台视野极佳",
+      "best_hour": "晨光透射 (07:30-09:30)",
+      "light_tip": "上午在秋月城迹透过中世纪黑木城门仰拍门内外烧红天际的20株古枫；傍晚回太宰府先看光明禅寺枯山水，再上灶门神社看暖光红叶隧道",
+      "hidden_gem_pair_id": "miyazaki-takachiho",
+      "pair_reason": "距离福冈国际机场仅40–60分钟辐射圈，适合周末短途或九州行程首尾无缝衔接，兼得城下町古韵与现代设计神社",
+      "plan_b_warmer": "转往丝岛「雷山千如寺大悲王院」（树龄400年县指定天然纪念物巨枫，11月上中旬先红！）",
+      "plan_b_cooler": "回福冈市区友泉亭公园池泉茶室或大濠公园日本庭园（12月上旬收尾）",
+      "summary": "「筑前小京都」秋月黑漆城门与丹枫的极致明暗反差，加上太宰府宝满山麓结缘圣地灶门神社的百级红叶灯火，尽显北九州温润雅致。"
+    }
+  ]
+}
