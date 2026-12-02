@@ -1,326 +1,283 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="dark">
+<html lang="zh-CN" data-theme="washi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <meta name="description" content="日本红枫观赏指南与全景逻辑图谱：涵盖全境56处名所与私藏穴场、物候热力学、五大造园观看装置、无自驾与少台阶筛选及动态海拔B计划。" />
+  <meta name="description" content="日本红枫观赏指南与全景逻辑图谱：越前和纸折本式交互特刊，涵盖全境56处名所与私藏穴场、无自驾与少台阶筛选、海拔B计划及六卷锦秋风土记。" />
   <title>MOMIJI狩 — 日本红枫全景逻辑图谱与锦秋风土记</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Shippori+Mincho:wght@500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600;700&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <!-- Tactile Film Grain & Ambient 60fps Momiji Wind Canvas -->
-  <div class="grain-overlay" aria-hidden="true"></div>
+  <!-- Tactile Echizen Washi Fiber Grain & Subtle Falling Maple Canvas -->
+  <div class="washi-texture" aria-hidden="true"></div>
+  <div class="orihon-fold" aria-hidden="true"></div>
   <canvas id="momijiCanvas" aria-hidden="true"></canvas>
-  <div id="cursorRing" class="cursor-ring" aria-hidden="true"></div>
 
-  <!-- Choreographed Split-Curtain Lacquer Preloader -->
-  <div id="preloader" class="preloader" aria-hidden="true">
-    <div class="preloader-panel preloader-left"></div>
-    <div class="preloader-panel preloader-right"></div>
-    <div class="preloader-center">
-      <div id="preloaderCount" class="preloader-count font-display tabular-nums">000%</div>
-      <div class="preloader-sub font-mono">MOMIJI ATLAS · 北緯 43° 大雪山 → 31° 九州</div>
-    </div>
-  </div>
-
-  <!-- Sticky Architectural Header & Live Scroll Scrubber -->
-  <header class="top-bar">
-    <div class="top-bar-inner">
-      <a href="#top" class="brand-lockup">
-        <span class="brand-mark font-display">MOMIJI狩 · 錦秋風土記</span>
-        <span class="brand-coord font-mono">35.0116° N, 135.7681° E</span>
-      </a>
-
-      <nav class="nav-links" aria-label="章节导航">
-        <a href="#sec-plates" class="nav-link">錦秋四景</a>
-        <a href="#sec-compass" class="nav-link">56名所羅針盤</a>
-        <a href="#sec-pairs" class="nav-link">名所⇄穴場 (28)</a>
-        <a href="#sec-planb" class="nav-link">標高B計画 & 追光</a>
-        <a href="#sec-monograph" class="nav-link">七重維度特刊</a>
+  <!-- ==================== TOP ARCHITECTURAL ORIHON BAR ==================== -->
+  <header class="orihon-header">
+    <div class="header-inner">
+      <nav class="chapter-tabs" role="tablist" aria-label="折本卷目导航">
+        <button type="button" role="tab" aria-selected="true" class="ch-tab active" data-view="plates">巻頭画帖</button>
+        <button type="button" role="tab" aria-selected="false" class="ch-tab" data-view="compass">五十六名所</button>
+        <button type="button" role="tab" aria-selected="false" class="ch-tab" data-view="pairs">名所と穴場</button>
+        <button type="button" role="tab" aria-selected="false" class="ch-tab" data-view="planb">標高・追光</button>
+        <button type="button" role="tab" aria-selected="false" class="ch-tab" data-view="monograph">錦秋風土記</button>
       </nav>
 
-      <div class="header-tools">
-        <span id="scrollPctLabel" class="font-mono" style="font-size:11px; color:var(--fg-muted); min-width:34px; text-align:right;">00%</span>
-        <button id="soundBtn" type="button" class="pill-ctrl font-mono" aria-label="开启或关闭水琴窟音效">
-          <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="sound-label">SOUND OFF</span>
+      <div class="header-utilities">
+        <span id="liveHeaderTicker" class="live-ticker">06:30 JST 巡検同期</span>
+        <button id="soundBtn" type="button" class="util-btn" aria-label="开启或关闭水琴窟音效">
+          <span class="eq-dot" aria-hidden="true"></span>
+          <span class="sound-label">水琴窟 静</span>
         </button>
-        <button id="themeBtn" type="button" class="pill-ctrl font-mono">WASHI 浅色</button>
+        <button id="themeBtn" type="button" class="util-btn">夜楓 漆黒</button>
       </div>
-    </div>
-    <div class="scroll-progress-track">
-      <div id="scrollProgressBar" class="scroll-progress-bar"></div>
     </div>
   </header>
 
-  <main id="top" class="page-shell">
-    <!-- ==================== [00] MONUMENTAL URUSHI HERO STAGE ==================== -->
-    <section class="hero-stage">
-      <div class="hero-media-wrap">
-        <img src="./assets/hero-urushi.jpg" alt="京都古刹书院黑漆地板倒映深秋红枫与青苔庭园" class="hero-media-img" />
-        <div class="hero-vignette"></div>
+  <!-- ==================== MAIN PAGINATED ORIHON STAGE ==================== -->
+  <main class="orihon-stage">
+
+    <!-- [VIEW 1] OPENING ORIHON SPREAD: 4 VISUAL ARCHETYPES (巻頭画帖) -->
+    <section id="view-plates" class="orihon-view active" aria-label="卷头画帖">
+      <div class="plates-spread">
+        <!-- Left Page: Framed Shoin Photography -->
+        <div class="spread-left-photo">
+          <div class="photo-mount">
+            <img id="plateHeroImg" src="./assets/hero-urushi.jpg" alt="京都古刹书院黑漆地板倒映深秋红枫" class="plate-img" />
+          </div>
+          <div class="plate-index-strip" role="tablist" aria-label="锦秋四景切换">
+            <button type="button" class="plate-dot active" data-pidx="0">壱 · 額縁と床もみじ</button>
+            <button type="button" class="plate-dot" data-pidx="1">弐 · 北国渓流と秘湯</button>
+            <button type="button" class="plate-dot" data-pidx="2">参 · 高山三段紅葉</button>
+            <button type="button" class="plate-dot" data-pidx="3">四 · 幽玄水鏡と夜楓</button>
+          </div>
+        </div>
+
+        <!-- Right Page: Mounted Honshi Essay Card + Tategaki Calligraphy -->
+        <div class="spread-right-honshi">
+          <article class="honshi-card">
+            <div id="plateChapterNo" class="honshi-kicker">第一景 · 书院光学 · 10:30–14:00</div>
+            <h1 id="plateTitle" class="honshi-title">額縁と床もみじ — 幽暗书院里的镜像红莲</h1>
+            <div id="plateEssay" class="honshi-prose">
+              <p>日本古典庭园从不追求一览无余的喧哗。退入幽暗深邃的书院榻榻米，檐柱与障子门框将漫山秋色裁切为立体的「额缘画框」；而经百年擦拭的木地板与黑漆写经案，更在正午强光比下将窗外烈焰丹枫上下对称反转，化作静谧如水的「床红叶」。</p>
+              <p>本帖收录北纬 43° 大雪山至 31° 九州全境 56 处名所与同源私藏穴场。彻底告别冗长滚动：点击右下方「前頁 / 次頁」翻阅四重造园母题，或从下方书签一步直达选点罗盘。</p>
+            </div>
+
+            <div class="honshi-actions">
+              <button id="plateFilterJumpBtn" type="button" class="shu-link-btn">
+                在五十六名所帖中筛选「床红叶」庭院 →
+              </button>
+            </div>
+
+            <div class="quick-shiori-bar">
+              <span class="shiori-label">快捷选点书签：</span>
+              <button type="button" class="shiori-chip" data-quick="rail">电车直达·免自驾</button>
+              <button type="button" class="shiori-chip" data-quick="flat">平缓少台阶·长辈友好</button>
+              <button type="button" class="shiori-chip" data-quick="live">今日见顷实况</button>
+              <button type="button" class="shiori-chip" data-quick="book">阅读六卷风土记</button>
+            </div>
+          </article>
+
+          <!-- Iconic Right-Margin Tategaki & Carved Vermilion Hanko Seal -->
+          <aside class="tategaki-masthead" aria-hidden="true">
+            <div class="tategaki-columns">
+              <span class="tate-col-main">紅葉狩り</span>
+              <span class="tate-col-sub">錦秋風土記</span>
+            </div>
+            <div class="hanko-seal">
+              <span>錦秋</span>
+              <span>風土</span>
+            </div>
+          </aside>
+        </div>
       </div>
 
-      <div class="hero-top-telemetry font-mono">
-        <span id="heroLiveTicker">DAILY SYNC: 06:30 JST · 全境 56 点位实时叶况追踪</span>
-        <span>SPAN: 9月中旬 — 12月中旬 (10 TEN-DAY PERIODS)</span>
-      </div>
-
-      <div class="hero-centerpiece">
-        <h1 class="hero-h1 font-display">
-          <span class="line-mask"><span class="line-inner">The Architecture of</span></span>
-          <span class="line-mask"><span class="line-inner">Autumn <span class="kanji-accent">紅葉狩り</span></span></span>
-        </h1>
-      </div>
-
-      <div class="hero-lead-row">
-        <p class="hero-lead-copy">
-          超越静态景点打卡单：从 8°C 花青素热力学、五大造园框景装置，到全境 56 处名所与私藏穴场的无自驾、少台阶及暖秋海拔 B 计划决策系统。
-        </p>
-        <a href="#sec-compass" class="hero-cta">
-          <span>进入全境选点罗盘</span>
-          <span aria-hidden="true">↓</span>
-        </a>
+      <!-- Bottom-Right Chamfered Orihon Page-Turn Controls -->
+      <div class="orihon-pager-row">
+        <span id="platePageIndicator" class="pager-meta">巻頭画帖 · 第 1 / 4 頁（支持键盘 ← → 翻页）</span>
+        <div class="chamfer-pager">
+          <button id="platePrevBtn" type="button" class="chamfer-btn">前ページ</button>
+          <button id="plateNextBtn" type="button" class="chamfer-btn">次ページ</button>
+        </div>
       </div>
     </section>
 
-    <!-- ==================== [01 / 05] BESPOKE VISUAL ARCHETYPES ==================== -->
-    <section id="sec-plates" class="arch-section">
-      <div class="section-bar">
-        <span class="sec-index font-mono">[ 01 / 05 · ARCHETYPES ]</span>
-        <h2 class="sec-title font-display">日本秋色的四重空间母题</h2>
-        <span class="sec-meta font-mono">点击任一画幅直达对应罗盘筛选</span>
-      </div>
-
-      <div class="plates-grid">
-        <button type="button" class="plate-card" data-plate-filter="urushi">
-          <div>
-            <div class="plate-num font-mono"><span>PLATE I</span><span>SHOIN · 10:30–14:00</span></div>
-            <h3 class="plate-h3 font-display">額縁と床もみじ</h3>
-            <p class="plate-desc">以幽暗书院柱梁为天然画框，凭百年打蜡木地板与黑漆案将庭外烈焰红枫上下对称反转。</p>
+    <!-- [VIEW 2] 56 SANCTUARIES COMPASS SPREAD (五十六名所) -->
+    <section id="view-compass" class="orihon-view" aria-label="五十六名所选点罗盘">
+      <!-- Compact Filter Strip -->
+      <div class="washi-filter-bar">
+        <div class="filter-primary-row">
+          <div class="f-item f-search">
+            <label for="searchInput">检索</label>
+            <input id="searchInput" type="search" placeholder="寺院、溪谷、树种、城市…" />
           </div>
-          <div class="plate-img-frame">
-            <img src="./assets/hero-urushi.jpg" alt="书院黑漆地板床红叶倒影" loading="lazy" />
+          <div class="f-item">
+            <label for="filterRegion">风土板块</label>
+            <select id="filterRegion">
+              <option value="all">全境五大板块 (56)</option>
+              <option value="关西古典核心">关西古典核心 (18)</option>
+              <option value="北海道与东北">北海道与东北 (12)</option>
+              <option value="关东与中部">关东与中部 (12)</option>
+              <option value="北陆与山阴山阳四国">北陆·山阴山阳·四国 (8)</option>
+              <option value="九州秘境">九州山海秘境 (6)</option>
+            </select>
           </div>
-          <span class="plate-action font-mono">筛选床红叶名所 →</span>
-        </button>
-
-        <button type="button" class="plate-card" data-plate-filter="oirase">
-          <div>
-            <div class="plate-num font-mono"><span>PLATE II</span><span>TOHOKU · 10月下旬</span></div>
-            <h3 class="plate-h3 font-display">北国渓流と秘湯</h3>
-            <p class="plate-desc">跨过北纬 38° 分界线，银白树干的山毛榉撑起琥珀金穹顶，清流绕过青苔巨石汇入乳白硫磺秘汤。</p>
+          <div class="f-item">
+            <label for="filterTransit">无自驾交通</label>
+            <select id="filterTransit">
+              <option value="all">不限交通</option>
+              <option value="rail_only">仅地铁/电车直达</option>
+              <option value="public_ok">公共交通可达 (电车+巴士)</option>
+            </select>
           </div>
-          <div class="plate-img-frame">
-            <img src="./assets/oirase-stream.jpg" alt="奥入濑溪流金黄山毛榉与青苔急流" loading="lazy" />
+          <div class="f-item">
+            <label for="filterWalk">少台阶路况</label>
+            <select id="filterWalk">
+              <option value="all">不限路况</option>
+              <option value="flat_only">平缓无障碍 (长辈极友好)</option>
+              <option value="easy_ok">轻松友好 (平缓+微坡)</option>
+            </select>
           </div>
-          <span class="plate-action font-mono">筛选北海道与东北 →</span>
-        </button>
-
-        <button type="button" class="plate-card" data-plate-filter="sandan">
-          <div>
-            <div class="plate-num font-mono"><span>PLATE III</span><span>ALPS · 10月上中旬</span></div>
-            <h3 class="plate-h3 font-display">高山三段紅葉</h3>
-            <p class="plate-desc">3,000 米峰顶新雪皑皑、2,000 米山腹七度灶与岳桦如火、1,000 米山麓针叶苍翠的垂直气候奇观。</p>
-          </div>
-          <div class="plate-img-frame">
-            <img src="./assets/alps-sandan.jpg" alt="日本北阿尔卑斯雪峰三段红叶奇观" loading="lazy" />
-          </div>
-          <span class="plate-action font-mono">筛选高山三段染 →</span>
-        </button>
-
-        <button type="button" class="plate-card" data-plate-filter="suikyo">
-          <div>
-            <div class="plate-num font-mono"><span>PLATE IV</span><span>BLUE HOUR · 16:45</span></div>
-            <h3 class="plate-h3 font-display">幽玄水鏡と夜楓</h3>
-            <p class="plate-desc">日落后二十分钟的深邃宝蓝暮色下，无风池泉如黑镜般将千年五重古塔与暖金丹枫双倍放大。</p>
-          </div>
-          <div class="plate-img-frame">
-            <img src="./assets/kyoto-suikyo.jpg" alt="京都蓝调时刻五重塔夜枫池泉水镜" loading="lazy" />
-          </div>
-          <span class="plate-action font-mono">筛选夜枫水镜名所 →</span>
-        </button>
-      </div>
-    </section>
-
-    <!-- ==================== [02 / 05] 56-SPOT LIVE COMPASS ==================== -->
-    <section id="sec-compass" class="arch-section">
-      <div class="section-bar">
-        <span class="sec-index font-mono">[ 02 / 05 · LIVE COMPASS ]</span>
-        <h2 class="sec-title font-display">全境 56 名所与穴场选点罗盘</h2>
-        <span id="compassCount" class="sec-meta font-mono">MATCHED: 56 / 56 SPOTS</span>
-      </div>
-
-      <div class="compass-controls">
-        <div class="scrubber-bar">
-          <div class="mode-seg">
-            <button type="button" data-tmode="all" class="active">全季总览</button>
-            <button type="button" data-tmode="live">今日巡检活跃</button>
-            <button type="button" data-tmode="slider">10旬时间轴推演</button>
-          </div>
-          <div id="scrubberSummary" class="font-mono" style="font-size:12px; color:var(--fg-muted);"></div>
-        </div>
-
-        <div id="timelineDrawer" class="timeline-drawer hidden">
-          <input id="periodSlider" type="range" min="0" max="9" step="1" value="6" class="timeline-slider" aria-label="拖动旬期推演红叶前线" />
-          <div class="timeline-ticks font-mono">
-            <button type="button" data-p="0" class="tick-item">9月中</button>
-            <button type="button" data-p="1" class="tick-item">9月下</button>
-            <button type="button" data-p="2" class="tick-item">10月上</button>
-            <button type="button" data-p="3" class="tick-item">10月中</button>
-            <button type="button" data-p="4" class="tick-item">10月下</button>
-            <button type="button" data-p="5" class="tick-item">11月上</button>
-            <button type="button" data-p="6" class="tick-item current">11月中</button>
-            <button type="button" data-p="7" class="tick-item">11月下</button>
-            <button type="button" data-p="8" class="tick-item">12月上</button>
-            <button type="button" data-p="9" class="tick-item">12月中</button>
+          <div class="f-item f-actions">
+            <button id="toggleAdvFilterBtn" type="button" class="util-btn">更多筛选 ▾</button>
+            <button id="resetCompassBtn" type="button" class="util-btn">重置</button>
           </div>
         </div>
 
-        <!-- Primary 4 Filters (Including Transit & Walkability!) -->
-        <div class="filter-matrix">
-          <div class="ctrl-group">
-            <label for="searchInput">关键词检索</label>
-            <input id="searchInput" type="search" class="ctrl-input" placeholder="寺院、溪谷、树种、城市..." />
-          </div>
-          <div class="ctrl-group">
-            <label for="filterRegion">五大风土板块</label>
-            <select id="filterRegion" class="ctrl-input">
-              <option value="all">全部五大风土板块 (56)</option>
-              <option value="北海道与东北">北海道与东北 (山岳/溪流/秘汤)</option>
-              <option value="关东与中部">关东与中部 (富士/阿尔卑斯/名园)</option>
-              <option value="北陆与山阴山阳四国">北陆、山阴山阳与四国 (铁道/山海)</option>
-              <option value="关西古典核心">关西古典造园核心区 (京都/奈良/滋贺)</option>
-              <option value="九州秘境">九州山海庭园秘境 (断崖/朝雾/划船)</option>
-            </select>
-          </div>
-          <div class="ctrl-group">
-            <label for="filterTransit">无自驾公共交通友好度</label>
-            <select id="filterTransit" class="ctrl-input">
-              <option value="all">不限交通方式</option>
-              <option value="rail_only">仅看地铁 / 电车直达 (最省心)</option>
-              <option value="public_ok">公共交通可达 (电车 + 常规巴士)</option>
-            </select>
-          </div>
-          <div class="ctrl-group">
-            <label for="filterWalk">少台阶 / 长辈亲子友好度</label>
-            <select id="filterWalk" class="ctrl-input">
-              <option value="all">不限路况与台阶</option>
-              <option value="flat_only">平缓无障碍 (长辈 / 推车极友好)</option>
-              <option value="easy_ok">轻松友好 (平缓 + 微坡少台阶)</option>
-            </select>
-          </div>
-        </div>
-
-        <div style="margin-top:12px;" class="mobile-only">
-          <button id="mobileAdvBtn" type="button" class="pill-ctrl">展开美学流派、载具与夜枫筛选</button>
-        </div>
-
-        <!-- Secondary Filters -->
-        <div id="advMatrix" class="filter-matrix mobile-adv-hide">
-          <div class="ctrl-group">
-            <label for="filterTier">点位层级</label>
-            <select id="filterTier" class="ctrl-input">
-              <option value="all">全部定位 (顶流名所 + 私藏穴场)</option>
-              <option value="名所">顶流标杆名所 (28)</option>
-              <option value="穴场">低密度私藏穴场 (28)</option>
-            </select>
-          </div>
-          <div class="ctrl-group">
-            <label for="filterAesthetic">造园观看装置</label>
-            <select id="filterAesthetic" class="ctrl-input">
-              <option value="all">全部空间美学</option>
-              <option value="额缘框景">额缘庭园 (书院画框)</option>
-              <option value="床红叶倒影">床红叶 (漆案 / 地板镜像)</option>
-              <option value="水镜倒影">水镜倒影 (池泉 / 静湖)</option>
-              <option value="舞台峡谷俯瞰">舞台与峡谷俯瞰</option>
-              <option value="苔庭敷红叶">苔庭与敷红叶绒毯</option>
-              <option value="高山三段染">高山三段染奇观</option>
-              <option value="银杏金毯">帝王银杏并木与金毯</option>
-            </select>
-          </div>
-          <div class="ctrl-group">
-            <label for="filterExp">立体观景载具与体验</label>
-            <select id="filterExp" class="ctrl-input">
-              <option value="all">全部复合体验</option>
-              <option value="铁道小火车">峡谷铁道 / 观光小火车</option>
-              <option value="高空缆车">云端高空缆车 / 索道</option>
-              <option value="溪谷游船">溪谷扁舟 / 湖面游船</option>
-              <option value="红叶秘汤">红叶露天秘汤温泉</option>
-              <option value="古刹茶席">书院抹茶席 / 茶屋旬味</option>
-              <option value="轻徒步栈道">森林溪流轻徒步栈道</option>
-            </select>
-          </div>
-          <div class="ctrl-group" style="display:flex; flex-direction:column; justify-content:flex-end;">
-            <div style="display:flex; align-items:center; gap:14px; padding:8px 0;">
-              <label style="margin:0; font-size:13px; color:var(--fg); cursor:pointer;">
-                <input id="checkNoRes" type="checkbox" style="accent-color:var(--accent);" /> 免强制预约
-              </label>
-              <label style="margin:0; font-size:13px; color:var(--fg); cursor:pointer;">
-                <input id="checkNight" type="checkbox" style="accent-color:var(--accent);" /> 有夜枫点灯
-              </label>
+        <!-- Collapsible Secondary Filter & 10-Period Scrubber -->
+        <div id="advFilterDrawer" class="filter-adv-drawer hidden">
+          <div class="adv-grid">
+            <div class="f-item">
+              <label for="filterTier">名所 / 穴场</label>
+              <select id="filterTier">
+                <option value="all">全部定位 (56)</option>
+                <option value="名所">顶流标杆名所 (28)</option>
+                <option value="穴场">低密度私藏穴场 (28)</option>
+              </select>
+            </div>
+            <div class="f-item">
+              <label for="filterAesthetic">造园观看装置</label>
+              <select id="filterAesthetic">
+                <option value="all">全部空间美学</option>
+                <option value="额缘框景">额缘庭园 (书院画框)</option>
+                <option value="床红叶倒影">床红叶 (漆案/地板镜像)</option>
+                <option value="水镜倒影">水镜倒影 (池泉/静湖)</option>
+                <option value="舞台峡谷俯瞰">舞台与峡谷俯瞰</option>
+                <option value="苔庭敷红叶">苔庭与敷红叶绒毯</option>
+                <option value="高山三段染">高山三段染奇观</option>
+                <option value="银杏金毯">帝王银杏金毯</option>
+              </select>
+            </div>
+            <div class="f-item">
+              <label for="filterExp">立体观景体验</label>
+              <select id="filterExp">
+                <option value="all">全部体验载具</option>
+                <option value="铁道小火车">峡谷铁道 / 小火车</option>
+                <option value="高空缆车">高空缆车 / 索道</option>
+                <option value="溪谷游船">溪谷扁舟 / 游船</option>
+                <option value="红叶秘汤">红叶露天秘汤</option>
+                <option value="古刹茶席">书院抹茶席</option>
+                <option value="轻徒步栈道">森林溪流栈道</option>
+              </select>
+            </div>
+            <div class="f-item">
+              <label for="sortSelect">排序规则</label>
+              <select id="sortSelect">
+                <option value="time_asc">按见顷从早到晚 (9月→12月)</option>
+                <option value="crowd_asc">按清幽度优先 (穴场优先)</option>
+                <option value="elev_desc">按海拔从高到低</option>
+              </select>
+            </div>
+            <div class="f-checks">
+              <label><input id="checkNoRes" type="checkbox" /> 免强制预约</label>
+              <label><input id="checkNight" type="checkbox" /> 有夜枫点灯</label>
             </div>
           </div>
         </div>
-      </div>
 
-      <div class="compass-toolbar">
-        <span style="color:var(--fg-muted);">点击任意行展开「书院七维深度档案」与无脚架摄影参数</span>
-        <div style="display:flex; align-items:center; gap:12px;">
-          <select id="sortSelect" class="ctrl-input" style="width:auto; padding:6px 10px;">
-            <option value="time_asc">按见顷从早到晚 (9月 → 12月)</option>
-            <option value="elev_desc">按海拔从高到低 (高山 → 平原)</option>
-            <option value="crowd_asc">按清幽度优先 (人少穴场优先)</option>
-          </select>
-          <button id="resetCompassBtn" type="button" class="pill-ctrl font-mono">RESET 重置</button>
+        <!-- Time Mode & Optional 10-Period Slider -->
+        <div class="time-mode-strip">
+          <div class="seg-group" role="group" aria-label="时间检视模式">
+            <button type="button" data-tmode="all" class="seg-btn active">全季总览</button>
+            <button type="button" data-tmode="live" class="seg-btn">今日巡检活跃</button>
+            <button type="button" data-tmode="slider" class="seg-btn">10旬时间轴推演</button>
+          </div>
+          <div id="timelineInline" class="timeline-inline hidden">
+            <input id="periodSlider" type="range" min="0" max="9" step="1" value="6" aria-label="选择旬期" />
+            <span id="sliderPeriodText" class="slider-lbl">11月中旬</span>
+          </div>
+          <span id="compassStatText" class="stat-summary">命中 56 处名所与穴场</span>
         </div>
       </div>
 
-      <div id="compassLedger"></div>
+      <!-- Two-Page Master-Detail Spread -->
+      <div class="compass-spread">
+        <!-- Left Page: Paginated 7-Spot Washi List -->
+        <div class="compass-list-page">
+          <div id="compassListBox" class="spot-strip-list"></div>
+          <div class="sub-pager-bar">
+            <span id="compassPageInfo" class="pager-meta">第 1 / 8 頁</span>
+            <div class="chamfer-pager">
+              <button id="compassPrevBtn" type="button" class="chamfer-btn">前ページ</button>
+              <button id="compassNextBtn" type="button" class="chamfer-btn">次ページ</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Page: Mounted Shoin Dossier Sheet (Desktop Resident) -->
+        <div id="compassDetailPane" class="compass-detail-page"></div>
+      </div>
     </section>
 
-    <!-- ==================== [03 / 05] 28 COUNTERPART PAIRS ==================== -->
-    <section id="sec-pairs" class="arch-section">
-      <div class="section-bar">
-        <span class="sec-index font-mono">[ 03 / 05 · COUNTERPARTS ]</span>
-        <h2 class="sec-title font-display">名所 ⇄ 穴場：28 组同源美学平替矩阵</h2>
+    <!-- [VIEW 3] 28 COUNTERPART PAIRS SPREAD (名所と穴場) -->
+    <section id="view-pairs" class="orihon-view" aria-label="名所与穴场二十八组同源平替">
+      <div class="section-head-strip">
         <div>
-          <select id="pairRegionSelect" class="ctrl-input" style="min-width:210px;">
+          <h2 class="spread-h2">名所 ⇄ 穴場：二十八组同源美学平替帖</h2>
+          <p class="spread-sub">每一处拥挤名刹皆有造园逻辑相通、清幽免挤的私藏穴场。点击任意卡片可查阅完整七维案内。</p>
+        </div>
+        <div class="f-item" style="min-width: 210px;">
+          <label for="pairRegionSelect">筛选风土板块</label>
+          <select id="pairRegionSelect">
             <option value="all">全部五大板块 (28组)</option>
-            <option value="关西古典核心">关西古典造园核心区</option>
-            <option value="北海道与东北">北海道与东北</option>
-            <option value="关东与中部">关东与中部</option>
-            <option value="北陆与山阴山阳四国">北陆、山阴山阳与四国</option>
-            <option value="九州秘境">九州山海庭园秘境</option>
+            <option value="关西古典核心">关西古典核心 (9组)</option>
+            <option value="北海道与东北">北海道与东北 (6组)</option>
+            <option value="关东与中部">关东与中部 (6组)</option>
+            <option value="北陆与山阴山阳四国">北陆·山阴山阳·四国 (4组)</option>
+            <option value="九州秘境">九州秘境 (3组)</option>
           </select>
         </div>
       </div>
-      <div id="pairsStage"></div>
+
+      <div id="pairsSpreadBox" class="pairs-album-grid"></div>
+
+      <div class="orihon-pager-row">
+        <span id="pairsPageInfo" class="pager-meta">第 1 / 7 頁</span>
+        <div class="chamfer-pager">
+          <button id="pairsPrevBtn" type="button" class="chamfer-btn">前ページ</button>
+          <button id="pairsNextBtn" type="button" class="chamfer-btn">次ページ</button>
+        </div>
+      </div>
     </section>
 
-    <!-- ==================== [04 / 05] ALTITUDE VALVE & CONSTELLATION ==================== -->
-    <section id="sec-planb" class="arch-section">
-      <div class="section-bar">
-        <span class="sec-index font-mono">[ 04 / 05 · PHENOLOGY & LIGHT ]</span>
-        <h2 class="sec-title font-display">海拔调节阀 B 计划与 24h 追光星图</h2>
-        <span class="sec-meta font-mono">100M ELEVATION ≈ 2.5 DAYS SHIFT</span>
-      </div>
+    <!-- [VIEW 4] ALTITUDE PLAN-B & 24H LIGHT SPREAD (標高・追光) -->
+    <section id="view-planb" class="orihon-view" aria-label="海拔调节阀与二十四小时追光">
+      <div class="planb-spread">
+        <!-- Left Page: Altitude Valve Plan-B Simulator -->
+        <div class="honshi-card">
+          <div class="honshi-kicker">物候调节阀 · 海拔每升 100m 提早约 2.5 日</div>
+          <h2 class="spread-h2" style="margin-bottom: 8px;">气候异变 B 计划推演器</h2>
+          <p class="spread-sub" style="margin-bottom: 16px;">提前锁机票遭遇暖秋残暑或寒潮早落时，无需更换酒店枢纽，直接按垂直海拔切换同圈选点：</p>
 
-      <div class="dual-stage">
-        <!-- Left: Plan B Simulator -->
-        <div class="stage-pane">
-          <h3 style="margin:0 0 6px; font-size:1.15rem;">气候异变 B 计划推演器</h3>
-          <p style="margin:0 0 16px; font-size:13.5px; color:var(--fg-muted);">
-            提前半年锁机票也不怕扑空：选择你的枢纽大区、出行旬期与当年冷暖偏移，自动计算原地海拔切换方案。
-          </p>
-          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(160px, 1fr)); gap:10px; margin-bottom:16px;">
-            <div class="ctrl-group">
+          <div class="sim-controls-grid">
+            <div class="f-item">
               <label for="simRegion">落脚枢纽圈</label>
-              <select id="simRegion" class="ctrl-input">
+              <select id="simRegion">
                 <option value="关西古典核心">关西圈 (京都/大阪/奈良)</option>
                 <option value="关东与中部">关东中部 (东京/松本)</option>
                 <option value="北海道与东北">北日本 (札幌/青森/仙台)</option>
@@ -328,9 +285,9 @@
                 <option value="九州秘境">九州圈 (福冈/由布院)</option>
               </select>
             </div>
-            <div class="ctrl-group">
+            <div class="f-item">
               <label for="simPeriod">实际抵达旬期</label>
-              <select id="simPeriod" class="ctrl-input">
+              <select id="simPeriod">
                 <option value="0">9月中旬</option>
                 <option value="1">9月下旬</option>
                 <option value="2">10月上旬</option>
@@ -343,98 +300,113 @@
                 <option value="9">12月中旬</option>
               </select>
             </div>
-            <div class="ctrl-group">
-              <label for="simClimate">当年气温情景</label>
-              <select id="simClimate" class="ctrl-input">
+            <div class="f-item">
+              <label for="simClimate">当年气温偏移</label>
+              <select id="simClimate">
                 <option value="0">平年标准气温</option>
                 <option value="1" selected>暖秋残暑推迟 (+1旬)</option>
                 <option value="-1">寒潮提前降温 (-1旬)</option>
               </select>
             </div>
           </div>
-          <div id="simResultBox"></div>
+
+          <div id="simResultBox" class="sim-result-area"></div>
         </div>
 
-        <!-- Right: Constellation SVG + 24h Light -->
-        <div class="stage-pane">
-          <h3 style="margin:0 0 6px; font-size:1.15rem;">全境「海拔 × 旬期」红叶前线斜率星图</h3>
-          <p style="margin:0 0 12px; font-size:13px; color:var(--fg-muted);">
-            点击任意坐标点查看详情（绯红：名所 · 苍绿：穴场 · 琥珀金：银杏/唐松）。
-          </p>
-          <div id="constellationSvg" style="margin-bottom:24px;"></div>
+        <!-- Right Page: Switchable 24h Light Guide / Elevation Constellation -->
+        <div class="honshi-card">
+          <div class="right-tool-tabs">
+            <button type="button" class="rtool-btn active" data-rtool="light">一日 24 时辰无脚架追光</button>
+            <button type="button" class="rtool-btn" data-rtool="chart">全境「海拔 × 旬期」斜率图</button>
+          </div>
 
-          <div style="padding-top:18px; border-top:1px solid var(--line);">
-            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:10px;">
-              <h3 style="margin:0; font-size:1.1rem;">一日 24 小时追光时辰指南</h3>
-              <select id="lightSelect" class="ctrl-input" style="width:auto;">
-                <option value="破晓朝雾 (06:00-07:30)">06:00 破晓朝雾</option>
-                <option value="晨光透射 (07:30-09:30)" selected>07:30 晨光早朝</option>
-                <option value="正午满光反射 (10:30-14:00)">10:30 床红叶正午满光</option>
-                <option value="蓝调夜枫 (16:30-19:30)">16:30 蓝调水镜夜枫</option>
+          <div id="rtoolLightPane">
+            <div class="f-item" style="margin: 14px 0 12px;">
+              <label for="lightSelect">选择拍摄与游览时辰窗口</label>
+              <select id="lightSelect">
+                <option value="破晓朝雾 (06:00-07:30)">06:00–07:30 破晓仙雾与赤染</option>
+                <option value="晨光透射 (07:30-09:30)">07:30–09:30 斜射晨光透叶脉</option>
+                <option value="正午满光反射 (10:30-14:00)" selected>10:30–14:00 书院床红叶正午满光</option>
+                <option value="蓝调夜枫 (16:30-19:30)">16:30–19:30 蓝调池泉水镜夜枫</option>
               </select>
             </div>
-            <p id="lightRuleBox" style="font-size:13px; color:var(--fg-muted); background:var(--bg-panel); padding:10px 12px; margin:0 0 10px;"></p>
-            <div id="lightSpotsBox"></div>
+            <div id="lightRuleBox" class="diagnosis-banner"></div>
+            <div id="lightSpotsBox" class="compact-spot-rows"></div>
+          </div>
+
+          <div id="rtoolChartPane" class="hidden">
+            <p class="spread-sub" style="margin: 12px 0;">点击图谱圆点即可展开点位案内（朱砂红：名所 · 青苔绿：穴场 · 琥珀金：银杏/唐松）：</p>
+            <div id="constellationSvg" class="constellation-box"></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== [05 / 05] 6-VOLUME DIGITAL MONOGRAPH ==================== -->
-    <section id="sec-monograph" class="arch-section">
-      <div class="section-bar">
-        <span class="sec-index font-mono">[ 05 / 05 · MONOGRAPH ]</span>
-        <h2 class="sec-title font-display">七重维度深度特刊与四套王牌路线库</h2>
-        <span class="sec-meta font-mono">STAGE 4 + STAGE 1 + STAGE 2 FULL TEXT</span>
-      </div>
+    <!-- [VIEW 5] 6-VOLUME PAGINATED ORIHON BOOK READER (錦秋風土記) -->
+    <section id="view-monograph" class="orihon-view" aria-label="锦秋风土记全六卷阅读器">
+      <div class="monograph-spread">
+        <!-- Left TOC Column -->
+        <aside class="book-toc-pane" aria-label="全六卷章节目录">
+          <div class="toc-header">錦秋風土記 · 全六巻目次</div>
+          <div id="bookTocList" class="toc-tree"></div>
+        </aside>
 
-      <div class="monograph-shell">
-        <aside id="monographNav" class="monograph-index" aria-label="特刊卷目"></aside>
-        <article id="monographBody" class="monograph-body">正在加载特刊内容...</article>
+        <!-- Center Mounted Washi Reading Sheet -->
+        <article class="honshi-card book-reading-sheet">
+          <div class="book-sheet-toolbar">
+            <span id="bookBreadcrumb" class="honshi-kicker" style="margin:0;">第一巻 · 第 1 節</span>
+            <div class="reader-prefs">
+              <button id="fontSizeBtn" type="button" class="util-btn">字号：标准</button>
+              <button id="readModeBtn" type="button" class="util-btn">模式：分页折本</button>
+            </div>
+          </div>
+
+          <div id="monographBody" class="monograph-prose">正在展卷…</div>
+
+          <div class="book-sheet-footer">
+            <span id="bookPageCounter" class="pager-meta">第 1 / 9 節</span>
+            <div class="chamfer-pager">
+              <button id="bookPrevBtn" type="button" class="chamfer-btn">前ページ</button>
+              <button id="bookNextBtn" type="button" class="chamfer-btn">次ページ</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Right Vertical Volume Calligraphy (Desktop) -->
+        <aside class="tategaki-book-margin" aria-hidden="true">
+          <div id="bookVerticalTitle" class="tate-book-col">七重の美学</div>
+          <div class="hanko-seal small">
+            <span>風土</span>
+            <span>特刊</span>
+          </div>
+        </aside>
       </div>
     </section>
+
   </main>
 
-  <!-- ==================== KINETIC FOOTER & HOLD-TO-ASCEND ==================== -->
-  <footer class="kinetic-footer">
-    <div class="marquee-track font-display" aria-hidden="true">
-      <div class="marquee-item">MOMIJIGARI <span>紅葉狩り</span> · GAKUBUCHI <span>額縁庭園</span> · YUKA-MOMIJI <span>床もみじ</span> · SUIKYO <span>幽玄水鏡</span> · SANDAN-KOYO <span>三段紅葉</span> · SHIKI-MOMIJI <span>敷きもみじ</span> ·</div>
-      <div class="marquee-item">MOMIJIGARI <span>紅葉狩り</span> · GAKUBUCHI <span>額縁庭園</span> · YUKA-MOMIJI <span>床もみじ</span> · SUIKYO <span>幽玄水鏡</span> · SANDAN-KOYO <span>三段紅葉</span> · SHIKI-MOMIJI <span>敷きもみじ</span> ·</div>
-    </div>
-
-    <div class="footer-bottom">
-      <div class="font-mono" style="font-size:11.5px; color:var(--fg-muted); letter-spacing:0.08em; display:flex; flex-direction:column; gap:6px;">
-        <div>MOMIJI ATLAS DIGITAL MONOGRAPH · 56 CURATED SANCTUARIES · DAILY 06:30 JST AUTOMATED SYNC</div>
-        <div style="display:flex; flex-wrap:wrap; gap:16px; font-size:11px;">
-          <a href="https://docs.google.com/spreadsheets/d/1_8wKcO-zy-nSV_czhS9-UIDev8gJeeOOAv_R1pTVNbw/edit" target="_blank" rel="noopener noreferrer" style="color:var(--fg-muted); text-decoration:none; border-bottom:1px solid var(--line-strong);">CLOUD SHEETS 56-SPOT DB ↗</a>
-          <a href="https://github.com/tabi-shiori/momiji-atlas/actions" target="_blank" rel="noopener noreferrer" style="color:var(--fg-muted); text-decoration:none; border-bottom:1px solid var(--line-strong);">GITHUB 06:30 JST PATROL ↗</a>
-        </div>
-      </div>
-
-      <button id="holdAscendBtn" type="button" class="hold-ascend-btn font-mono" style="font-size:11.5px; letter-spacing:0.1em;">
-        <svg class="hold-ring-svg" viewBox="0 0 30 30">
-          <circle cx="15" cy="15" r="12" fill="none" stroke="var(--line-strong)" stroke-width="2" />
-          <circle id="holdProgressCircle" cx="15" cy="15" r="12" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-dasharray="75.4" stroke-dashoffset="75.4" />
-        </svg>
-        <span>HOLD TO RETURN TO DAWN · 長押しで破暁へ ↑</span>
-      </button>
+  <!-- ==================== QUIET ORIHON COLOPHON FOOTER ==================== -->
+  <footer class="orihon-colophon">
+    <div>MOMIJI狩 · 越前和紙折本特刊 · 全境 56 名所与私藏穴场 · 每日 06:30 JST 自动巡检</div>
+    <div class="colophon-links">
+      <a href="https://docs.google.com/spreadsheets/d/1_8wKcO-zy-nSV_czhS9-UIDev8gJeeOOAv_R1pTVNbw/edit" target="_blank" rel="noopener noreferrer">Google Sheets 云端总表 ↗</a>
+      <a href="https://github.com/tabi-shiori/momiji-atlas/actions" target="_blank" rel="noopener noreferrer">GitHub 06:30 JST 巡检工作流 ↗</a>
     </div>
   </footer>
 
-  <!-- ==================== SLIDE-OVER SHOIN DOSSIER DRAWER ==================== -->
+  <!-- ==================== SLIDE-OVER SHOIN DOSSIER DRAWER (FOR PAIRS / PLAN-B / MOBILE) ==================== -->
   <div id="dossierDrawer" class="drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="dTitle">
-    <div class="drawer-sheet">
-      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:16px; padding-bottom:18px; border-bottom:1px solid var(--line);">
+    <div class="drawer-washi-sheet">
+      <div class="drawer-head">
         <div>
-          <div id="dJa" class="font-mono" style="font-size:11.5px; color:var(--accent); letter-spacing:0.08em;"></div>
-          <h2 id="dTitle" class="font-display" style="font-size:2rem; font-weight:400; margin:6px 0 0; line-height:1.15;"></h2>
+          <div id="dJa" class="honshi-kicker" style="margin-bottom:4px;"></div>
+          <h2 id="dTitle" class="honshi-title" style="margin:0; font-size:1.55rem;"></h2>
         </div>
-        <button id="closeDrawerBtn" type="button" class="pill-ctrl font-mono">ESC 关闭</button>
+        <button id="closeDrawerBtn" type="button" class="util-btn">閉じる ESC</button>
       </div>
-
-      <p id="dSummary" style="font-size:15px; line-height:1.75; color:var(--fg); margin:18px 0;"></p>
-      <div id="dKvList"></div>
-      <div id="dPairBox" style="margin-top:22px;"></div>
+      <p id="dSummary" class="dossier-lead"></p>
+      <div id="dKvList" class="dossier-grid"></div>
+      <div id="dPairBox" style="margin-top: 18px;"></div>
     </div>
   </div>
 
