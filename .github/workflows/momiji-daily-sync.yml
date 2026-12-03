@@ -2,8 +2,9 @@ name: MOMIJI ATLAS - Daily 06:30 JST Patrol & GitHub Pages Deploy
 
 on:
   schedule:
-    # 21:30 UTC = 06:30 JST daily automated foliage patrol
-    - cron: '30 21 * * *'
+    # Off-minute 4x daily JST patrol & self-healing retry windows (06:17, 10:17, 16:17, 23:17 JST)
+    # Prevents GitHub Actions peak-hour :00/:30 queue drops; smart diff only commits on date rollover or status change
+    - cron: '17 21,1,7,14 * * *'
   workflow_dispatch: {}
   push:
     branches:

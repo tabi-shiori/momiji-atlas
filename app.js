@@ -1208,7 +1208,8 @@
     const ticker = document.getElementById("liveHeaderTicker");
     if (ticker && LIVE_DATA) {
       const c = LIVE_DATA.summary_counts || {};
-      ticker.textContent = `${LIVE_DATA.updated_date_jst} 06:30 JST · 見頃 ${c.peak || 0} / 敷紅葉 ${c.carpet || 0}`;
+      const stamp = LIVE_DATA.synced_at_jst || `${LIVE_DATA.updated_date_jst} 06:30 JST`;
+      ticker.textContent = `${stamp} · 見頃 ${c.peak || 0} / 敷紅葉 ${c.carpet || 0}`;
     }
 
     renderPlatesSpread();
