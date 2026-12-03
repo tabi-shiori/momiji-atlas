@@ -726,10 +726,21 @@
     }
   });
 
+  const PROVIDER_LABELS = {
+    jr_souda_kyoto: "JR東海现场实拍",
+    weathernews: "Weathernews实况",
+    tenki_jp: "日本気象協会实况",
+    walkerplus: "Walkerplus实况",
+    manual_override: "人工实勘校正",
+    phenology_model: "海拔物候推演"
+  };
+
   function buildDossierKvRows(s) {
     const lv = getLiveInfo(s.id);
+    const prov = lv ? (PROVIDER_LABELS[lv.provider] || "实时门户") : "";
+    const stamp = LIVE_DATA?.synced_at_jst || `${LIVE_DATA?.updated_date_jst || ""} JST`;
     return [
-      ["今日巡检实况", lv ? `${lv.label}（${LIVE_DATA.updated_date_jst} 06:30 JST）` : s.peak_label],
+      ["今日巡检实况", lv ? `${lv.label}（${prov} · ${stamp}）` : s.peak_label],
       ["平年见顷与树种", `${s.peak_label} · ${s.species.join("、")}（${s.color_tone}）`],
       ["造园与观景体验", s.aesthetics.join(" / ") + (s.experiences.length ? ` · ${s.experiences.join(" / ")}` : "")],
       ["准入与夜枫", `${s.early_access} · 夜枫点灯：${s.illumination ? "有" : "无"} · ${s.reservation}`],

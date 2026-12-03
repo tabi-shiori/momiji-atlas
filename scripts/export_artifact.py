@@ -10,6 +10,7 @@ from __future__ import annotations
 import base64
 import json
 import pathlib
+import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -47,16 +48,13 @@ def build_standalone(out_path: pathlib.Path) -> None:
         f"    {json.dumps(guide, ensure_ascii=False)}\n"
         "  ])"
     )
-    target_fetch = (
-        "Promise.all([\n"
-        '    fetch("./data/spots.json").then(r => r.json()),\n'
-        '    fetch("./data/live-status.json").then(r => r.json()).catch(() => null),\n'
-        '    fetch("./data/guide-content.json").then(r => r.json()).catch(() => ({ chapters: [] }))\n'
-        "  ])"
+    fetch_re = re.compile(
+        r'Promise\.all\(\[\s*fetch\("./data/spots\.json"\).*?fetch\("./data/guide-content\.json"\).*?\]\)',
+        re.DOTALL,
     )
-    if target_fetch not in js:
+    if not fetch_re.search(js):
         raise RuntimeError("Could not locate Promise.all fetch block in app.js")
-    js_inlined = js.replace(target_fetch, inline_boot)
+    js_inlined = fetch_re.sub(lambda _: inline_boot, js, count=1)
 
     html = html.replace('<script src="./app.js"></script>', f"<script>\n{js_inlined}\n</script>")
 
