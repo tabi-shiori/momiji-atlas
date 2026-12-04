@@ -1,14 +1,14 @@
 {
   "season_year": 2026,
-  "updated_date_jst": "2026-12-04",
-  "synced_at_jst": "2026-12-04 11:00 JST",
+  "updated_date_jst": "2026-12-05",
+  "synced_at_jst": "2026-12-05 00:59 JST",
   "active_period_index": 8,
   "summary_counts": {
-    "peak": 15,
+    "peak": 14,
     "early": 0,
-    "carpet": 13,
+    "carpet": 11,
     "green": 0,
-    "fallen": 28,
+    "fallen": 31,
     "off_season": 0
   },
   "portal_matched_count": 56,
@@ -133,8 +133,8 @@
       "provider": "tenki_jp"
     },
     "aichi-korankei": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
@@ -157,8 +157,8 @@
       "provider": "tenki_jp"
     },
     "tokyo-ginkgo-todai": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
@@ -349,8 +349,8 @@
       "provider": "tenki_jp"
     },
     "fukuoka-akizuki-kamado": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "tenki_jp"
     }
