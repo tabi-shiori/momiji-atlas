@@ -1,14 +1,14 @@
 {
   "season_year": 2026,
-  "updated_date_jst": "2026-12-03",
-  "synced_at_jst": "2026-12-03 09:41 JST",
+  "updated_date_jst": "2026-12-04",
+  "synced_at_jst": "2026-12-04 11:00 JST",
   "active_period_index": 8,
   "summary_counts": {
-    "peak": 20,
+    "peak": 15,
     "early": 0,
-    "carpet": 11,
+    "carpet": 13,
     "green": 0,
-    "fallen": 25,
+    "fallen": 28,
     "off_season": 0
   },
   "portal_matched_count": 56,
@@ -127,8 +127,8 @@
       "provider": "tenki_jp"
     },
     "gunma-houtokuji": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
@@ -139,8 +139,8 @@
       "provider": "tenki_jp"
     },
     "aichi-obara-shikizakura": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
@@ -199,8 +199,8 @@
       "provider": "tenki_jp"
     },
     "kagawa-kankakei": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
@@ -217,8 +217,8 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-hosenin": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
@@ -229,8 +229,8 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-jissoin": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
@@ -241,8 +241,8 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-konpukuji": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
@@ -277,8 +277,8 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-okusaga-enrian": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
@@ -343,8 +343,8 @@
       "provider": "tenki_jp"
     },
     "miyazaki-takachiho": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
