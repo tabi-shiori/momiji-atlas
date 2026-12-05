@@ -1,12 +1,12 @@
 {
   "season_year": 2026,
-  "updated_date_jst": "2026-12-05",
-  "synced_at_jst": "2026-12-05 00:59 JST",
+  "updated_date_jst": "2026-12-06",
+  "synced_at_jst": "2026-12-06 01:24 JST",
   "active_period_index": 8,
   "summary_counts": {
-    "peak": 14,
+    "peak": 13,
     "early": 0,
-    "carpet": 11,
+    "carpet": 12,
     "green": 0,
     "fallen": 31,
     "off_season": 0
@@ -319,8 +319,8 @@
       "provider": "tenki_jp"
     },
     "saga-mifuneyama": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "weathernews"
     },
