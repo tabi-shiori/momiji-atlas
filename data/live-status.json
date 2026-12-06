@@ -1,14 +1,14 @@
 {
   "season_year": 2026,
-  "updated_date_jst": "2026-12-06",
-  "synced_at_jst": "2026-12-06 01:24 JST",
+  "updated_date_jst": "2026-12-07",
+  "synced_at_jst": "2026-12-07 01:24 JST",
   "active_period_index": 8,
   "summary_counts": {
     "peak": 13,
     "early": 0,
-    "carpet": 12,
+    "carpet": 11,
     "green": 0,
-    "fallen": 31,
+    "fallen": 32,
     "off_season": 0
   },
   "portal_matched_count": 56,
@@ -181,8 +181,8 @@
       "provider": "tenki_jp"
     },
     "shimane-adachi": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
