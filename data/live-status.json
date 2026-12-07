@@ -1,14 +1,14 @@
 {
   "season_year": 2026,
   "updated_date_jst": "2026-12-07",
-  "synced_at_jst": "2026-12-07 01:24 JST",
+  "synced_at_jst": "2026-12-07 11:34 JST",
   "active_period_index": 8,
   "summary_counts": {
-    "peak": 13,
+    "peak": 12,
     "early": 0,
     "carpet": 11,
     "green": 0,
-    "fallen": 32,
+    "fallen": 33,
     "off_season": 0
   },
   "portal_matched_count": 56,
@@ -301,8 +301,8 @@
       "provider": "tenki_jp"
     },
     "nara-park-tanzan": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
