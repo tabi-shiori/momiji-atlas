@@ -1,14 +1,14 @@
 {
   "season_year": 2026,
-  "updated_date_jst": "2026-12-07",
-  "synced_at_jst": "2026-12-07 11:34 JST",
+  "updated_date_jst": "2026-12-08",
+  "synced_at_jst": "2026-12-08 05:48 JST",
   "active_period_index": 8,
   "summary_counts": {
-    "peak": 12,
+    "peak": 4,
     "early": 0,
-    "carpet": 11,
+    "carpet": 10,
     "green": 0,
-    "fallen": 33,
+    "fallen": 42,
     "off_season": 0
   },
   "portal_matched_count": 56,
@@ -175,8 +175,8 @@
       "provider": "tenki_jp"
     },
     "ishikawa-kenrokuen": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
@@ -193,14 +193,14 @@
       "provider": "tenki_jp"
     },
     "okayama-sogenji": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
     "kagawa-kankakei": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
@@ -211,8 +211,8 @@
       "provider": "tenki_jp"
     },
     "kyoto-sanzenin": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
@@ -223,14 +223,14 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-rurikoin": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
     "kyoto-jissoin": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
@@ -241,44 +241,44 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-konpukuji": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
     "kyoto-eikando": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
     "kyoto-shinnyodo": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
     "kyoto-tofukuji": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
     "kyoto-komyoji": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
     "kyoto-arashiyama-tenryuji": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
     "kyoto-okusaga-enrian": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
@@ -289,8 +289,8 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-shimogamo-gyoen": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
@@ -313,8 +313,8 @@
       "provider": "tenki_jp"
     },
     "osaka-minoo-katsuoji": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
@@ -337,14 +337,14 @@
       "provider": "weathernews"
     },
     "oita-yabakei": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
     "miyazaki-takachiho": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
