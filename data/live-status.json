@@ -1,12 +1,12 @@
 {
   "season_year": 2026,
-  "updated_date_jst": "2026-12-08",
-  "synced_at_jst": "2026-12-08 16:07 JST",
+  "updated_date_jst": "2026-12-09",
+  "synced_at_jst": "2026-12-09 04:33 JST",
   "active_period_index": 8,
   "summary_counts": {
-    "peak": 3,
+    "peak": 2,
     "early": 0,
-    "carpet": 9,
+    "carpet": 10,
     "green": 0,
     "fallen": 44,
     "off_season": 0
@@ -283,8 +283,8 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-toji-bishamondo": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
