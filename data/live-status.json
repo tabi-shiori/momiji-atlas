@@ -1,14 +1,14 @@
 {
   "season_year": 2026,
-  "updated_date_jst": "2026-12-09",
-  "synced_at_jst": "2026-12-09 04:33 JST",
+  "updated_date_jst": "2026-12-10",
+  "synced_at_jst": "2026-12-10 07:29 JST",
   "active_period_index": 8,
   "summary_counts": {
     "peak": 2,
     "early": 0,
-    "carpet": 10,
+    "carpet": 7,
     "green": 0,
-    "fallen": 44,
+    "fallen": 47,
     "off_season": 0
   },
   "portal_matched_count": 56,
@@ -259,8 +259,8 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-tofukuji": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
@@ -271,8 +271,8 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-arashiyama-tenryuji": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
@@ -289,8 +289,8 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-shimogamo-gyoen": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
