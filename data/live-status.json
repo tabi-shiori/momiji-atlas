@@ -1,14 +1,14 @@
 {
   "season_year": 2026,
-  "updated_date_jst": "2026-12-10",
-  "synced_at_jst": "2026-12-10 07:29 JST",
-  "active_period_index": 8,
+  "updated_date_jst": "2026-12-11",
+  "synced_at_jst": "2026-12-11 00:25 JST",
+  "active_period_index": 9,
   "summary_counts": {
     "peak": 2,
     "early": 0,
-    "carpet": 7,
+    "carpet": 2,
     "green": 0,
-    "fallen": 47,
+    "fallen": 52,
     "off_season": 0
   },
   "portal_matched_count": 56,
@@ -223,8 +223,8 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-rurikoin": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
@@ -235,8 +235,8 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-enkohji": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
@@ -247,14 +247,14 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-eikando": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
     "kyoto-shinnyodo": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
@@ -265,8 +265,8 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-komyoji": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
