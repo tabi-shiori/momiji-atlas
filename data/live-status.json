@@ -1,14 +1,14 @@
 {
   "season_year": 2026,
   "updated_date_jst": "2026-12-11",
-  "synced_at_jst": "2026-12-11 00:25 JST",
+  "synced_at_jst": "2026-12-11 19:55 JST",
   "active_period_index": 9,
   "summary_counts": {
-    "peak": 2,
+    "peak": 1,
     "early": 0,
-    "carpet": 2,
+    "carpet": 1,
     "green": 0,
-    "fallen": 52,
+    "fallen": 54,
     "off_season": 0
   },
   "portal_matched_count": 56,
@@ -151,8 +151,8 @@
       "provider": "tenki_jp"
     },
     "tokyo-koishikawa": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "carpet",
+      "label": "落叶初 · 敷红叶绒毯",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
@@ -283,8 +283,8 @@
       "provider": "jr_souda_kyoto"
     },
     "kyoto-toji-bishamondo": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "jr_souda_kyoto"
     },
@@ -319,8 +319,8 @@
       "provider": "tenki_jp"
     },
     "saga-mifuneyama": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "weathernews"
     },
