@@ -1,14 +1,14 @@
 {
   "season_year": 2026,
-  "updated_date_jst": "2026-12-14",
-  "synced_at_jst": "2026-12-14 18:31 JST",
+  "updated_date_jst": "2026-12-15",
+  "synced_at_jst": "2026-12-15 20:29 JST",
   "active_period_index": 9,
   "summary_counts": {
-    "peak": 1,
+    "peak": 0,
     "early": 0,
-    "carpet": 1,
+    "carpet": 0,
     "green": 0,
-    "fallen": 54,
+    "fallen": 56,
     "off_season": 0
   },
   "portal_matched_count": 56,
@@ -145,14 +145,14 @@
       "provider": "tenki_jp"
     },
     "tokyo-rikugien": {
-      "code": "peak",
-      "label": "見頃 · 盛红巅峰",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
     "tokyo-koishikawa": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "live_portal",
       "provider": "tenki_jp"
     },
