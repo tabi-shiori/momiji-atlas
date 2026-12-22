@@ -1,28 +1,26 @@
 {
   "season_year": 2026,
-  "updated_date_jst": "2026-12-22",
-  "synced_at_jst": "2026-12-22 07:06 JST",
+  "updated_date_jst": "2026-12-23",
+  "synced_at_jst": "2026-12-23 05:26 JST",
   "active_period_index": 9,
   "summary_counts": {
     "peak": 0,
     "early": 0,
-    "carpet": 5,
+    "carpet": 0,
     "green": 0,
-    "fallen": 51,
+    "fallen": 56,
     "off_season": 0
   },
-  "portal_matched_count": 21,
+  "portal_matched_count": 0,
   "provider_counts": {
-    "weathernews": 7,
-    "phenology_model": 35,
-    "jr_souda_kyoto": 14
+    "phenology_model": 56
   },
   "spots": {
     "hokkaido-asahidake": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "weathernews"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "hokkaido-ginsendai": {
       "code": "fallen",
@@ -39,8 +37,8 @@
     "hokkaido-hoheikyo": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "weathernews"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "aomori-oirase": {
       "code": "fallen",
@@ -63,8 +61,8 @@
     "akita-nyuto-onsen": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "weathernews"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "miyagi-narukokyo": {
       "code": "fallen",
@@ -99,8 +97,8 @@
     "tochigi-odashirogahara": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "weathernews"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "yamanashi-kawaguchiko": {
       "code": "fallen",
@@ -111,8 +109,8 @@
     "yamanashi-saiko-iyashi": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "weathernews"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "nagano-kamikochi": {
       "code": "fallen",
@@ -145,20 +143,20 @@
       "provider": "phenology_model"
     },
     "tokyo-rikugien": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "phenology_model",
       "provider": "phenology_model"
     },
     "tokyo-koishikawa": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "phenology_model",
       "provider": "phenology_model"
     },
     "tokyo-ginkgo-todai": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "phenology_model",
       "provider": "phenology_model"
     },
@@ -205,94 +203,94 @@
       "provider": "phenology_model"
     },
     "kagawa-ritsurin": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "phenology_model",
       "provider": "phenology_model"
     },
     "kyoto-sanzenin": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "jr_souda_kyoto"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "kyoto-hosenin": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "jr_souda_kyoto"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "kyoto-rurikoin": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "jr_souda_kyoto"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "kyoto-jissoin": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "jr_souda_kyoto"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "kyoto-enkohji": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "jr_souda_kyoto"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "kyoto-konpukuji": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "jr_souda_kyoto"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "kyoto-eikando": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "jr_souda_kyoto"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "kyoto-shinnyodo": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "jr_souda_kyoto"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "kyoto-tofukuji": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "jr_souda_kyoto"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "kyoto-komyoji": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "jr_souda_kyoto"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "kyoto-arashiyama-tenryuji": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "jr_souda_kyoto"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "kyoto-okusaga-enrian": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "jr_souda_kyoto"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "kyoto-toji-bishamondo": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "jr_souda_kyoto"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "kyoto-shimogamo-gyoen": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "jr_souda_kyoto"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "shiga-keisokuji-kyorinbo": {
       "code": "fallen",
@@ -321,8 +319,8 @@
     "saga-mifuneyama": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "weathernews"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "saga-kunenan": {
       "code": "fallen",
@@ -333,8 +331,8 @@
     "oita-kinrinko-yufuin": {
       "code": "fallen",
       "label": "落叶结束",
-      "source": "live_portal",
-      "provider": "weathernews"
+      "source": "phenology_model",
+      "provider": "phenology_model"
     },
     "oita-yabakei": {
       "code": "fallen",
@@ -349,8 +347,8 @@
       "provider": "phenology_model"
     },
     "fukuoka-akizuki-kamado": {
-      "code": "carpet",
-      "label": "落叶初 · 敷红叶绒毯",
+      "code": "fallen",
+      "label": "落叶结束",
       "source": "phenology_model",
       "provider": "phenology_model"
     }
